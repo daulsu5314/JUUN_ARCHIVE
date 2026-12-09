@@ -67,11 +67,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 <header class="hero" id="top"><div class="hin" id="hin">
   <div class="top">
     <a class="logo" href="#" aria-label="JUUN 처음으로">JUUN.</a>
-    <nav class="nav en" aria-label="메뉴">
+    <nav class="nav en" id="homeNav" aria-label="메뉴">
       <a href="#photo">PHOTO</a>
       <a href="#video">VIDEO</a>
-      <a href="#solo">SOLO</a>
-      <a href="#unit">UNIT</a>
     </nav>
   </div>
   <h1 class="word" aria-label="JUUN">JUUN</h1>
@@ -131,13 +129,20 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .abar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .ain{width:min(100% - 2*var(--pad),var(--max));margin:0 auto;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;min-height:76px}
 .atabs{display:flex;gap:6px}
-.atabs a{font:700 15px/1 "Inter Tight",sans-serif;padding:13px 20px;border:2px solid transparent;border-radius:10px;color:var(--mute);white-space:nowrap}
+.atabs a{position:relative;font:700 16px/1 "Inter Tight",sans-serif;padding:16px 18px;color:var(--mute);white-space:nowrap}
 .atabs a:hover{color:var(--ink)}
-.atabs a[aria-current=page]{border-color:var(--ink);color:var(--ink)}
+.atabs a:focus:not(:focus-visible){outline:none}
+.atabs a[aria-current=page]{color:var(--ink)}
+.atabs a[aria-current=page]::after{content:"";position:absolute;left:18px;right:18px;bottom:6px;height:2px;border-radius:2px;background:var(--lav)}
+.subs{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 8px;margin:0 0 clamp(28px,4vw,44px)}
+.subs a{font:500 16px/1 "Inter Tight",Pretendard,sans-serif;color:var(--sub);padding:11px 14px;border-radius:99px;white-space:nowrap}
+.subs a:hover{background:var(--card)}
+.subs a:focus:not(:focus-visible){outline:none}
+.subs a[aria-current=true]{background:var(--ink);color:var(--bg);font-weight:700}
 .back{justify-self:end;font-size:14px;color:var(--mute);padding:12px 0}
 .back:hover{color:var(--ink)}
 .awrap{width:min(100% - 2*var(--pad),var(--max));margin:0 auto;padding:clamp(40px,6vw,80px) 0 clamp(48px,6vw,96px)}
-.atitle{text-align:center;margin:0 0 clamp(28px,4vw,48px)}
+.atitle{text-align:center;margin:0 0 clamp(20px,3vw,32px)}
 .atitle h2{font:800 clamp(36px,5vw,60px)/1 "Inter Tight",sans-serif;letter-spacing:-.035em;margin:0}
 .atitle p{margin:10px 0 0;color:var(--mute);font-size:15px}
 .atools{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-bottom:22px}
@@ -154,7 +159,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
  .agrid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .ain{grid-template-columns:1fr auto;padding:12px 0 0;gap:4px 12px}
  .atabs{grid-column:1/-1;grid-row:2;overflow-x:auto;padding-bottom:10px}
- .atabs a{padding:11px 16px;font-size:14px}
+ .atabs a{padding:13px 14px;font-size:15px}
+ .atabs a[aria-current=page]::after{left:14px;right:14px}
 }
 .tile{position:relative;display:block;width:100%;padding:0;aspect-ratio:3/4;border-radius:10px;overflow:hidden;background:var(--card)}
 .tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
@@ -168,12 +174,13 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   <div class="abar"><div class="ain">
     <a class="logo" href="#" aria-label="JUUN 처음으로">JUUN.</a>
     <nav class="atabs" aria-label="분류">
-      <a href="#photo">PHOTO</a><a href="#video">VIDEO</a><a href="#solo">SOLO</a><a href="#unit">UNIT</a>
+      <a href="#photo" data-t="photo">PHOTO</a><a href="#video" data-t="video">VIDEO</a>
     </nav>
     <a class="back" href="#">← 메인</a>
   </div></div>
   <div class="awrap">
     <div class="atitle"><h2 id="arcT">PHOTO</h2><p id="arcS"></p></div>
+    <nav class="subs" id="subs" aria-label="세부 분류"></nav>
     <div class="atools">
       <label class="srch"><span class="sr" hidden>검색</span>
         <input type="search" id="arcQ" placeholder="검색어를 입력하세요 (설명, 날짜)" aria-label="검색">
@@ -261,11 +268,22 @@ details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
         <div class="row">
           <label class="fld">날짜<input type="date" id="upDate"></label>
           <label class="fld">설명<input id="upNote" placeholder="예: 공항 출국"></label>
-          <label class="fld">분류<select id="upTag"><option value="">없음</option><option value="solo">SOLO</option><option value="unit">UNIT</option></select></label>
+          <label class="fld">분류<select id="upTag"></select></label>
         </div>
         <button class="btn" id="upBtn">올리기</button>
         <p class="msg" id="upMsg"></p>
       </form>
+
+      <details class="set box" id="catBox">
+        <summary>세부 분류 관리 (SOLO, UNIT …)</summary>
+        <p class="hint">PHOTO·VIDEO 페이지 제목 아래에 나오는 분류예요. 지워도 사진은 남고 분류 표시만 빠져요.</p>
+        <div class="ilist" id="catList"></div>
+        <form id="catF" class="row" style="margin-top:12px;align-items:end">
+          <label class="fld">새 분류 이름<input id="catName" placeholder="예: 화보, 무대, 공항" maxlength="20" required></label>
+          <button class="btn ghost">추가</button>
+        </form>
+        <p class="msg" id="catMsg"></p>
+      </details>
 
       <h4>올라간 목록 <small style="font-weight:400;color:var(--mute)">(위에 있을수록 먼저 보여요)</small></h4>
       <div class="ilist" id="ilist"></div>
@@ -315,6 +333,7 @@ details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
 /* 사진·영상 목록은 data.json에 있어요. 맨 아래 '관리자'에서 올리고 지울 수 있어요.
    data.json을 못 읽을 때만 아래 샘플이 보여요. 기본 비밀번호: juun1234 (꼭 바꾸세요) */
 const SAMPLE = {
+  cats: [{id:'solo', name:'SOLO'}, {id:'unit', name:'UNIT'}],
   admin: '3b0450ef7691f3afb3fb84f1fce24e285ff358285a00825df9d469c4590f7c0e',
   items: [
     {type:'photo', src:'img/photo-01.jpg', title:'PHOTO — 01', date:'', note:'샘플 사진', tags:['solo'], sample:true},
@@ -335,6 +354,8 @@ let f = 'all', tag = '', shown = [], cur = 0, lbList = [], arcShown = [], sort =
 try { const s = JSON.parse(store.get('juun-filter') || '{}'); f = s.f || 'all'; } catch(e) {}
 
 const arrow = '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
+const catName = id => (DATA.cats.find(c => c.id === id) || {}).name || '';
+const catOf = it => (it.tags || []).map(catName).filter(Boolean)[0] || '';
 const thumbOf = it => view(it.type === 'video' ? (it.poster || '') : it.src);
 const meta = it => `${esc(it.note || '')}${it.note ? ' · ' : ''}${esc(it.date || '날짜 미등록')}`;
 
@@ -344,12 +365,16 @@ function render(){
   document.querySelectorAll('.tab').forEach(b => b.setAttribute('aria-pressed', b.dataset.f === f));
   $('#chip').classList.toggle('on', !!tag); $('#chipT').textContent = tag.toUpperCase();
   $('#count').textContent = `${shown.length}개`;
+  $('#homeNav').innerHTML = '<a href="#photo">PHOTO</a><a href="#video">VIDEO</a>' + DATA.cats.map(c => `<a href="#photo-${esc(c.id)}">${esc(c.name)}</a>`).join('');
+  const sel = $('#upTag'), keep = sel.value;
+  sel.innerHTML = '<option value="">없음</option>' + DATA.cats.map(c => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('');
+  sel.value = DATA.cats.some(c => c.id === keep) ? keep : '';
   $('#sampleNote').hidden = !items.some(it => it.sample);
   $('#grid').innerHTML = shown.length ? shown.map((it, i) => `
     <button class="card" data-i="${i}" aria-label="${esc(it.title)} 크게 보기">
       <div class="thumb">
         <img src="${esc(thumbOf(it))}" alt="" loading="lazy">
-        ${it.tags && it.tags.length ? `<span class="tag">${esc(it.tags[0].toUpperCase())}</span>` : ''}
+        ${catOf(it) ? `<span class="tag">${esc(catOf(it))}</span>` : ''}
         ${it.type === 'video' ? `<span class="play">${arrow}</span>` : ''}
       </div>
       <p class="ct">${esc(it.title)}</p>
@@ -384,15 +409,23 @@ $('#chip').addEventListener('click', () => { tag = ''; render(); });
 $('#grid').addEventListener('click', e => { const c = e.target.closest('.card'); if (c) open(+c.dataset.i, shown); });
 
 /* ───────── PHOTO · VIDEO · SOLO · UNIT 페이지 ───────── */
-const PAGES = {photo:['PHOTO','사진'], video:['VIDEO','영상'], solo:['SOLO','솔로 활동'], unit:['UNIT','유닛 활동']};
+const PAGES = {photo:['PHOTO','사진'], video:['VIDEO','영상']};
+let sub = '';
 function renderArc(){
   if (vw === 'home') return;
+  if (sub && !DATA.cats.some(c => c.id === sub)) sub = '';
   const q = $('#arcQ').value.trim().toLowerCase();
-  let list = DATA.items.filter(it => (vw === 'photo' || vw === 'video') ? it.type === vw : (it.tags || []).includes(vw));
-  if (q) list = list.filter(it => [it.title, it.note, it.date, ...(it.tags || [])].join(' ').toLowerCase().includes(q));
+  let list = DATA.items.filter(it => it.type === vw && (!sub || (it.tags || []).includes(sub)));
+  if (q) list = list.filter(it => [it.title, it.note, it.date, catOf(it)].join(' ').toLowerCase().includes(q));
   if (sort === 'old') list = list.slice().reverse();
   arcShown = list;
-  $('#arcS').textContent = `${PAGES[vw][1]} · ${list.length}개`;
+  $('#arcS').textContent = `${PAGES[vw][1]}${sub ? ' · ' + catName(sub) : ''} · ${list.length}개`;
+  $('#subs').innerHTML = [{id:'', name:'ALL'}, ...DATA.cats].map(c =>
+    `<a href="#${vw}${c.id ? '-' + esc(c.id) : ''}" aria-current="${c.id === sub}">${esc(c.name)}</a>`).join('');
+  document.querySelectorAll('.atabs a').forEach(a => {
+    a.href = '#' + a.dataset.t + (sub ? '-' + sub : '');
+    a.setAttribute('aria-current', a.dataset.t === vw ? 'page' : 'false');
+  });
   document.querySelectorAll('.sort button').forEach(b => b.setAttribute('aria-pressed', b.dataset.sort === sort));
   $('#agrid').innerHTML = list.length ? list.map((it, i) => `
     <button class="tile" data-i="${i}" aria-label="${esc(it.title)} 크게 보기">
@@ -403,19 +436,22 @@ function renderArc(){
     : `<div class="empty">${q ? '검색 결과가 없어요.' : vw === 'video' ? '아직 올라온 영상이 없어요.' : '아직 아무것도 없어요.'}</div>`;
 }
 function route(){
-  const h = location.hash.slice(1);
+  const [h, s2 = ''] = location.hash.slice(1).split(/-(.+)/);
   const next = PAGES[h] ? h : 'home';
-  if (next !== vw) { vw = next; $('#arcQ').value = ''; }
+  if (next !== vw) $('#arcQ').value = '';
+  const moved = next !== vw || s2 !== sub;
+  vw = next; sub = s2;
   document.body.dataset.view = vw === 'home' ? 'home' : 'arc';
   if (vw !== 'home') {
     $('#arcT').textContent = PAGES[vw][0];
-    document.querySelectorAll('.atabs a').forEach(a => a.setAttribute('aria-current', a.getAttribute('href') === '#' + vw ? 'page' : 'false'));
     document.title = `${PAGES[vw][0]} · JUUN Archive`;
     renderArc();
   } else document.title = 'JUUN Archive';
-  if (!$('#adm').classList.contains('on') || vw !== 'home') window.scrollTo(0, 0);
+  if (moved && vw !== 'home') window.scrollTo(0, 0);
+  else if (vw === 'home' && !$('#adm').classList.contains('on')) window.scrollTo(0, 0);
 }
 addEventListener('hashchange', route);
+document.addEventListener('click', e => { const a = e.target.closest('.atabs a, .subs a'); if (a) setTimeout(() => a.blur(), 0); });
 $('#arcQ').addEventListener('input', renderArc);
 document.querySelectorAll('.sort button').forEach(b => b.addEventListener('click', () => { sort = b.dataset.sort; renderArc(); }));
 $('#agrid').addEventListener('click', e => { const c = e.target.closest('.tile'); if (c) open(+c.dataset.i, arcShown); });
@@ -461,7 +497,7 @@ function enter(){
   $('#ghO').value = gh.o; $('#ghR').value = gh.r; $('#ghB').value = gh.b; $('#ghT').value = gh.t;
   $('#ghSet').open = !gh.t;
   $('#upDate').value = today();
-  renderList();
+  renderList(); renderCats();
 }
 function today(){ const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; }
 
@@ -508,7 +544,7 @@ async function b64(blob){
 }
 const b64text = t => b64(new Blob([t]));
 async function saveData(msg){
-  const out = {admin: DATA.admin, items: DATA.items};
+  const out = {admin: DATA.admin, cats: DATA.cats, items: DATA.items};
   await put('data.json', await b64text(JSON.stringify(out, null, 2) + '\n'), msg);
 }
 
@@ -591,7 +627,7 @@ function renderList(){
   $('#ilist').innerHTML = DATA.items.length ? DATA.items.map((it, i) => `
     <div class="it">
       <img src="${esc(thumbOf(it))}" alt="">
-      <div><b>${esc(it.title)}</b><small>${meta(it)}${(it.tags||[]).length ? ' · ' + esc(it.tags[0].toUpperCase()) : ''}</small></div>
+      <div><b>${esc(it.title)}</b><small>${meta(it)}${catOf(it) ? ' · ' + esc(catOf(it)) : ''}</small></div>
       <div class="acts">
         <button data-up="${i}" aria-label="위로" ${i ? '' : 'disabled'}>↑</button>
         <button class="del" data-del="${i}">삭제</button>
@@ -629,6 +665,41 @@ $('#pwF').addEventListener('submit', async e => {
   catch(err) { DATA.admin = old; say('#pwMsg', err.message, 'err'); }
 });
 
+/* 세부 분류 관리 */
+function renderCats(){
+  $('#catList').innerHTML = DATA.cats.length ? DATA.cats.map((c, i) => `
+    <div class="it" style="grid-template-columns:minmax(0,1fr) auto">
+      <div><b>${esc(c.name)}</b><small>${DATA.items.filter(it => (it.tags || []).includes(c.id)).length}개</small></div>
+      <div class="acts"><button data-cup="${i}" aria-label="위로" ${i ? '' : 'disabled'}>↑</button><button class="del" data-cdel="${i}">삭제</button></div>
+    </div>`).join('') : '<div class="empty">분류가 없어요.</div>';
+}
+$('#catF').addEventListener('submit', async e => {
+  e.preventDefault();
+  const name = $('#catName').value.trim(); if (!name) return;
+  if (DATA.cats.some(c => c.name.toLowerCase() === name.toLowerCase())) return say('#catMsg', '이미 있는 이름이에요.', 'err');
+  let id = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  if (!id || DATA.cats.some(c => c.id === id)) id = 'c' + Date.now().toString(36);
+  DATA.cats.push({id, name});
+  render(); renderCats();
+  try { say('#catMsg', '저장 중…'); await saveData(`분류 추가: ${name}`); say('#catMsg', `'${name}' 분류를 만들었어요.`, 'ok'); $('#catName').value = ''; }
+  catch(err) { DATA.cats.pop(); render(); renderCats(); say('#catMsg', err.message, 'err'); }
+});
+$('#catList').addEventListener('click', async e => {
+  const up = e.target.closest('[data-cup]'), del = e.target.closest('[data-cdel]');
+  if (!up && !del) return;
+  const before = JSON.stringify(DATA);
+  try {
+    if (up) { const i = +up.dataset.cup; [DATA.cats[i - 1], DATA.cats[i]] = [DATA.cats[i], DATA.cats[i - 1]]; }
+    else {
+      if (!del.classList.contains('sure')) { del.classList.add('sure'); del.textContent = '정말?'; return; }
+      const c = DATA.cats.splice(+del.dataset.cdel, 1)[0];
+      DATA.items.forEach(it => { if (it.tags) it.tags = it.tags.filter(t => t !== c.id); });
+    }
+    render(); renderCats(); say('#catMsg', '저장 중…');
+    await saveData(up ? '분류 순서 변경' : '분류 삭제'); say('#catMsg', '저장했어요.', 'ok');
+  } catch(err) { DATA = JSON.parse(before); render(); renderCats(); say('#catMsg', err.message, 'err'); }
+});
+
 /* JUUN 글자를 사진 목록 폭에 꽉 맞추기 */
 const word = $('.word'), hin = $('#hin');
 function fit(){
@@ -644,7 +715,7 @@ if (document.fonts) document.fonts.ready.then(fit);
 render();
 fetch('data.json?t=' + Date.now(), {cache: 'no-store'})
   .then(r => r.ok ? r.json() : Promise.reject())
-  .then(j => { if (j && Array.isArray(j.items)) { DATA = {admin: j.admin || SAMPLE.admin, items: j.items}; render(); } })
+  .then(j => { if (j && Array.isArray(j.items)) { DATA = {admin: j.admin || SAMPLE.admin, cats: Array.isArray(j.cats) ? j.cats : SAMPLE.cats, items: j.items}; render(); } })
   .catch(() => {})
   .finally(() => { let s = null; try { s = sessionStorage.getItem('juun-admin'); } catch(_) {} if (s) { $('#adm').classList.add('on'); enter(); } });
 }
