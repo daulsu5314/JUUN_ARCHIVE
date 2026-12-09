@@ -8,10 +8,6 @@
     {
       "id": "unit",
       "name": "UNIT"
-    },
-    {
-      "id": "group",
-      "name": "GROUP"
     }
   ],
   "tagList": [
@@ -41,6 +37,19 @@
   "items": [
     {
       "type": "photo",
+      "src": "img/photo-01.jpg",
+      "title": "PHOTO — 01",
+      "date": "2026.12.03",
+      "note": "샘플 사진",
+      "tags": [
+        "solo"
+      ],
+      "sample": true,
+      "source": "",
+      "hashtags": []
+    },
+    {
+      "type": "photo",
       "src": "img/photo-02.jpg",
       "title": "PHOTO — 02",
       "date": "2026.12.01",
@@ -66,17 +75,6 @@
       "tags": [
         "solo"
       ]
-    },
-    {
-      "type": "photo",
-      "src": "img/photo-01.jpg",
-      "title": "PHOTO — 01",
-      "date": "",
-      "note": "샘플 사진",
-      "tags": [
-        "solo"
-      ],
-      "sample": true
     },
     {
       "type": "photo",
