@@ -120,6 +120,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     <span class="count" id="count"></span>
   </div>
   <div class="grid" id="grid"></div>
+  <div class="more" id="homeMore"></div>
   <p class="note" id="sampleNote">지금 보이는 사진은 샘플이에요.</p>
 </main>
 
@@ -193,6 +194,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       </div>
     </div>
     <div class="agrid" id="agrid"></div>
+    <div class="more" id="arcMore"></div>
   </div>
 </section>
 
@@ -224,6 +226,63 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .msg{font-size:14px;margin:12px 0 0;min-height:1.4em}
 .msg.err{color:#d0405a}.msg.ok{color:#2f8a5b}
 .ilist{display:grid;gap:8px}
+#ilist{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+@media(max-width:900px){#ilist{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){#ilist{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ac{display:flex;flex-direction:column;gap:3px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:6px 6px 8px}
+.ac.on{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.acth{position:relative;aspect-ratio:1;border-radius:8px;overflow:hidden;background:var(--card);margin-bottom:4px}
+.acth img{width:100%;height:100%;object-fit:cover;display:block}
+.acth .ck{position:absolute;left:0;top:0;width:44px;height:44px;display:grid;place-items:center}
+.acth .ck input{width:20px;height:20px;accent-color:var(--ink)}
+.acth .badge{top:6px;right:6px;padding:5px 7px;font-size:10px}
+.ac b{font-size:14px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 2px}
+.ac small{font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 2px}
+.ac .acts{display:grid;grid-template-columns:40px 1fr 1fr;gap:4px;margin-top:6px}
+.ac .acts button{min-height:40px;border:1px solid var(--line);border-radius:8px;font-size:13px;padding:0 4px}
+.ac .acts button:disabled{opacity:.35}
+.ac .acts .del.sure{background:#d0405a;color:#fff;border-color:#d0405a}
+.picks{display:flex;flex-wrap:wrap;gap:6px}
+.pf{margin-top:12px}.pf>span{font-size:14px;font-weight:600}.pf small{font-weight:400;color:var(--mute)}
+.pick{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:500;color:var(--sub);background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:8px 14px;min-height:40px}
+.pick[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:700}
+.pick.plus{border-style:dashed;color:var(--mute)}
+.pick.on{color:var(--ink);padding-right:6px}
+.pick.on button{width:28px;height:28px;border-radius:50%;font-size:12px;color:var(--mute)}
+.pick.on button:hover{background:var(--card);color:#d0405a}
+.pickadd{display:inline-flex;gap:4px}
+.pickadd input{font:inherit;font-size:16px;width:150px;border:1px solid var(--lav);border-radius:99px;padding:7px 14px;min-height:40px;color:var(--ink);background:var(--bg)}
+.pickadd button{font-size:14px;font-weight:700;color:var(--bg);background:var(--ink);border-radius:99px;padding:0 14px;min-height:40px}
+.edd{border:0;border-radius:16px;padding:0;width:min(720px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:var(--bg);color:var(--ink);box-shadow:0 24px 70px rgb(27 47 102/.25)}
+.edd::backdrop{background:rgb(27 47 102/.25);backdrop-filter:blur(4px)}
+.edd form{padding:18px 20px 16px}
+.edh{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.edh b{font-size:18px}
+.ib2{width:40px;height:40px;border-radius:50%;background:var(--card)}
+.edb{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}
+#edCov{grid-template-columns:repeat(auto-fill,minmax(72px,1fr))}
+.ltools{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;margin-bottom:8px}
+.ltools input,.ltools select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+@media(max-width:600px){.ltools{grid-template-columns:1fr 1fr}.ltools input{grid-column:1/-1}}
+.lsel{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:14px;color:var(--mute);margin-bottom:4px}
+.lsel button:not(.btn){text-decoration:underline;padding:10px 0;font-size:14px}
+.lsel .btn{padding:8px 14px;min-height:40px;font-size:14px}
+.lsel .del.sure,.lsel .del:hover{background:#d0405a;color:#fff;border-color:#d0405a}
+.it.lrow{grid-template-columns:auto 56px minmax(0,1fr) auto}
+.lrow .ck{display:grid;place-items:center;width:32px;height:44px}
+.lrow .ck input{width:20px;height:20px;accent-color:var(--ink)}
+.lrow.ed{border-color:var(--lav)}
+.edf{grid-column:1/-1;padding:8px 4px 4px;border-top:1px solid var(--line);margin-top:4px}
+.edf .pv{grid-template-columns:repeat(auto-fill,minmax(64px,1fr))}
+@media(max-width:600px){.it.lrow{grid-template-columns:auto 48px minmax(0,1fr)}.it.lrow img{width:48px;height:48px}.it.lrow .acts{grid-column:1/-1;justify-content:flex-end}}
+.pager{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:12px;font-size:14px;color:var(--mute)}
+.pager:empty{display:none}
+.pager button{min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.pager button:disabled{opacity:.4}
+.more{display:flex;justify-content:center;margin-top:28px}
+.more a,.more button{font:700 15px/1 "Inter Tight",Pretendard,sans-serif;color:var(--ink);border:1.5px solid var(--ink);border-radius:99px;padding:14px 26px}
+.more a:hover,.more button:hover{background:var(--ink);color:var(--bg)}
+.more:empty{display:none}
 .use{display:grid;gap:10px}
 .use-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
 .use-top b{font:800 22px/1 "Inter Tight",sans-serif}
@@ -317,17 +376,28 @@ details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
 
         <div class="row" style="margin-top:16px">
           <label class="fld">제목<input id="upTitle" placeholder="비우면 PHOTO — 05 처럼 자동" maxlength="60"></label>
-          <label class="fld">출처<input id="upSrc" placeholder="예: 공식 인스타그램, @계정" maxlength="80"></label>
-        </div>
-        <div class="row">
           <label class="fld">날짜<input type="date" id="upDate"></label>
-          <label class="fld">해시태그<input id="upTags" placeholder="#공항 #출국 (띄어쓰기로 구분)"></label>
           <label class="fld">분류<select id="upTag"></select></label>
         </div>
+        <div class="fld pf"><span>출처 <small>하나 고르기</small></span><div class="picks" id="upSrcPick"></div></div>
+        <div class="fld pf"><span>해시태그 <small>여러 개 고르기</small></span><div class="picks" id="upTagPick"></div></div>
         <p class="warnbox" id="vidWarn"></p>
         <button class="btn" id="upBtn">올리기</button>
         <p class="msg" id="upMsg"></p>
       </form>
+
+      <details class="set box" id="presetBox">
+        <summary>해시태그·출처 목록 관리</summary>
+        <p class="hint">올리기 화면에서 고를 수 있는 목록이에요. 올리면서 "+ 추가"로 바로 늘릴 수도 있어요. 빼도 이미 붙은 게시물에는 그대로 남아요.</p>
+        <p class="hint" style="margin:0 0 6px"><b>해시태그</b></p><div class="picks" id="presetTags"></div>
+        <p class="hint" style="margin:14px 0 6px"><b>출처</b></p><div class="picks" id="presetSrcs"></div>
+        <form id="presetF" class="row" style="margin-top:14px;align-items:end">
+          <label class="fld">종류<select id="presetKind"><option value="tag">해시태그</option><option value="src">출처</option></select></label>
+          <label class="fld">이름<input id="presetName" maxlength="20" placeholder="예: 팬미팅, 위버스" required></label>
+          <button class="btn ghost">추가</button>
+        </form>
+        <p class="msg" id="presetMsg"></p>
+      </details>
 
       <details class="set box" id="catBox">
         <summary>세부 분류 관리 (SOLO, UNIT …)</summary>
@@ -340,9 +410,20 @@ details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
         <p class="msg" id="catMsg"></p>
       </details>
 
-      <h4>올라간 목록 <small style="font-weight:400;color:var(--mute)">(위에 있을수록 먼저 보여요)</small></h4>
-      <div class="ilist" id="ilist"></div>
+      <h4>올라간 목록 <small style="font-weight:400;color:var(--mute)" id="lCount"></small></h4>
+      <div class="ltools" id="lTools">
+        <input type="search" id="lQ" placeholder="제목, 출처, #해시태그, 날짜로 찾기" aria-label="목록 검색">
+        <select id="lType" aria-label="종류"><option value="">종류 전체</option><option value="photo">사진</option><option value="youtube">유튜브</option><option value="reel">릴스</option></select>
+        <select id="lCat" aria-label="분류"></select>
+      </div>
+      <div class="lsel">
+        <button type="button" id="lAll">이 페이지 전체 선택</button>
+        <span id="lBulk" hidden>· <b id="lBulkN">0</b>개 선택 <button type="button" id="lNone">선택 해제</button> <button type="button" class="btn ghost del" id="lBulkDel">선택 삭제</button></span>
+      </div>
       <p class="msg" id="listMsg"></p>
+      <div class="ilist" id="ilist"></div>
+      <div class="pager" id="lPager"></div>
+      <p class="hint" style="margin-top:8px">앞에 있을수록 사이트에서 먼저 보여요. ⤒ 버튼으로 맨 앞으로 올릴 수 있어요.</p>
 
       <details class="set box" style="margin-top:24px">
         <summary>비밀번호 바꾸기</summary>
@@ -358,6 +439,22 @@ details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
     </div>
   </div>
 </section>
+
+<dialog class="edd" id="edDlg" aria-labelledby="edHead">
+  <form id="edF">
+    <div class="edh"><b id="edHead">수정</b><button type="button" class="ib2" id="edX" aria-label="닫기">✕</button></div>
+    <div id="edCovWrap"><p class="hint" style="margin:0 0 6px">대표 이미지 (눌러서 바꾸기)</p><div class="pv" id="edCov"></div></div>
+    <div class="row" style="margin-top:12px">
+      <label class="fld">제목<input id="edT" maxlength="60" required></label>
+      <label class="fld">날짜<input type="date" id="edD"></label>
+      <label class="fld">분류<select id="edC"></select></label>
+    </div>
+    <div class="fld pf"><span>출처</span><div class="picks" id="edSrcPick"></div></div>
+    <div class="fld pf"><span>해시태그</span><div class="picks" id="edTagPick"></div></div>
+    <div class="edb"><button type="button" class="btn ghost" id="edCancel">취소</button><button class="btn" id="edSave">저장</button></div>
+    <p class="msg" id="edMsg"></p>
+  </form>
+</dialog>
 
 <style>
 .lb{--lbg:light-dark(rgb(233 227 252/.9),rgb(36 44 92/.92));--lfg:light-dark(#1b2f66,#eeeaff);--lsub:light-dark(#5f5890,#c3badf);--lbtn:light-dark(#f1eefb,rgb(255 255 255/.12));--lacc:light-dark(#6f56c9,#c9b8ff);border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:light-dark(rgb(255 255 255/.97),rgb(36 44 92/.95));-webkit-backdrop-filter:blur(18px) saturate(1.2);backdrop-filter:blur(18px) saturate(1.2);color:var(--lfg)}
@@ -399,6 +496,8 @@ details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
    data.json을 못 읽을 때만 아래 샘플이 보여요. 기본 비밀번호: juun1234 (꼭 바꾸세요) */
 const SAMPLE = {
   cats: [{id:'solo', name:'SOLO'}, {id:'unit', name:'UNIT'}],
+  tagList: ['공항', '출근길', '퇴근길', '무대', '직캠', '셀카', '화보', '팬사인회', '비하인드', '라이브', '광고', '일상'],
+  srcList: ['위버스', '유튜브', '인스타그램', 'X', '공식 홈페이지', '팬카페', '기사', '팬 촬영'],
   admin: '3b0450ef7691f3afb3fb84f1fce24e285ff358285a00825df9d469c4590f7c0e',
   items: [
     {type:'photo', src:'img/photo-01.jpg', title:'PHOTO — 01', date:'', note:'샘플 사진', tags:['solo'], sample:true},
@@ -439,6 +538,10 @@ function render(){
   sel.innerHTML = '<option value="">없음</option>' + DATA.cats.map(c => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('');
   sel.value = DATA.cats.some(c => c.id === keep) ? keep : '';
   $('#sampleNote').hidden = !items.some(it => it.sample);
+  const HOME_N = 8, full = shown.length;
+  shown = shown.slice(0, HOME_N);
+  $('#count').textContent = `${full}개`;
+  $('#homeMore').innerHTML = full > HOME_N ? `<a href="#${f === 'video' ? 'video' : 'photo'}">${f === 'video' ? '영상' : f === 'photo' ? '사진' : '사진'} 전체 보기 →</a>` : '';
   $('#grid').innerHTML = shown.length ? shown.map((it, i) => `
     <button class="card" data-i="${i}" aria-label="${esc(it.title)} 크게 보기">
       <div class="thumb">
@@ -500,6 +603,7 @@ $('#grid').addEventListener('click', e => { const c = e.target.closest('.card');
 /* ───────── PHOTO · VIDEO · SOLO · UNIT 페이지 ───────── */
 const PAGES = {photo:['PHOTO','사진'], video:['VIDEO','영상']};
 let sub = '';
+let arcN = 40, arcKey = '';
 function renderArc(){
   if (vw === 'home') return;
   if (sub && !DATA.cats.some(c => c.id === sub)) sub = '';
@@ -508,6 +612,7 @@ function renderArc(){
   if (q) list = list.filter(it => [it.title, it.note, it.source, it.date, catOf(it), ...(it.hashtags || []).map(h => '#' + h)].join(' ').toLowerCase().includes(q));
   if (sort === 'old') list = list.slice().reverse();
   arcShown = list;
+  const key = [vw, sub, q, sort].join('|'); if (key !== arcKey) { arcKey = key; arcN = 40; }
   $('#arcS').textContent = `${PAGES[vw][1]}${sub ? ' · ' + catName(sub) : ''} · ${list.length}개`;
   $('#subs').innerHTML = [{id:'', name:'ALL'}, ...DATA.cats].map(c =>
     `<a href="#${vw}${c.id ? '-' + esc(c.id) : ''}" aria-current="${c.id === sub}">${esc(c.name)}</a>`).join('');
@@ -516,7 +621,8 @@ function renderArc(){
     a.setAttribute('aria-current', a.dataset.t === vw ? 'page' : 'false');
   });
   document.querySelectorAll('.sort button').forEach(b => b.setAttribute('aria-pressed', b.dataset.sort === sort));
-  $('#agrid').innerHTML = list.length ? list.map((it, i) => `
+  $('#arcMore').innerHTML = list.length > arcN ? `<button type="button" id="arcMoreB">더 보기 (${list.length - arcN}개 남음)</button>` : '';
+  $('#agrid').innerHTML = list.length ? list.slice(0, arcN).map((it, i) => `
     <button class="tile" data-i="${i}" aria-label="${esc(it.title)} 크게 보기">
       <img src="${esc(thumbOf(it))}" alt="" loading="lazy">
       ${it.type === 'video' ? `<span class="play">${arrow}</span>` : ''}${badgeOf(it)}
@@ -541,6 +647,10 @@ function route(){
   else if (vw === 'home' && !$('#adm').classList.contains('on')) window.scrollTo(0, 0);
 }
 addEventListener('hashchange', route);
+function moreArc(){ if (arcShown.length > arcN) { arcN += 40; renderArc(); } }
+$('#arcMore').addEventListener('click', e => { if (e.target.closest('#arcMoreB')) moreArc(); });
+const moreObs = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting) && vw !== 'home') moreArc(); }, {rootMargin: '600px'});
+moreObs.observe($('#arcMore'));
 document.addEventListener('click', e => { const a = e.target.closest('.atabs a, .subs a'); if (a) setTimeout(() => a.blur(), 0); });
 $('#arcQ').addEventListener('input', renderArc);
 document.querySelectorAll('.sort button').forEach(b => b.addEventListener('click', () => { sort = b.dataset.sort; renderArc(); }));
@@ -659,7 +769,7 @@ async function b64(blob){
 }
 const b64text = t => b64(new Blob([t]));
 async function saveData(msg){
-  const out = {admin: DATA.admin, cats: DATA.cats, items: DATA.items};
+  const out = {admin: DATA.admin, cats: DATA.cats, tagList: DATA.tagList, srcList: DATA.srcList, items: DATA.items};
   await put('data.json', await b64text(JSON.stringify(out, null, 2) + '\n'), msg);
 }
 
@@ -754,7 +864,8 @@ function warnReel(){
 }
 function resetForm(){
   pSel = []; reel = null; renderPicks();
-  for (const id of ['#upLink', '#rFile', '#upTitle', '#upSrc', '#upTags']) $(id).value = '';
+  for (const id of ['#upLink', '#rFile', '#upTitle']) $(id).value = '';
+  upSrc.set([]); upTags.set([]);
   $('#ytPrev').innerHTML = ''; $('#rPrev').innerHTML = ''; setKind(upKind);
 }
 const parseTags = t => [...new Set(t.split(/[\s,#]+/).map(x => x.trim()).filter(Boolean))].slice(0, 20);
@@ -769,9 +880,9 @@ $('#upF').addEventListener('submit', async e => {
   const type = k === 'photo' ? 'photo' : 'video';
   const base = {
     title: $('#upTitle').value.trim() || nextTitle(type),
-    source: $('#upSrc').value.trim(),
+    source: upSrc.sel[0] || '',
     date: ($('#upDate').value || '').replace(/-/g, '.'),
-    hashtags: parseTags($('#upTags').value),
+    hashtags: [...upTags.sel],
     tags: $('#upTag').value ? [$('#upTag').value] : []
   };
   const btn = $('#upBtn'); btn.disabled = true;
@@ -811,38 +922,206 @@ $('#upF').addEventListener('submit', async e => {
   btn.disabled = false; render();
 });
 
-/* 목록: 순서 바꾸기, 지우기 */
+/* ── 해시태그·출처 고르기 (미리 만든 목록에서 선택 + 추가) ── */
+function makePicker(el, {multi, getList, onAdd, placeholder}){
+  const st = {sel: [], adding: false};
+  st.render = () => {
+    const list = [...new Set([...getList(), ...st.sel])];
+    el.innerHTML = list.map(v => `<button type="button" class="pick" data-pv="${esc(v)}" aria-pressed="${st.sel.includes(v)}">${multi ? '#' : ''}${esc(v)}</button>`).join('')
+      + (st.adding ? `<span class="pickadd"><input maxlength="20" placeholder="${placeholder}" aria-label="${placeholder}"><button type="button" data-ok>추가</button></span>`
+                   : `<button type="button" class="pick plus" data-add>+ 추가</button>`);
+    if (st.adding) el.querySelector('input').focus();
+  };
+  const add = () => {
+    const inp = el.querySelector('.pickadd input');
+    let v = ((inp && inp.value) || '').replace(/^#+/, '').trim();
+    if (multi) v = v.replace(/\s+/g, '');
+    st.adding = false;
+    if (v) { onAdd(v); if (multi) { if (!st.sel.includes(v)) st.sel.push(v); } else st.sel = [v]; }
+    st.render();
+  };
+  el.addEventListener('click', e => {
+    const c = e.target.closest('[data-pv]');
+    if (c) {
+      const v = c.dataset.pv;
+      st.sel = multi ? (st.sel.includes(v) ? st.sel.filter(x => x !== v) : [...st.sel, v]) : (st.sel[0] === v ? [] : [v]);
+      return st.render();
+    }
+    if (e.target.closest('[data-add]')) { st.adding = true; return st.render(); }
+    if (e.target.closest('[data-ok]')) add();
+  });
+  el.addEventListener('keydown', e => {
+    if (!e.target.matches('.pickadd input')) return;
+    if (e.key === 'Enter') { e.preventDefault(); add(); }
+    if (e.key === 'Escape') { e.preventDefault(); st.adding = false; st.render(); }
+  });
+  st.set = arr => { st.sel = [...(arr || [])]; st.adding = false; st.render(); };
+  st.render();
+  return st;
+}
+const addTag = v => { if (!DATA.tagList.includes(v)) DATA.tagList.push(v); };
+const addSrc = v => { if (!DATA.srcList.includes(v)) DATA.srcList.push(v); };
+const upSrc  = makePicker($('#upSrcPick'),  {multi: false, getList: () => DATA.srcList, onAdd: addSrc, placeholder: '새 출처 이름'});
+const upTags = makePicker($('#upTagPick'),  {multi: true,  getList: () => DATA.tagList, onAdd: addTag, placeholder: '새 해시태그'});
+const edSrc  = makePicker($('#edSrcPick'),  {multi: false, getList: () => DATA.srcList, onAdd: addSrc, placeholder: '새 출처 이름'});
+const edTags = makePicker($('#edTagPick'),  {multi: true,  getList: () => DATA.tagList, onAdd: addTag, placeholder: '새 해시태그'});
+
+/* 해시태그·출처 목록 관리 */
+function renderPresets(){
+  const row = (arr, kind, pre) => arr.map((v, n) => `<span class="pick on">${pre}${esc(v)}<button type="button" data-prm="${kind}:${n}" aria-label="${esc(v)} 빼기">✕</button></span>`).join('') || '<span class="hint">비어 있어요</span>';
+  $('#presetTags').innerHTML = row(DATA.tagList, 'tag', '#');
+  $('#presetSrcs').innerHTML = row(DATA.srcList, 'src', '');
+}
+$('#presetBox').addEventListener('click', async e => {
+  const b = e.target.closest('[data-prm]'); if (!b) return;
+  const [kind, n] = b.dataset.prm.split(':'), arr = kind === 'tag' ? DATA.tagList : DATA.srcList;
+  const v = arr.splice(+n, 1)[0];
+  renderPresets(); upSrc.render(); upTags.render();
+  say('#presetMsg', '저장 중…');
+  try { await saveData(`${kind === 'tag' ? '해시태그' : '출처'} 목록에서 ${v} 빼기`); say('#presetMsg', `'${v}'을(를) 목록에서 뺐어요. 이미 붙은 게시물에는 그대로 남아요.`, 'ok'); }
+  catch(err) { arr.splice(+n, 0, v); renderPresets(); say('#presetMsg', err.message, 'err'); }
+});
+$('#presetF').addEventListener('submit', async e => {
+  e.preventDefault();
+  const kind = $('#presetKind').value; let v = $('#presetName').value.replace(/^#+/, '').trim();
+  if (kind === 'tag') v = v.replace(/\s+/g, '');
+  if (!v) return;
+  const arr = kind === 'tag' ? DATA.tagList : DATA.srcList;
+  if (arr.includes(v)) return say('#presetMsg', '이미 있어요.', 'err');
+  arr.push(v); renderPresets(); upSrc.render(); upTags.render();
+  say('#presetMsg', '저장 중…');
+  try { await saveData(`${kind === 'tag' ? '해시태그' : '출처'} 추가: ${v}`); say('#presetMsg', `'${v}'을(를) 추가했어요.`, 'ok'); $('#presetName').value = ''; }
+  catch(err) { arr.pop(); renderPresets(); say('#presetMsg', err.message, 'err'); }
+});
+
+/* ── 목록: 5개씩 묶어 보기, 검색·필터·페이지, 수정, 맨 위로, 여러 개 삭제 ── */
+const PER = 25;
+let lPage = 0, lSel = new Set();
+function listFiltered(){
+  const q = $('#lQ').value.trim().toLowerCase(), t = $('#lType').value, c = $('#lCat').value;
+  return DATA.items.map((it, i) => ({it, i})).filter(({it}) =>
+    (!t || kindOf(it) === t) &&
+    (!c || (c === '-' ? !(it.tags || []).length : (it.tags || []).includes(c))) &&
+    (!q || [it.title, it.source, it.note, it.date, catOf(it), ...(it.hashtags || []).map(h => '#' + h)].join(' ').toLowerCase().includes(q)));
+}
 function renderList(){
-  $('#ilist').innerHTML = DATA.items.length ? DATA.items.map((it, i) => `
-    <div class="it">
-      <img src="${esc(thumbOf(it))}" alt="">
-      <div><b>${esc(it.title)}</b><small>${meta(it)}${catOf(it) ? ' · ' + esc(catOf(it)) : ''}</small></div>
+  const cs = $('#lCat'), keep = cs.value;
+  cs.innerHTML = '<option value="">분류 전체</option><option value="-">분류 없음</option>' + DATA.cats.map(c => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('');
+  cs.value = [...cs.options].some(o => o.value === keep) ? keep : '';
+  const rows = listFiltered(), pages = Math.max(1, Math.ceil(rows.length / PER));
+  if (lPage >= pages) lPage = pages - 1;
+  const part = rows.slice(lPage * PER, lPage * PER + PER);
+  $('#lCount').textContent = `${rows.length}개${rows.length !== DATA.items.length ? ` (전체 ${DATA.items.length})` : ''}`;
+  $('#lBulk').hidden = !lSel.size; $('#lBulkN').textContent = lSel.size;
+  $('#ilist').innerHTML = part.length ? part.map(({it, i}) => `
+    <div class="ac${lSel.has(it) ? ' on' : ''}" data-i="${i}">
+      <div class="acth">
+        <img src="${esc(thumbOf(it))}" alt="" loading="lazy">
+        <label class="ck"><input type="checkbox" data-ck="${i}" ${lSel.has(it) ? 'checked' : ''} aria-label="${esc(it.title)} 선택"></label>
+        ${badgeOf(it)}
+      </div>
+      <b>${esc(it.title)}</b>
+      <small>${meta(it)}</small>
       <div class="acts">
-        <button data-up="${i}" aria-label="위로" ${i ? '' : 'disabled'}>↑</button>
+        <button data-top="${i}" title="맨 위로" aria-label="맨 위로" ${i ? '' : 'disabled'}>⤒</button>
+        <button data-ed="${i}">수정</button>
         <button class="del" data-del="${i}">삭제</button>
       </div>
-    </div>`).join('') : '<div class="empty">아직 아무것도 없어요.</div>';
+    </div>`).join('') : `<div class="empty">${DATA.items.length ? '찾는 항목이 없어요.' : '아직 아무것도 없어요.'}</div>`;
+  $('#lPager').innerHTML = pages > 1 ? `
+    <button data-pg="${lPage - 1}" ${lPage ? '' : 'disabled'} aria-label="이전 페이지">←</button>
+    <span>${lPage + 1} / ${pages}</span>
+    <button data-pg="${lPage + 1}" ${lPage < pages - 1 ? '' : 'disabled'} aria-label="다음 페이지">→</button>` : '';
+  renderPresets();
 }
-$('#ilist').addEventListener('click', async e => {
-  const up = e.target.closest('[data-up]'), del = e.target.closest('[data-del]');
-  if (!up && !del) return;
-  const btns = $('#ilist').querySelectorAll('button');
-  try {
-    if (up) {
-      const i = +up.dataset.up; if (!i) return;
-      [DATA.items[i - 1], DATA.items[i]] = [DATA.items[i], DATA.items[i - 1]];
-      render(); btns.forEach(b => b.disabled = true);
-      say('#listMsg', '저장 중…'); await saveData('순서 변경'); say('#listMsg', '순서를 바꿨어요.', 'ok');
-    } else {
-      if (!del.classList.contains('sure')) { del.classList.add('sure'); del.textContent = '정말?'; return; }
-      const it = DATA.items.splice(+del.dataset.del, 1)[0];
-      render(); say('#listMsg', '지우는 중…');
-      await saveData(`${it.title} 삭제`);
-      for (const p of new Set([...imgs(it), it.src, it.poster])) if (p && !/^https?:/.test(p) && !DATA.items.some(x => imgs(x).includes(p) || x.src === p || x.poster === p)) await remove(p, `${p} 삭제`);
-      say('#listMsg', `${it.title}을(를) 지웠어요.`, 'ok');
-    }
-  } catch(err) { say('#listMsg', err.message, 'err'); }
+async function commit(msg, done){
+  say('#listMsg', '저장 중…');
+  try { await saveData(msg); say('#listMsg', done, 'ok'); return true; }
+  catch(err) { say('#listMsg', err.message, 'err'); return false; }
+}
+async function dropFiles(gone){
+  for (const it of gone)
+    for (const p of new Set([...imgs(it), it.src, it.poster]))
+      if (p && !/^https?:/.test(p) && !DATA.items.some(x => imgs(x).includes(p) || x.src === p || x.poster === p)) await remove(p, `${p} 삭제`);
+}
+['#lQ', '#lType', '#lCat'].forEach(id => $(id).addEventListener('input', () => { lPage = 0; renderList(); }));
+$('#lPager').addEventListener('click', e => { const b = e.target.closest('[data-pg]'); if (b) { lPage = +b.dataset.pg; renderList(); $('#lTools').scrollIntoView({block:'start', behavior:'smooth'}); } });
+$('#lAll').addEventListener('click', () => {
+  const part = listFiltered().slice(lPage * PER, lPage * PER + PER);
+  const all = part.every(({it}) => lSel.has(it));
+  part.forEach(({it}) => all ? lSel.delete(it) : lSel.add(it));
   renderList();
+});
+$('#lNone').addEventListener('click', () => { lSel.clear(); renderList(); });
+$('#lBulkDel').addEventListener('click', async e => {
+  const b = e.currentTarget;
+  if (!b.classList.contains('sure')) { b.classList.add('sure'); b.textContent = `정말 ${lSel.size}개 삭제?`; return; }
+  b.classList.remove('sure'); b.textContent = '선택 삭제';
+  const before = DATA.items.slice(), gone = DATA.items.filter(it => lSel.has(it));
+  DATA.items = DATA.items.filter(it => !lSel.has(it));
+  lSel.clear(); render();
+  if (await commit(`${gone.length}개 삭제`, `${gone.length}개를 지웠어요.`)) {
+    try { await dropFiles(gone); } catch(err) { say('#listMsg', '목록에서는 지웠는데 일부 파일 정리에 실패했어요: ' + err.message, 'err'); }
+  } else { DATA.items = before; render(); }
+});
+$('#ilist').addEventListener('change', e => {
+  const c = e.target.closest('[data-ck]'); if (!c) return;
+  const it = DATA.items[+c.dataset.ck]; c.checked ? lSel.add(it) : lSel.delete(it);
+  c.closest('.ac').classList.toggle('on', c.checked);
+  $('#lBulk').hidden = !lSel.size; $('#lBulkN').textContent = lSel.size;
+});
+$('#ilist').addEventListener('click', async e => {
+  const top = e.target.closest('[data-top]'), ed = e.target.closest('[data-ed]'), del = e.target.closest('[data-del]');
+  if (ed) return openEdit(+ed.dataset.ed);
+  if (top) {
+    const i = +top.dataset.top; DATA.items.unshift(DATA.items.splice(i, 1)[0]); render();
+    return commit('순서 변경', '맨 위로 올렸어요.');
+  }
+  if (del) {
+    if (!del.classList.contains('sure')) { del.classList.add('sure'); del.textContent = '정말?'; return; }
+    const i = +del.dataset.del, it = DATA.items.splice(i, 1)[0]; lSel.delete(it); render();
+    if (await commit(`${it.title} 삭제`, `${it.title}을(를) 지웠어요.`)) { try { await dropFiles([it]); } catch(_) {} }
+    else { DATA.items.splice(i, 0, it); render(); }
+  }
+});
+
+/* 수정 창 */
+let edItem = null, edCover = 0;
+function openEdit(i){
+  edItem = DATA.items[i]; edCover = 0;
+  const it = edItem, pics = imgs(it);
+  $('#edHead').textContent = it.title;
+  $('#edT').value = it.title;
+  $('#edD').value = (it.date || '').replace(/\./g, '-');
+  edSrc.set(it.source ? [it.source] : []);
+  edTags.set(it.hashtags || []);
+  $('#edC').innerHTML = '<option value="">없음</option>' + DATA.cats.map(c => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('');
+  $('#edC').value = (it.tags || [])[0] || '';
+  $('#edCovWrap').hidden = pics.length < 2;
+  renderCover();
+  say('#edMsg', '');
+  $('#edDlg').showModal();
+}
+function renderCover(){
+  $('#edCov').innerHTML = imgs(edItem).map((p, n) =>
+    `<figure class="${n === edCover ? 'cv' : ''}" data-cov="${n}"><img src="${esc(view(p))}" alt="" loading="lazy">${n === edCover ? '<span class="cvb">대표</span>' : ''}</figure>`).join('');
+}
+$('#edCov').addEventListener('click', e => { const f = e.target.closest('[data-cov]'); if (f) { edCover = +f.dataset.cov; renderCover(); } });
+$('#edX').addEventListener('click', () => $('#edDlg').close());
+$('#edCancel').addEventListener('click', () => $('#edDlg').close());
+$('#edF').addEventListener('submit', async e => {
+  e.preventDefault();
+  const it = edItem, old = JSON.stringify(it);
+  it.title = $('#edT').value.trim() || it.title;
+  it.source = edSrc.sel[0] || '';
+  it.date = ($('#edD').value || '').replace(/-/g, '.');
+  it.hashtags = [...edTags.sel];
+  it.tags = $('#edC').value ? [$('#edC').value] : [];
+  if (it.images && edCover) it.images.unshift(it.images.splice(edCover, 1)[0]);
+  const btn = $('#edSave'); btn.disabled = true; say('#edMsg', '저장 중…');
+  try { await saveData(`${it.title} 수정`); $('#edDlg').close(); say('#listMsg', `'${it.title}'을(를) 고쳤어요.`, 'ok'); }
+  catch(err) { Object.assign(it, JSON.parse(old)); say('#edMsg', err.message, 'err'); }
+  btn.disabled = false; render();
 });
 
 $('#pwF').addEventListener('submit', async e => {
@@ -904,7 +1183,7 @@ if (document.fonts) document.fonts.ready.then(fit);
 render();
 fetch('data.json?t=' + Date.now(), {cache: 'no-store'})
   .then(r => r.ok ? r.json() : Promise.reject())
-  .then(j => { if (j && Array.isArray(j.items)) { DATA = {admin: j.admin || SAMPLE.admin, cats: Array.isArray(j.cats) ? j.cats : SAMPLE.cats, items: j.items}; render(); } })
+  .then(j => { if (j && Array.isArray(j.items)) { DATA = {admin: j.admin || SAMPLE.admin, cats: Array.isArray(j.cats) ? j.cats : SAMPLE.cats, tagList: Array.isArray(j.tagList) ? j.tagList : SAMPLE.tagList.slice(), srcList: Array.isArray(j.srcList) ? j.srcList : SAMPLE.srcList.slice(), items: j.items}; upSrc.render(); upTags.render(); render(); } })
   .catch(() => {})
   .finally(() => { let s = null; try { s = sessionStorage.getItem('juun-admin'); } catch(_) {} if (s) { $('#adm').classList.add('on'); enter(); } });
 }
