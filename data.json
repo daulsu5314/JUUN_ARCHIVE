@@ -39,12 +39,14 @@
       "type": "photo",
       "src": "img/photo-01.jpg",
       "title": "PHOTO — 01",
-      "date": "",
+      "date": "2026.12.03",
       "note": "샘플 사진",
       "tags": [
         "solo"
       ],
-      "sample": true
+      "sample": true,
+      "source": "",
+      "hashtags": []
     },
     {
       "type": "photo",
