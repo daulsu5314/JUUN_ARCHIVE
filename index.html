@@ -167,6 +167,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .tile:hover img{transform:scale(1.04)}
 .tile .cap{position:absolute;inset:auto 0 0;padding:28px 12px 10px;text-align:left;color:#fff;font-size:13px;background:linear-gradient(transparent,rgb(8 12 28/.7));opacity:0;transition:opacity .25s}
 .tile:hover .cap,.tile:focus-visible .cap{opacity:1}
+.badge{position:absolute;right:10px;top:10px;font:700 11px/1 "Inter Tight",sans-serif;background:rgb(8 12 28/.6);color:#fff;border-radius:99px;padding:6px 9px;display:flex;gap:4px;align-items:center}
 .tile .cap b{display:block;font:700 14px/1.2 "Inter Tight",sans-serif}
 @media(hover:none){.tile .cap{display:none}}
 </style>
@@ -223,6 +224,28 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .msg{font-size:14px;margin:12px 0 0;min-height:1.4em}
 .msg.err{color:#d0405a}.msg.ok{color:#2f8a5b}
 .ilist{display:grid;gap:8px}
+.use{display:grid;gap:10px}
+.use-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.use-top b{font:800 22px/1 "Inter Tight",sans-serif}
+.use-top span{font-size:14px;color:var(--mute)}
+.bar{height:10px;border-radius:99px;background:var(--card);overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:99px;background:var(--ink);transition:width .6s}
+.bar.warn i{background:#e0a030}.bar.full i{background:#d0405a}
+.seg{display:inline-flex;background:var(--card);border-radius:12px;padding:4px;margin-bottom:16px}
+.seg button{font-weight:700;font-size:15px;padding:10px 22px;border-radius:9px;color:var(--mute);min-height:44px}
+.seg button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 4px rgb(0 0 0/.08)}
+.seg.sm button{font-size:14px;padding:9px 16px}
+.pv{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.pv:empty{display:none}
+.pv.one{grid-template-columns:minmax(0,220px);margin-top:10px}
+.pv figure{position:relative;margin:0;aspect-ratio:3/4;border-radius:10px;overflow:hidden;background:var(--card);cursor:pointer;outline:3px solid transparent;outline-offset:-3px}
+.pv figure.cv{outline-color:var(--lav)}
+.pv img,.pv video{width:100%;height:100%;object-fit:cover;display:block}
+.pv .cvb{position:absolute;left:6px;top:6px;font:700 11px/1 Pretendard,sans-serif;background:var(--lav);color:#1b2f66;border-radius:99px;padding:5px 8px}
+.pv .rm{position:absolute;right:4px;top:4px;width:32px;height:32px;border-radius:50%;background:rgb(0 0 0/.55);color:#fff;font-size:14px}
+.pv .dur{position:absolute;left:6px;bottom:6px;font-size:12px;color:#fff;background:rgb(0 0 0/.55);border-radius:6px;padding:3px 6px}
+.warnbox{display:none;font-size:14px;line-height:1.5;background:#fff4e0;color:#7a4b00;border-radius:10px;padding:10px 12px;margin:0 0 12px}
+.warnbox.on{display:block}
 .it{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:8px}
 .it img{width:56px;height:56px;object-fit:cover;border-radius:8px;background:var(--card)}
 .it b{display:block;font-size:15px}.it small{color:var(--mute);font-size:13px}
@@ -259,17 +282,49 @@ details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
         <p class="msg" id="ghMsg"></p>
       </details>
 
+      <h4>저장소 용량</h4>
+      <div class="box use" id="useBox">
+        <div class="use-top"><b id="useNum">—</b><span id="useTxt">깃허브 연결 후 표시돼요</span></div>
+        <div class="bar" id="useBar"><i></i></div>
+        <p class="hint" style="margin:0">깃허브 페이지는 1GB까지 쓸 수 있어요. 지운 파일도 기록에 남아서 용량이 줄지 않아요. 깃허브가 계산하는 값이라 몇 분 늦게 바뀔 수 있어요. <button class="adm-open" id="useRe" type="button">새로고침</button></p>
+      </div>
+
       <h4>새로 올리기</h4>
       <form class="box" id="upF">
-        <div class="row">
-          <label class="fld">사진·영상 파일 (여러 개 가능)<input type="file" id="upFile" accept="image/*,video/mp4,video/webm" multiple></label>
-          <label class="fld">또는 유튜브 링크<input id="upLink" placeholder="https://youtu.be/..." inputmode="url"></label>
+        <div class="seg" role="group" aria-label="종류">
+          <button type="button" data-k="photo" aria-pressed="true">사진</button>
+          <button type="button" data-k="video" aria-pressed="false">영상</button>
+        </div>
+
+        <div id="pPane">
+          <label class="fld">사진 (여러 장 가능)<input type="file" id="pFiles" accept="image/*" multiple></label>
+          <p class="hint" style="margin:8px 0 10px">사진을 누르면 <b>대표 이미지</b>로 정해져요. 목록에는 대표 이미지가 보이고, 열면 전부 넘겨볼 수 있어요.</p>
+          <div class="pv" id="pPrev"></div>
+        </div>
+
+        <div id="vPane" hidden>
+          <div class="seg sm" role="group" aria-label="영상 종류">
+            <button type="button" data-v="youtube" aria-pressed="true">유튜브 링크</button>
+            <button type="button" data-v="reel" aria-pressed="false">릴스 (10~20초 영상)</button>
+          </div>
+          <div id="ytPane"><label class="fld">유튜브 링크<input id="upLink" placeholder="https://youtu.be/… 또는 youtube.com/shorts/…" inputmode="url"></label>
+            <div class="pv one" id="ytPrev"></div></div>
+          <div id="reelPane" hidden>
+            <label class="fld">짧은 영상 파일 (20초 이하 · mp4)<input type="file" id="rFile" accept="video/mp4,video/webm,video/quicktime"></label>
+            <div class="pv one" id="rPrev"></div>
+          </div>
+        </div>
+
+        <div class="row" style="margin-top:16px">
+          <label class="fld">제목<input id="upTitle" placeholder="비우면 PHOTO — 05 처럼 자동" maxlength="60"></label>
+          <label class="fld">출처<input id="upSrc" placeholder="예: 공식 인스타그램, @계정" maxlength="80"></label>
         </div>
         <div class="row">
           <label class="fld">날짜<input type="date" id="upDate"></label>
-          <label class="fld">설명<input id="upNote" placeholder="예: 공항 출국"></label>
+          <label class="fld">해시태그<input id="upTags" placeholder="#공항 #출국 (띄어쓰기로 구분)"></label>
           <label class="fld">분류<select id="upTag"></select></label>
         </div>
+        <p class="warnbox" id="vidWarn"></p>
         <button class="btn" id="upBtn">올리기</button>
         <p class="msg" id="upMsg"></p>
       </form>
@@ -305,22 +360,32 @@ details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
 </section>
 
 <style>
-.lb{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:rgb(8 12 28/.94);color:#fff}
+.lb{--lbg:light-dark(rgb(233 227 252/.9),rgb(36 44 92/.92));--lfg:light-dark(#1b2f66,#eeeaff);--lsub:light-dark(#5f5890,#c3badf);--lbtn:light-dark(#f1eefb,rgb(255 255 255/.12));--lacc:light-dark(#6f56c9,#c9b8ff);border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:light-dark(rgb(255 255 255/.97),rgb(36 44 92/.95));-webkit-backdrop-filter:blur(18px) saturate(1.2);backdrop-filter:blur(18px) saturate(1.2);color:var(--lfg)}
 .lb::backdrop{background:transparent}
-.lb[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.lb[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto auto}
 .lbt{display:flex;justify-content:space-between;align-items:center;padding:10px 14px 10px 20px;font:700 15px/1 "Inter Tight",sans-serif}
 .lbm{display:grid;place-items:center;padding:0 clamp(8px,6vw,80px);min-height:0}
 .lbm{overflow:hidden}
-.lbm img,.lbm video{max-width:100%;max-height:calc(100dvh - 150px);width:auto;height:auto;object-fit:contain;border-radius:10px;display:block}
+.lbm iframe{width:min(100%,960px,(100dvh - 240px)*16/9);aspect-ratio:16/9;border:0;border-radius:10px;display:block;margin:0 auto}
+.lbm .yt{text-align:center;width:100%}
+.lbs{display:flex;gap:6px;justify-content:center;overflow-x:auto;padding:10px 14px 0}
+.lbs:empty{display:none}
+.lbs button{flex:none;width:44px;height:56px;border-radius:6px;overflow:hidden;opacity:.45;padding:0}
+.lbs button[aria-current=true]{opacity:1;outline:2px solid var(--lacc)}
+.lbs img{width:100%;height:100%;object-fit:cover}
+.lbb .ht{color:var(--lacc);font-weight:600;font-size:14px;padding:4px 2px}
+.lbb small{color:var(--lsub)}
+.lbm img,.lbm video{max-width:100%;max-height:calc(100dvh - 240px);width:auto;height:auto;object-fit:contain;border-radius:12px;display:block;box-shadow:0 18px 50px rgb(27 47 102/.25)}
 .lbb{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px 18px}
-.lbb p{margin:0;color:#c9c6dc;font-size:14px;text-align:center}
-.ib{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;color:#fff;background:rgb(255 255 255/.08)}
-.ib:hover{background:rgb(255 255 255/.18)}
-.ext{color:#b9a6f0;text-decoration:underline}
+.lbb p{margin:0;color:var(--lsub);font-size:14px;text-align:center}
+.ib{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;color:var(--lfg);background:var(--lbtn);box-shadow:0 2px 10px rgb(27 47 102/.12)}
+.ib:hover{background:light-dark(#e6e0fa,rgb(255 255 255/.22))}
+.ext{color:var(--lacc);text-decoration:underline;font-weight:600}
 </style>
 <dialog class="lb" id="lb" aria-label="크게 보기">
   <div class="lbt"><span id="lbT"></span><button class="ib" id="lbX" aria-label="닫기">✕</button></div>
   <div class="lbm" id="lbM"></div>
+  <div class="lbs" id="lbS"></div>
   <div class="lbb">
     <button class="ib" id="lbP" aria-label="이전">←</button>
     <p id="lbN"></p>
@@ -356,8 +421,13 @@ try { const s = JSON.parse(store.get('juun-filter') || '{}'); f = s.f || 'all'; 
 const arrow = '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
 const catName = id => (DATA.cats.find(c => c.id === id) || {}).name || '';
 const catOf = it => (it.tags || []).map(catName).filter(Boolean)[0] || '';
-const thumbOf = it => view(it.type === 'video' ? (it.poster || '') : it.src);
-const meta = it => `${esc(it.note || '')}${it.note ? ' · ' : ''}${esc(it.date || '날짜 미등록')}`;
+const imgs = it => it.images || (it.type === 'photo' && it.src ? [it.src] : []);
+const kindOf = it => it.type === 'photo' ? 'photo' : it.kind || (it.link ? 'youtube' : 'reel');
+const thumbOf = it => view((it.type === 'photo' ? imgs(it)[0] : it.poster) || '');
+const meta = it => `${esc(it.date || '날짜 미등록')}${it.source ? ' · ' + esc(it.source) : it.note ? ' · ' + esc(it.note) : ''}`;
+const badgeOf = it => it.type === 'photo' ? (imgs(it).length > 1 ? `<span class="badge">▦ ${imgs(it).length}</span>` : '')
+  : `<span class="badge">${kindOf(it) === 'youtube' ? 'YouTube' : 'REELS'}</span>`;
+const ytId = u => ((u || '').match(/(?:youtu\.be\/|v=|shorts\/|embed\/|live\/)([\w-]{11})/) || [])[1];
 
 function render(){
   const items = DATA.items;
@@ -365,7 +435,6 @@ function render(){
   document.querySelectorAll('.tab').forEach(b => b.setAttribute('aria-pressed', b.dataset.f === f));
   $('#chip').classList.toggle('on', !!tag); $('#chipT').textContent = tag.toUpperCase();
   $('#count').textContent = `${shown.length}개`;
-  $('#homeNav').innerHTML = '<a href="#photo">PHOTO</a><a href="#video">VIDEO</a>' + DATA.cats.map(c => `<a href="#photo-${esc(c.id)}">${esc(c.name)}</a>`).join('');
   const sel = $('#upTag'), keep = sel.value;
   sel.innerHTML = '<option value="">없음</option>' + DATA.cats.map(c => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('');
   sel.value = DATA.cats.some(c => c.id === keep) ? keep : '';
@@ -375,7 +444,7 @@ function render(){
       <div class="thumb">
         <img src="${esc(thumbOf(it))}" alt="" loading="lazy">
         ${catOf(it) ? `<span class="tag">${esc(catOf(it))}</span>` : ''}
-        ${it.type === 'video' ? `<span class="play">${arrow}</span>` : ''}
+        ${it.type === 'video' ? `<span class="play">${arrow}</span>` : ''}${badgeOf(it)}
       </div>
       <p class="ct">${esc(it.title)}</p>
       <p class="cn">${meta(it)}</p>
@@ -386,22 +455,42 @@ function render(){
   renderArc();
 }
 
-function open(i, list){
+let si = 0;
+function open(i, list, sIdx = 0){
   if (list) lbList = list;
   if (!lbList.length) return;
-  cur = (i + lbList.length) % lbList.length;
-  const it = lbList[cur], m = $('#lbM');
+  cur = (i + lbList.length) % lbList.length; si = sIdx;
+  const it = lbList[cur], m = $('#lbM'), pics = imgs(it);
+  if (si < 0) si = Math.max(0, pics.length - 1);
   $('#lbT').textContent = it.title;
-  $('#lbN').innerHTML = `${meta(it)} &nbsp; ${cur + 1} / ${lbList.length}`;
-  if (it.type === 'video' && it.src) {
-    m.innerHTML = `<video src="${esc(view(it.src))}" poster="${esc(view(it.poster || ''))}" controls playsinline></video>`;
-  } else if (it.type === 'video' && it.link) {
-    m.innerHTML = `<div style="text-align:center"><img src="${esc(view(it.poster || ''))}" alt="" style="max-height:60vh;margin:0 auto 16px"><a class="ext" href="${esc(it.link)}" target="_blank" rel="noopener">영상 보러 가기 ↗</a></div>`;
+  const tags = (it.hashtags || []).map(h => `<button class="ht" data-ht="${esc(h)}">#${esc(h)}</button>`).join(' ');
+  $('#lbN').innerHTML = `${meta(it)}${tags ? '<br>' + tags : ''}<br><small>${pics.length > 1 ? `사진 ${si + 1}/${pics.length} · ` : ''}${cur + 1} / ${lbList.length}</small>`;
+  const k = kindOf(it);
+  if (k === 'reel') {
+    m.innerHTML = `<video src="${esc(view(it.src))}" poster="${esc(view(it.poster || ''))}" controls playsinline autoplay muted loop></video>`;
+  } else if (k === 'youtube') {
+    const id = ytId(it.link);
+    m.innerHTML = `<div class="yt">${id ? `<iframe src="https://www.youtube-nocookie.com/embed/${esc(id)}" title="${esc(it.title)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>` : `<img src="${esc(view(it.poster || ''))}" alt="">`}
+      <p style="margin:12px 0 0"><a class="ext" href="${esc(it.link)}" target="_blank" rel="noopener">유튜브에서 보기 ↗</a></p></div>`;
   } else {
-    m.innerHTML = `<img src="${esc(view(it.src))}" alt="${esc(it.title)}">`;
+    m.innerHTML = `<img src="${esc(view(pics[si]))}" alt="${esc(it.title)}">`;
   }
+  $('#lbS').innerHTML = pics.length > 1 ? pics.map((p, n) => `<button data-si="${n}" aria-label="${n + 1}번째 사진" aria-current="${n === si}"><img src="${esc(view(p))}" alt=""></button>`).join('') : '';
   const d = $('#lb'); if (!d.open) d.showModal();
 }
+function step(dir){
+  const n = imgs(lbList[cur]).length;
+  if (dir > 0) { if (si < n - 1) open(cur, null, si + 1); else open(cur + 1); }
+  else { if (si > 0) open(cur, null, si - 1); else open(cur - 1, null, -1); }
+}
+let pendingQ = '';
+$('#lbS').addEventListener('click', e => { const b = e.target.closest('[data-si]'); if (b) open(cur, null, +b.dataset.si); });
+$('#lbN').addEventListener('click', e => {
+  const b = e.target.closest('[data-ht]'); if (!b) return;
+  const t = lbList[cur].type; close();
+  pendingQ = '#' + b.dataset.ht;
+  if (location.hash === '#' + t) { $('#arcQ').value = pendingQ; pendingQ = ''; renderArc(); } else location.hash = t;
+});
 function close(){ $('#lbM').innerHTML = ''; $('#lb').close(); }
 
 document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => { f = b.dataset.f; render(); }));
@@ -416,7 +505,7 @@ function renderArc(){
   if (sub && !DATA.cats.some(c => c.id === sub)) sub = '';
   const q = $('#arcQ').value.trim().toLowerCase();
   let list = DATA.items.filter(it => it.type === vw && (!sub || (it.tags || []).includes(sub)));
-  if (q) list = list.filter(it => [it.title, it.note, it.date, catOf(it)].join(' ').toLowerCase().includes(q));
+  if (q) list = list.filter(it => [it.title, it.note, it.source, it.date, catOf(it), ...(it.hashtags || []).map(h => '#' + h)].join(' ').toLowerCase().includes(q));
   if (sort === 'old') list = list.slice().reverse();
   arcShown = list;
   $('#arcS').textContent = `${PAGES[vw][1]}${sub ? ' · ' + catName(sub) : ''} · ${list.length}개`;
@@ -430,7 +519,7 @@ function renderArc(){
   $('#agrid').innerHTML = list.length ? list.map((it, i) => `
     <button class="tile" data-i="${i}" aria-label="${esc(it.title)} 크게 보기">
       <img src="${esc(thumbOf(it))}" alt="" loading="lazy">
-      ${it.type === 'video' ? `<span class="play">${arrow}</span>` : ''}
+      ${it.type === 'video' ? `<span class="play">${arrow}</span>` : ''}${badgeOf(it)}
       <span class="cap"><b>${esc(it.title)}</b>${meta(it)}</span>
     </button>`).join('')
     : `<div class="empty">${q ? '검색 결과가 없어요.' : vw === 'video' ? '아직 올라온 영상이 없어요.' : '아직 아무것도 없어요.'}</div>`;
@@ -439,6 +528,7 @@ function route(){
   const [h, s2 = ''] = location.hash.slice(1).split(/-(.+)/);
   const next = PAGES[h] ? h : 'home';
   if (next !== vw) $('#arcQ').value = '';
+  if (pendingQ) { $('#arcQ').value = pendingQ; pendingQ = ''; }
   const moved = next !== vw || s2 !== sub;
   vw = next; sub = s2;
   document.body.dataset.view = vw === 'home' ? 'home' : 'arc';
@@ -457,14 +547,14 @@ document.querySelectorAll('.sort button').forEach(b => b.addEventListener('click
 $('#agrid').addEventListener('click', e => { const c = e.target.closest('.tile'); if (c) open(+c.dataset.i, arcShown); });
 route();
 $('#lbX').addEventListener('click', close);
-$('#lbP').addEventListener('click', () => open(cur - 1));
-$('#lbF').addEventListener('click', () => open(cur + 1));
+$('#lbP').addEventListener('click', () => step(-1));
+$('#lbF').addEventListener('click', () => step(1));
 $('#lb').addEventListener('cancel', e => { e.preventDefault(); close(); });
 $('#lb').addEventListener('click', e => { if (e.target.id === 'lbM') close(); });
 document.addEventListener('keydown', e => {
   if (!$('#lb').open) return;
-  if (e.key === 'ArrowLeft') open(cur - 1);
-  if (e.key === 'ArrowRight') open(cur + 1);
+  if (e.key === 'ArrowLeft') step(-1);
+  if (e.key === 'ArrowRight') step(1);
 });
 
 /* ───────── 관리자 ───────── */
@@ -478,7 +568,7 @@ const say = (id, text, kind='') => { const el = $(id); el.textContent = text; el
 $('#admOpen').addEventListener('click', () => {
   $('#adm').classList.add('on');
   $('#adm').scrollIntoView({behavior:'smooth'});
-  setTimeout(() => ($('#admPanel').hidden ? $('#pw') : $('#upFile')).focus({preventScroll:true}), 400);
+  setTimeout(() => ($('#admPanel').hidden ? $('#pw') : $('#upTitle')).focus({preventScroll:true}), 400);
 });
 $('#loginF').addEventListener('submit', async e => {
   e.preventDefault();
@@ -497,7 +587,7 @@ function enter(){
   $('#ghO').value = gh.o; $('#ghR').value = gh.r; $('#ghB').value = gh.b; $('#ghT').value = gh.t;
   $('#ghSet').open = !gh.t;
   $('#upDate').value = today();
-  renderList(); renderCats();
+  renderList(); renderCats(); loadUsage(); setKind(upKind);
 }
 function today(){ const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; }
 
@@ -510,8 +600,33 @@ function gset(){
 }
 $('#ghSave').addEventListener('click', () => {
   store.set('juun-gh', JSON.stringify({o:$('#ghO').value.trim(), r:$('#ghR').value.trim(), b:$('#ghB').value.trim() || 'main', t:$('#ghT').value.trim()}));
-  say('#ghMsg', '저장했어요.', 'ok');
+  say('#ghMsg', '저장했어요.', 'ok'); loadUsage();
 });
+const LIMIT = 1024 * 1024 * 1024;
+const mb = n => n >= 1024 * 1024 * 1024 ? (n / 1024 / 1024 / 1024).toFixed(2) + 'GB' : (n / 1024 / 1024).toFixed(n < 10 * 1024 * 1024 ? 1 : 0) + 'MB';
+let used = null;
+async function loadUsage(){
+  const g = gset();
+  if (!g.o || !g.r || !g.t) return;
+  $('#useTxt').textContent = '확인 중…';
+  try {
+    const r = await fetch(`https://api.github.com/repos/${encodeURIComponent(g.o)}/${encodeURIComponent(g.r)}`,
+      {headers: {Authorization: `Bearer ${g.t}`, Accept: 'application/vnd.github+json'}, cache: 'no-store'});
+    if (!r.ok) throw new Error(r.status === 401 ? '토큰이 맞지 않아요' : `깃허브 오류 ${r.status}`);
+    used = (await r.json()).size * 1024;
+    showUsage();
+  } catch(e) { $('#useTxt').textContent = /fetch/i.test(e.message) ? '깃허브 페이지에서 열면 표시돼요' : e.message; }
+}
+function showUsage(){
+  if (used == null) return;
+  const pct = Math.min(100, used / LIMIT * 100);
+  $('#useNum').textContent = `${mb(used)} / 1GB`;
+  $('#useTxt').textContent = pct >= 90 ? '거의 다 찼어요. 영상은 유튜브 링크로 넣어주세요.' : pct >= 70 ? `${pct.toFixed(0)}% 사용 · 영상 파일은 줄이는 게 좋아요` : `${pct.toFixed(0)}% 사용 · 여유 ${mb(LIMIT - used)}`;
+  $('#useBar').className = 'bar' + (pct >= 90 ? ' full' : pct >= 70 ? ' warn' : '');
+  $('#useBar i').style.width = Math.max(pct, 1) + '%';
+}
+$('#useRe').addEventListener('click', loadUsage);
+
 async function gh(path, opt = {}){
   const g = gset();
   if (!g.o || !g.r || !g.t) throw new Error('깃허브 연결 설정(아이디, 저장소, 토큰)을 먼저 채워주세요.');
@@ -560,64 +675,138 @@ async function shrink(file){
   const bmp = await createImageBitmap(file);
   return toJpeg(bmp, bmp.width, bmp.height);
 }
-function posterOf(file){
-  return new Promise((ok, no) => {
-    const v = document.createElement('video'); v.muted = true; v.playsInline = true; v.preload = 'auto';
-    v.src = URL.createObjectURL(file);
-    v.onloadedmetadata = () => { v.currentTime = Math.min(1, (v.duration || 2) / 3); };
-    v.onseeked = async () => ok(await toJpeg(v, v.videoWidth, v.videoHeight, 1000));
-    v.onerror = () => no(new Error('영상을 읽지 못했어요. mp4 파일인지 확인해 주세요.'));
-  });
-}
 function nextTitle(type){
   const n = DATA.items.filter(it => it.type === type)
     .map(it => +((it.title || '').match(/(\d+)\s*$/) || [0, 0])[1]).reduce((a, b) => Math.max(a, b), 0);
   return `${type.toUpperCase()} — ${String(n + 1).padStart(2, '0')}`;
 }
 const stamp = () => new Date().toISOString().replace(/\D/g, '').slice(0, 14);
-const ytId = u => (u.match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/) || [])[1];
+
+/* ── 올리기 폼 ── */
+let upKind = 'photo', vKind = 'youtube', pSel = [], reel = null;
+function setKind(k){
+  upKind = k;
+  document.querySelectorAll('[data-k]').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === k));
+  $('#pPane').hidden = k !== 'photo'; $('#vPane').hidden = k !== 'video';
+  $('#upTitle').placeholder = `비우면 ${nextTitle(k)} 처럼 자동`;
+  warnReel();
+}
+function setV(v){
+  vKind = v;
+  document.querySelectorAll('[data-v]').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === v));
+  $('#ytPane').hidden = v !== 'youtube'; $('#reelPane').hidden = v !== 'reel';
+  warnReel();
+}
+document.querySelectorAll('[data-k]').forEach(b => b.addEventListener('click', () => setKind(b.dataset.k)));
+document.querySelectorAll('[data-v]').forEach(b => b.addEventListener('click', () => setV(b.dataset.v)));
+
+function renderPicks(){
+  $('#pPrev').innerHTML = pSel.map((p, n) => `
+    <figure class="${n === 0 ? 'cv' : ''}" data-n="${n}" title="눌러서 대표 이미지로">
+      <img src="${p.url}" alt="">
+      ${n === 0 ? '<span class="cvb">대표</span>' : ''}
+      <button type="button" class="rm" data-rm="${n}" aria-label="빼기">✕</button>
+    </figure>`).join('');
+}
+$('#pFiles').addEventListener('change', e => {
+  for (const file of e.target.files) if (file.type.startsWith('image/')) pSel.push({file, url: URL.createObjectURL(file)});
+  e.target.value = ''; renderPicks();
+});
+$('#pPrev').addEventListener('click', e => {
+  const rm = e.target.closest('[data-rm]');
+  if (rm) { pSel.splice(+rm.dataset.rm, 1); return renderPicks(); }
+  const fg = e.target.closest('figure'); if (!fg) return;
+  const n = +fg.dataset.n; pSel.unshift(pSel.splice(n, 1)[0]); renderPicks();   // 대표 = 맨 앞
+});
+
+$('#upLink').addEventListener('input', () => {
+  const id = ytId($('#upLink').value);
+  $('#ytPrev').innerHTML = id ? `<figure><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt=""></figure>` : '';
+});
+function readVideo(file){
+  return new Promise((ok, no) => {
+    const v = document.createElement('video'); v.muted = true; v.playsInline = true; v.preload = 'auto';
+    v.src = URL.createObjectURL(file);
+    v.onloadedmetadata = () => { v.currentTime = Math.min(1, (v.duration || 2) / 3); };
+    v.onseeked = async () => ok({dur: v.duration, poster: await toJpeg(v, v.videoWidth, v.videoHeight, 1000), url: v.src});
+    v.onerror = () => no(new Error('영상을 읽지 못했어요. mp4 파일로 올려주세요.'));
+  });
+}
+$('#rFile').addEventListener('change', async e => {
+  const file = e.target.files[0]; reel = null; $('#rPrev').innerHTML = ''; say('#upMsg', '');
+  if (!file) return warnReel();
+  try {
+    const r = await readVideo(file);
+    if (r.dur > 20.5) { e.target.value = ''; say('#upMsg', `영상이 ${Math.round(r.dur)}초예요. 20초 이하로 잘라서 올려주세요.`, 'err'); return warnReel(); }
+    if (file.size > 50 * 1024 * 1024) { e.target.value = ''; say('#upMsg', `파일이 ${mb(file.size)}예요. 50MB 이하로 올려주세요.`, 'err'); return warnReel(); }
+    reel = {file, ...r};
+    $('#rPrev').innerHTML = `<figure><video src="${r.url}" muted loop autoplay playsinline></video><span class="dur">${r.dur.toFixed(1)}초 · ${mb(file.size)}</span></figure>`;
+  } catch(err) { e.target.value = ''; say('#upMsg', err.message, 'err'); }
+  warnReel();
+});
+function warnReel(){
+  const w = $('#vidWarn');
+  if (upKind === 'video' && vKind === 'reel' && reel) {
+    const left = used != null ? ` 남은 용량은 약 ${mb(Math.max(0, LIMIT - used))}예요.` : '';
+    w.textContent = `영상 파일은 저장소 용량을 차지하고 지워도 줄지 않아요(이 영상 ${mb(reel.file.size)}).${left}`;
+    w.classList.add('on');
+  } else w.classList.remove('on');
+}
+function resetForm(){
+  pSel = []; reel = null; renderPicks();
+  for (const id of ['#upLink', '#rFile', '#upTitle', '#upSrc', '#upTags']) $(id).value = '';
+  $('#ytPrev').innerHTML = ''; $('#rPrev').innerHTML = ''; setKind(upKind);
+}
+const parseTags = t => [...new Set(t.split(/[\s,#]+/).map(x => x.trim()).filter(Boolean))].slice(0, 20);
 
 $('#upF').addEventListener('submit', async e => {
   e.preventDefault();
-  const files = [...$('#upFile').files], link = $('#upLink').value.trim();
-  if (!files.length && !link) return say('#upMsg', '파일을 고르거나 유튜브 링크를 넣어주세요.', 'err');
-  const base = {date: ($('#upDate').value || '').replace(/-/g, '.'), note: $('#upNote').value.trim(), tags: $('#upTag').value ? [$('#upTag').value] : []};
+  const k = upKind === 'photo' ? 'photo' : vKind;
+  if (k === 'photo' && !pSel.length) return say('#upMsg', '사진을 골라주세요.', 'err');
+  if (k === 'youtube' && !ytId($('#upLink').value)) return say('#upMsg', '유튜브 링크를 확인해 주세요.', 'err');
+  if (k === 'reel' && !reel) return say('#upMsg', '20초 이하 영상 파일을 골라주세요.', 'err');
+  if (k === 'reel' && used != null && used + reel.file.size > LIMIT) return say('#upMsg', '저장소 용량이 부족해요. 유튜브 링크로 넣어주세요.', 'err');
+  const type = k === 'photo' ? 'photo' : 'video';
+  const base = {
+    title: $('#upTitle').value.trim() || nextTitle(type),
+    source: $('#upSrc').value.trim(),
+    date: ($('#upDate').value || '').replace(/-/g, '.'),
+    hashtags: parseTags($('#upTags').value),
+    tags: $('#upTag').value ? [$('#upTag').value] : []
+  };
   const btn = $('#upBtn'); btn.disabled = true;
-  const added = [];
+  const id = stamp(); let item = null, bytes = 0;
   try {
-    for (const [i, file] of files.entries()) {
-      say('#upMsg', `올리는 중… ${i + 1} / ${files.length}`);
-      const id = stamp() + '-' + i;
-      if (file.type.startsWith('video/')) {
-        if (file.size > 90 * 1024 * 1024) throw new Error(`${file.name}: 90MB가 넘는 영상은 깃허브에 올릴 수 없어요. 유튜브 링크로 넣어주세요.`);
-        const ext = file.type.includes('webm') ? 'webm' : 'mp4';
-        const pos = await posterOf(file);
-        const src = `video/${id}.${ext}`, poster = `img/${id}-poster.jpg`;
-        await put(src, await b64(file), `영상 추가 ${src}`);
-        await put(poster, await b64(pos), `썸네일 추가 ${poster}`);
-        local[src] = URL.createObjectURL(file); local[poster] = URL.createObjectURL(pos);
-        added.push({type:'video', src, poster, title: nextTitle('video'), ...base}); DATA.items.unshift(added[added.length - 1]);
-      } else if (file.type.startsWith('image/')) {
-        const blob = await shrink(file);
-        const ext = blob.type === 'image/gif' ? 'gif' : 'jpg';
-        const src = `img/${id}.${ext}`;
+    if (k === 'photo') {
+      const images = [];
+      for (const [n, p] of pSel.entries()) {
+        say('#upMsg', `사진 올리는 중… ${n + 1} / ${pSel.length}`);
+        const blob = await shrink(p.file), src = `img/${id}-${n + 1}.${blob.type === 'image/gif' ? 'gif' : 'jpg'}`;
         await put(src, await b64(blob), `사진 추가 ${src}`);
-        local[src] = URL.createObjectURL(blob);
-        added.push({type:'photo', src, title: nextTitle('photo'), ...base}); DATA.items.unshift(added[added.length - 1]);
+        local[src] = URL.createObjectURL(blob); images.push(src); bytes += blob.size;
       }
+      item = {type, images, ...base};
+    } else if (k === 'youtube') {
+      const link = $('#upLink').value.trim(), yid = ytId(link);
+      item = {type, kind:'youtube', link, poster:`https://i.ytimg.com/vi/${yid}/hqdefault.jpg`, ...base};
+    } else {
+      say('#upMsg', '영상 올리는 중…');
+      const ext = (reel.file.name.split('.').pop() || 'mp4').toLowerCase().replace(/[^a-z0-9]/g, '') || 'mp4';
+      const src = `video/${id}.${ext}`, poster = `img/${id}-poster.jpg`;
+      await put(src, await b64(reel.file), `릴스 추가 ${src}`);
+      await put(poster, await b64(reel.poster), `썸네일 추가 ${poster}`);
+      local[src] = reel.url; local[poster] = URL.createObjectURL(reel.poster); bytes += reel.file.size + reel.poster.size;
+      item = {type, kind:'reel', src, poster, ...base};
     }
-    if (link) {
-      const yid = ytId(link);
-      added.push({type:'video', link, poster: yid ? `https://i.ytimg.com/vi/${yid}/hqdefault.jpg` : '', title: nextTitle('video'), ...base});
-      DATA.items.unshift(added[added.length - 1]);
-    }
+    DATA.items.unshift(item);
     say('#upMsg', '목록 저장 중…');
-    await saveData(`항목 ${added.length}개 추가`);
-    say('#upMsg', `${added.length}개 올렸어요. 사이트에는 1~2분 뒤 모두에게 보여요.`, 'ok');
-    $('#upFile').value = ''; $('#upLink').value = ''; $('#upNote').value = '';
+    await saveData(`${base.title} 추가`);
+    say('#upMsg', `'${base.title}' 올렸어요. 사이트에는 1~2분 뒤 모두에게 보여요.`, 'ok');
+    resetForm();
+    if (used != null) { used += bytes; showUsage(); } setTimeout(loadUsage, 4000);
   } catch(err) {
+    if (item && DATA.items[0] === item) DATA.items.shift();
     say('#upMsg', err.message, 'err');
-    if (added.length) { try { await saveData(`항목 ${added.length}개 추가`); } catch(_) {} }
   }
   btn.disabled = false; render();
 });
@@ -649,7 +838,7 @@ $('#ilist').addEventListener('click', async e => {
       const it = DATA.items.splice(+del.dataset.del, 1)[0];
       render(); say('#listMsg', '지우는 중…');
       await saveData(`${it.title} 삭제`);
-      for (const p of [it.src, it.poster]) if (p && !/^https?:/.test(p) && !DATA.items.some(x => x.src === p || x.poster === p)) await remove(p, `${p} 삭제`);
+      for (const p of new Set([...imgs(it), it.src, it.poster])) if (p && !/^https?:/.test(p) && !DATA.items.some(x => imgs(x).includes(p) || x.src === p || x.poster === p)) await remove(p, `${p} 삭제`);
       say('#listMsg', `${it.title}을(를) 지웠어요.`, 'ok');
     }
   } catch(err) { say('#listMsg', err.message, 'err'); }
