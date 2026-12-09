@@ -802,13 +802,56 @@ async function gh(path, opt = {}){
   }
   return res.json();
 }
-async function put(path, b64, message){
-  const cur = await gh(path);
-  return gh(path, {method:'PUT', body: JSON.stringify({message, content: b64, branch: gset().b, ...(cur && cur.sha ? {sha: cur.sha} : {})})});
+/* ── 깃허브 저장: 여러 파일을 모아서 "저장 기록 1번"으로 보내요 (Vercel 배포도 1번) ── */
+const pending = new Map();                       // 경로 → {b64} 또는 {del: true}
+async function put(path, b64){ pending.set(path, {b64}); }
+async function remove(path){ pending.set(path, {del: true}); }
+const discard = () => pending.clear();
+async function git(path, opt = {}){
+  const g = gset();
+  if (!g.o || !g.r || !g.t) throw new Error('깃허브 연결 설정(아이디, 저장소, 토큰)을 먼저 채워주세요.');
+  let res;
+  try {
+    res = await fetch(`https://api.github.com/repos/${encodeURIComponent(g.o)}/${encodeURIComponent(g.r)}/git/${path}`, {
+      ...opt, headers: {Authorization: `Bearer ${g.t}`, Accept: 'application/vnd.github+json', ...(opt.body ? {'Content-Type': 'application/json'} : {})}, cache: 'no-store'
+    });
+  } catch(e) { throw new Error('깃허브에 연결하지 못했어요. 인터넷 연결을 확인하고 다시 해주세요.'); }
+  if (!res.ok) {
+    const j = await res.json().catch(() => ({}));
+    const err = new Error(res.status === 401 ? '토큰이 맞지 않아요.' : res.status === 403 ? '토큰 권한이 부족해요 (Contents: Read and write).' : `깃허브 오류 ${res.status}: ${j.message || ''}`);
+    err.status = res.status; throw err;
+  }
+  return res.json();
 }
-async function remove(path, message){
-  const cur = await gh(path); if (!cur) return;
-  return gh(path, {method:'DELETE', body: JSON.stringify({message, sha: cur.sha, branch: gset().b})});
+async function flush(message){
+  if (!pending.size) return;
+  const g = gset(), branch = encodeURIComponent(g.b), work = [...pending];
+  const blobs = [];
+  let n = 0;
+  for (const [path, v] of work) {                 // 파일 내용을 먼저 깃허브에 보내 두고
+    if (v.del) { blobs.push({path, mode: '100644', type: 'blob', sha: null}); continue; }
+    n++; if (work.length > 2) say('#upMsg', `깃허브로 보내는 중… ${n} / ${work.filter(([, x]) => !x.del).length}`);
+    const b = await git('blobs', {method: 'POST', body: JSON.stringify({content: v.b64, encoding: 'base64'})});
+    blobs.push({path, mode: '100644', type: 'blob', sha: b.sha});
+  }
+  for (let attempt = 0; attempt < 3; attempt++) {  // 한 번의 커밋으로 묶어서 저장
+    const ref = await git(`ref/heads/${branch}`);
+    const head = await git(`commits/${ref.object.sha}`);
+    let entries = blobs;
+    if (blobs.some(b => b.sha === null)) {         // 이미 없는 파일을 지우려 하면 깃허브가 거절해서 확인 후 제외
+      const tree = await git(`trees/${head.tree.sha}?recursive=1`);
+      const have = new Set((tree.tree || []).map(t => t.path));
+      entries = blobs.filter(b => b.sha !== null || have.has(b.path));
+    }
+    if (!entries.length) { pending.clear(); return; }
+    const tree = await git('trees', {method: 'POST', body: JSON.stringify({base_tree: head.tree.sha, tree: entries})});
+    const commit = await git('commits', {method: 'POST', body: JSON.stringify({message, tree: tree.sha, parents: [ref.object.sha]})});
+    try {
+      await git(`refs/heads/${branch}`, {method: 'PATCH', body: JSON.stringify({sha: commit.sha})});
+      for (const [path] of work) pending.delete(path);
+      return;
+    } catch(e) { if (e.status !== 422 || attempt === 2) throw e; }   // 그 사이 다른 저장이 끼어들면 다시
+  }
 }
 async function b64(blob){
   const u = new Uint8Array(await blob.arrayBuffer()); let s = '';
@@ -818,7 +861,8 @@ async function b64(blob){
 const b64text = t => b64(new Blob([t]));
 async function saveData(msg){
   const out = {admin: DATA.admin, cats: DATA.cats, tagList: DATA.tagList, srcList: DATA.srcList, items: DATA.items};
-  await put('data.json', await b64text(JSON.stringify(out, null, 2) + '\n'), msg);
+  await put('data.json', await b64text(JSON.stringify(out, null, 2) + '\n'));
+  try { await flush(msg); } catch(e) { discard(); throw e; }      // 실패하면 모아둔 것도 버려서 다음 저장에 섞이지 않게
 }
 
 /* 파일 준비: 사진은 줄이고, 영상은 첫 장면을 썸네일로 */
@@ -1043,6 +1087,7 @@ $('#upF').addEventListener('submit', async e => {
     resetForm();
     if (used != null) { used += bytes; showUsage(); } setTimeout(loadUsage, 4000);
   } catch(err) {
+    discard();
     if (item && DATA.items[0] === item) DATA.items.shift();
     say('#upMsg', err.message, 'err');
   }
@@ -1187,7 +1232,7 @@ function renderList(){
 }
 async function commit(msg, done){
   say('#listMsg', '저장 중…');
-  try { await saveData(msg); say('#listMsg', done, 'ok'); return true; }
+  try { await saveData(msg); say('#listMsg', done, 'ok'); setTimeout(loadUsage, 4000); return true; }
   catch(err) { say('#listMsg', err.message, 'err'); return false; }
 }
 async function dropFiles(gone){
@@ -1225,9 +1270,8 @@ $('#lBulkDel').addEventListener('click', async e => {
   const before = DATA.items.slice(), gone = DATA.items.filter(it => lSel.has(it));
   DATA.items = DATA.items.filter(it => !lSel.has(it));
   lSel.clear(); render();
-  if (await commit(`${gone.length}개 삭제`, `${gone.length}개를 지웠어요.`)) {
-    try { await dropFiles(gone); } catch(err) { say('#listMsg', '목록에서는 지웠는데 일부 파일 정리에 실패했어요: ' + err.message, 'err'); }
-  } else { DATA.items = before; render(); }
+  await dropFiles(gone);
+  if (!await commit(`${gone.length}개 삭제`, `${gone.length}개를 지웠어요.`)) { DATA.items = before; render(); }
 });
 $('#ilist').addEventListener('change', e => {
   const c = e.target.closest('[data-ck]'); if (!c) return;
@@ -1245,8 +1289,8 @@ $('#ilist').addEventListener('click', async e => {
   if (del) {
     if (!del.classList.contains('sure')) { del.classList.add('sure'); del.textContent = '정말?'; return; }
     const i = +del.dataset.del, it = DATA.items.splice(i, 1)[0]; lSel.delete(it); render();
-    if (await commit(`${it.title} 삭제`, `${it.title}을(를) 지웠어요.`)) { try { await dropFiles([it]); } catch(_) {} }
-    else { DATA.items.splice(i, 0, it); render(); }
+    await dropFiles([it]);
+    if (!await commit(`${it.title} 삭제`, `${it.title}을(를) 지웠어요.`)) { DATA.items.splice(i, 0, it); render(); }
   }
 });
 
@@ -1301,7 +1345,7 @@ $('#edF').addEventListener('submit', async e => {
       const pth = `img/${stamp()}-poster.jpg`;
       await put(pth, await b64(edPoster), `릴스 썸네일 변경 ${pth}`);
       local[pth] = URL.createObjectURL(edPoster); it.poster = pth;
-    } catch(err) { say('#edMsg', err.message, 'err'); return; }
+    } catch(err) { discard(); say('#edMsg', err.message, 'err'); return; }
   }
   if (it.images && edCover) {
     it.images.unshift(it.images.splice(edCover, 1)[0]);
@@ -1314,10 +1358,10 @@ $('#edF').addEventListener('submit', async e => {
     } catch(_) {}
   }
   const btn = $('#edSave'); btn.disabled = true; say('#edMsg', '저장 중…');
+  if (oldThumb && oldThumb !== it.thumb) await remove(oldThumb);
+  if (oldPoster && oldPoster !== it.poster && !/^https?:/.test(oldPoster)) await remove(oldPoster);
   try {
     await saveData(`${it.title} 수정`); $('#edDlg').close(); say('#listMsg', `'${it.title}'을(를) 고쳤어요.`, 'ok');
-    if (oldThumb && oldThumb !== it.thumb) { try { await remove(oldThumb, `${oldThumb} 삭제`); } catch(_) {} }
-    if (oldPoster && oldPoster !== it.poster && !/^https?:/.test(oldPoster)) { try { await remove(oldPoster, `${oldPoster} 삭제`); } catch(_) {} }
   }
   catch(err) { Object.assign(it, JSON.parse(old)); say('#edMsg', err.message, 'err'); }
   btn.disabled = false; render();
