@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JUUN Archive</title>
+<meta name="claude:search" content="A personal photo and video archive page for JUUN. A big bold JUUN wordmark sits behind a cut-out photo with a thin lavender orbit, followed by a Recent Updates grid you can filter by photo, video, solo and unit, with a full-screen viewer. Navy and lavender on white, like a fan archive or idol photo gallery.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,500;0,700;0,800;1,800&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+/* VOICE: 팬이 손으로 꾸린 아카이브 — 차분하고 깔끔, 사진이 주인공
+   IDEA: 앨범 커버 — 거대한 이름 글자 앞에 누끼 사진이 걸터앉은 포스터
+   PICTURE: JUUN 워드마크 + 누끼 + 앞뒤로 감기는 라벤더 궤도선
+   COLOUR and TYPE: 네이비 #1b2f66 / 라벤더 #b9a6f0 / 흰 바탕, Inter Tight 800 + Pretendard
+   LAYOUT: PC는 넓은 포스터 히어로 + 4열 그리드, 모바일은 히어로 50% + 2열 */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e1428);--hero:light-dark(#f8f8fb,#121a33);
+--ink:light-dark(#1b2f66,#e9e6ff);--sub:light-dark(#7d6fae,#b9a6f0);
+--mute:light-dark(#8a8a96,#8f93aa);--line:light-dark(#e7e4f3,#262f4d);
+--lav:light-dark(#b9a6f0,#9c86ea);--glow:light-dark(#e6defc,#2a2350);--card:light-dark(#eef0f6,#1a2240)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--lav);outline-offset:3px;border-radius:4px}
+.en{font-family:"Inter Tight",Pretendard,system-ui,sans-serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;height:clamp(540px,86vh,860px);background:var(--hero);overflow:hidden;container-type:size}
+.top{position:absolute;inset:0 0 auto;z-index:6;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:clamp(16px,2.4vw,28px) max(5vw,18px)}
+.logo{font:italic 800 clamp(24px,2.6vw,34px)/1 "Inter Tight",sans-serif;letter-spacing:-.06em}
+.nav{display:flex;flex-wrap:wrap;gap:clamp(12px,2.2vw,32px)}
+.nav a{font:700 clamp(13px,1.1vw,15px)/1 "Inter Tight",sans-serif;padding:14px 0;position:relative}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:2px;background:var(--lav);transform:scaleX(0);transition:transform .25s}
+.nav a:hover::after,.nav a[aria-current=true]::after{transform:scaleX(1)}
+.word{position:absolute;left:0;right:0;top:15cqh;z-index:1;margin:0;text-align:center;font:800 min(31cqw,52cqh)/.8 "Inter Tight",sans-serif;letter-spacing:-.065em;padding-right:.06em;color:var(--ink);user-select:none}
+.glow{position:absolute;left:50%;bottom:6cqh;width:min(70cqw,90cqh);aspect-ratio:1.3;translate:-50% 0;border-radius:50%;background:radial-gradient(closest-side,var(--glow),transparent);z-index:0}
+.stage{position:absolute;left:50%;bottom:2cqh;z-index:3;height:min(76cqh,60cqw);aspect-ratio:959/846;translate:-48% 0;animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.fig{position:absolute;inset:0;width:100%;height:100%;z-index:1;filter:drop-shadow(0 18px 24px rgb(27 47 102/.18))}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+.orb{position:absolute;left:-14%;width:124%;top:47%;translate:0 -50%;rotate:-5deg;pointer-events:none;overflow:visible}
+.orb.back{z-index:0}.orb.front{z-index:2}
+.orb ellipse{fill:none;stroke:var(--lav);stroke-width:1.6;vector-effect:non-scaling-stroke}
+.orb .spark{fill:var(--lav)}
+.go{position:absolute;bottom:clamp(20px,9cqh,70px);z-index:5;display:flex;align-items:center;gap:.25em;font:800 clamp(20px,3.4cqw,40px)/1 "Inter Tight",sans-serif;letter-spacing:-.03em;padding:10px 0}
+.go svg{width:1em;height:1em;transition:transform .25s}
+.go:hover svg{transform:translate(4px,-4px)}
+.go.l{left:max(5vw,18px)}.go.r{right:max(5vw,18px)}
+@media(max-width:700px){
+ .hero{height:50svh;min-height:380px;max-height:none}
+ .word{top:21cqh;font-size:min(30cqw,40cqh)}
+ .stage{height:min(62cqh,76cqw);bottom:18cqh}
+ .glow{bottom:16cqh}
+ .go{bottom:7cqh;font-size:clamp(19px,5.4cqw,26px)}
+ .nav a{font-size:12.5px}
+}
+</style>
+<header class="hero" id="top">
+  <div class="top">
+    <a class="logo" href="#top" aria-label="JUUN 처음으로">JUUN.</a>
+    <nav class="nav en" aria-label="메뉴">
+      <a href="#updates" data-go="photo">PHOTO</a>
+      <a href="#updates" data-go="video">VIDEO</a>
+      <a href="#updates" data-go="solo">SOLO</a>
+      <a href="#updates" data-go="unit">UNIT</a>
+    </nav>
+  </div>
+  <h1 class="word" aria-label="JUUN">JUUN</h1>
+  <div class="glow" aria-hidden="true"></div>
+  <div class="stage">
+    <svg class="orb back" viewBox="0 0 600 160" aria-hidden="true"><ellipse cx="300" cy="80" rx="296" ry="64"/></svg>
+    <img class="fig" src="img/cutout.webp" alt="아이스크림을 들고 쪼그려 앉아 웃고 있는 주은">
+    <svg class="orb front" viewBox="0 0 600 160" aria-hidden="true">
+      <defs><clipPath id="lower"><rect x="-10" y="80" width="620" height="90"/></clipPath></defs>
+      <ellipse cx="300" cy="80" rx="296" ry="64" clip-path="url(#lower)"/>
+      <path class="spark" d="M548 96 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/>
+    </svg>
+  </div>
+  <a class="go l" href="#updates" data-go="photo">PHOTO <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></a>
+  <a class="go r" href="#updates" data-go="video">VIDEO <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></a>
+</header>
+
+<style>
+.band{padding:clamp(40px,6vw,88px) max(5vw,18px);max-width:1400px;margin:0 auto}
+.h2{font:800 clamp(34px,4.6vw,56px)/1.05 "Inter Tight",sans-serif;letter-spacing:-.035em;margin:0 0 clamp(18px,2.4vw,28px)}
+.tabs{display:flex;flex-wrap:wrap;align-items:center;gap:6px clamp(20px,3vw,36px);margin-bottom:clamp(22px,3vw,36px)}
+.tab{font:500 clamp(18px,1.8vw,22px)/1 "Inter Tight",sans-serif;color:var(--sub);padding:12px 0;min-height:44px}
+.tab[aria-pressed=true]{color:var(--ink);font-weight:800}
+.chip{display:none;align-items:center;gap:8px;font:700 14px/1 "Inter Tight",sans-serif;background:var(--ink);color:var(--bg);border-radius:99px;padding:10px 14px;min-height:36px}
+.chip.on{display:inline-flex}
+.count{margin-left:auto;font-size:14px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(28px,3vw,44px) clamp(14px,1.8vw,24px)}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.count{display:none}}
+.card{display:block;align-self:start;text-align:left;width:100%;padding:0}
+.thumb{position:relative;aspect-ratio:3/4;border-radius:12px;overflow:hidden;background:var(--card)}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.card:hover .thumb img{transform:scale(1.04)}
+.play{position:absolute;left:12px;bottom:12px;width:40px;height:40px;border-radius:50%;background:rgb(255 255 255/.9);display:grid;place-items:center;color:#1b2f66}
+.tag{position:absolute;top:10px;left:10px;font:700 11px/1 "Inter Tight",sans-serif;background:rgb(255 255 255/.88);color:#1b2f66;border-radius:99px;padding:6px 9px}
+.ct{font:500 clamp(16px,1.5vw,19px)/1.2 "Inter Tight",sans-serif;margin:14px 0 4px;color:var(--ink)}
+.cn{font-size:clamp(13px,1.2vw,15px);color:var(--mute);margin:0}
+.empty{grid-column:1/-1;border:1.5px dashed var(--line);border-radius:14px;padding:48px 20px;text-align:center;color:var(--mute)}
+.note{font-size:13px;color:var(--mute);margin:clamp(28px,4vw,48px) 0 0}
+</style>
+<main class="band" id="updates">
+  <h2 class="h2">RECENT UPDATES</h2>
+  <div class="tabs" role="group" aria-label="분류">
+    <button class="tab" data-f="all" aria-pressed="true">ALL</button>
+    <button class="tab" data-f="photo" aria-pressed="false">PHOTO</button>
+    <button class="tab" data-f="video" aria-pressed="false">VIDEO</button>
+    <button class="chip" id="chip" aria-label="태그 필터 지우기"><span id="chipT">SOLO</span> ✕</button>
+    <span class="count" id="count"></span>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="note" id="sampleNote">지금 보이는 사진은 샘플이에요.</p>
+</main>
+
+<style>
+.foot{border-top:1px solid var(--line);padding:28px max(5vw,18px) 36px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;color:var(--mute);font-size:14px}
+.foot .logo{color:var(--ink);font-size:22px}
+.adm-open{font-size:13px;color:var(--mute);text-decoration:underline;padding:12px 0}
+</style>
+<footer class="foot">
+  <a class="logo" href="#top">JUUN.</a>
+  <span>팬이 만든 비공식 아카이브 · 사진과 영상의 저작권은 각 원작자에게 있어요</span>
+  <button class="adm-open" id="admOpen">관리자</button>
+</footer>
+
+<style>
+.adm{display:none;background:var(--hero);border-top:1px solid var(--line)}
+.adm.on{display:block}
+.adm .in{max-width:880px;margin:0 auto;padding:clamp(28px,4vw,56px) max(5vw,18px)}
+.adm h3{font:800 28px/1.1 "Inter Tight",sans-serif;letter-spacing:-.02em;margin:0 0 6px}
+.adm h4{font-size:17px;margin:32px 0 12px}
+.adm .hint{font-size:14px;color:var(--mute);margin:0 0 16px}
+.box{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:18px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:12px}
+.fld{display:grid;gap:6px;font-size:14px;font-weight:600}
+.fld input,.fld select{font:inherit;font-size:16px;font-weight:400;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.btn{font-weight:700;background:var(--ink);color:var(--bg);border-radius:10px;padding:12px 18px;min-height:44px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn:disabled{opacity:.5;cursor:default}
+.msg{font-size:14px;margin:12px 0 0;min-height:1.4em}
+.msg.err{color:#d0405a}.msg.ok{color:#2f8a5b}
+.ilist{display:grid;gap:8px}
+.it{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:8px}
+.it img{width:56px;height:56px;object-fit:cover;border-radius:8px;background:var(--card)}
+.it b{display:block;font-size:15px}.it small{color:var(--mute);font-size:13px}
+.it .acts{display:flex;gap:6px}
+.it .acts button{min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:10px;font-size:14px}
+.it .acts .del.sure{background:#d0405a;color:#fff;border-color:#d0405a}
+details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
+</style>
+<section class="adm" id="adm" aria-label="관리자">
+  <div class="in">
+    <h3>관리자</h3>
+    <div id="admLogin">
+      <p class="hint">비밀번호를 입력하면 사진과 영상을 올리고 지울 수 있어요.</p>
+      <form class="box" id="loginF">
+        <div class="row"><label class="fld">비밀번호<input type="password" id="pw" autocomplete="current-password" required></label></div>
+        <button class="btn">들어가기</button>
+        <p class="msg" id="loginMsg"></p>
+      </form>
+    </div>
+
+    <div id="admPanel" hidden>
+      <p class="hint">올린 사진은 깃허브 저장소에 바로 저장되고, 1~2분 뒤 사이트에 반영돼요. <button class="adm-open" id="logout">나가기</button></p>
+
+      <details class="set box" id="ghSet">
+        <summary>깃허브 연결 설정</summary>
+        <p class="hint">처음 한 번만 넣으면 이 브라우저에 기억돼요. 토큰은 깃허브 → Settings → Developer settings → Fine-grained tokens에서 이 저장소만, <b>Contents: Read and write</b> 권한으로 만들어요.</p>
+        <div class="row">
+          <label class="fld">아이디(owner)<input id="ghO" autocomplete="off"></label>
+          <label class="fld">저장소 이름<input id="ghR" autocomplete="off"></label>
+          <label class="fld">브랜치<input id="ghB" value="main" autocomplete="off"></label>
+        </div>
+        <div class="row"><label class="fld">토큰<input type="password" id="ghT" autocomplete="off" placeholder="github_pat_..."></label></div>
+        <button class="btn ghost" id="ghSave" type="button">저장</button>
+        <p class="msg" id="ghMsg"></p>
+      </details>
+
+      <h4>새로 올리기</h4>
+      <form class="box" id="upF">
+        <div class="row">
+          <label class="fld">사진·영상 파일 (여러 개 가능)<input type="file" id="upFile" accept="image/*,video/mp4,video/webm" multiple></label>
+          <label class="fld">또는 유튜브 링크<input id="upLink" placeholder="https://youtu.be/..." inputmode="url"></label>
+        </div>
+        <div class="row">
+          <label class="fld">날짜<input type="date" id="upDate"></label>
+          <label class="fld">설명<input id="upNote" placeholder="예: 공항 출국"></label>
+          <label class="fld">분류<select id="upTag"><option value="">없음</option><option value="solo">SOLO</option><option value="unit">UNIT</option></select></label>
+        </div>
+        <button class="btn" id="upBtn">올리기</button>
+        <p class="msg" id="upMsg"></p>
+      </form>
+
+      <h4>올라간 목록 <small style="font-weight:400;color:var(--mute)">(위에 있을수록 먼저 보여요)</small></h4>
+      <div class="ilist" id="ilist"></div>
+      <p class="msg" id="listMsg"></p>
+
+      <details class="set box" style="margin-top:24px">
+        <summary>비밀번호 바꾸기</summary>
+        <form id="pwF">
+          <div class="row">
+            <label class="fld">새 비밀번호<input type="password" id="pw1" autocomplete="new-password" minlength="6" required></label>
+            <label class="fld">한 번 더<input type="password" id="pw2" autocomplete="new-password" minlength="6" required></label>
+          </div>
+          <button class="btn ghost">바꾸기</button>
+          <p class="msg" id="pwMsg"></p>
+        </form>
+      </details>
+    </div>
+  </div>
+</section>
+
+<style>
+.lb{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:rgb(8 12 28/.94);color:#fff}
+.lb::backdrop{background:transparent}
+.lb[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.lbt{display:flex;justify-content:space-between;align-items:center;padding:10px 14px 10px 20px;font:700 15px/1 "Inter Tight",sans-serif}
+.lbm{display:grid;place-items:center;padding:0 clamp(8px,6vw,80px);min-height:0}
+.lbm img,.lbm video{max-width:100%;max-height:100%;border-radius:10px;display:block}
+.lbb{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px 18px}
+.lbb p{margin:0;color:#c9c6dc;font-size:14px;text-align:center}
+.ib{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;color:#fff;background:rgb(255 255 255/.08)}
+.ib:hover{background:rgb(255 255 255/.18)}
+.ext{color:#b9a6f0;text-decoration:underline}
+</style>
+<dialog class="lb" id="lb" aria-label="크게 보기">
+  <div class="lbt"><span id="lbT"></span><button class="ib" id="lbX" aria-label="닫기">✕</button></div>
+  <div class="lbm" id="lbM"></div>
+  <div class="lbb">
+    <button class="ib" id="lbP" aria-label="이전">←</button>
+    <p id="lbN"></p>
+    <button class="ib" id="lbF" aria-label="다음">→</button>
+  </div>
+</dialog>
+
+<script>
+{
+/* 사진·영상 목록은 data.json에 있어요. 맨 아래 '관리자'에서 올리고 지울 수 있어요.
+   data.json을 못 읽을 때만 아래 샘플이 보여요. 기본 비밀번호: juun1234 (꼭 바꾸세요) */
+const SAMPLE = {
+  admin: '3b0450ef7691f3afb3fb84f1fce24e285ff358285a00825df9d469c4590f7c0e',
+  items: [
+    {type:'photo', src:'img/photo-01.jpg', title:'PHOTO — 01', date:'', note:'샘플 사진', tags:['solo'], sample:true},
+    {type:'photo', src:'img/photo-02.jpg', title:'PHOTO — 02', date:'', note:'샘플 사진', tags:['solo'], sample:true},
+    {type:'photo', src:'img/photo-03.jpg', title:'PHOTO — 03', date:'', note:'샘플 사진', tags:['solo'], sample:true},
+    {type:'photo', src:'img/photo-04.jpg', title:'PHOTO — 04', date:'', note:'샘플 사진', tags:['solo'], sample:true}
+  ]
+};
+
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store = {get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const local = {};                       // 방금 올린 파일: 사이트 반영 전까지 미리보기
+const view = p => local[p] || p;
+
+let DATA = JSON.parse(JSON.stringify(SAMPLE));
+let f = 'all', tag = '', shown = [], cur = 0;
+try { const s = JSON.parse(store.get('juun-filter') || '{}'); f = s.f || 'all'; tag = s.tag || ''; } catch(e) {}
+
+const arrow = '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
+const thumbOf = it => view(it.type === 'video' ? (it.poster || '') : it.src);
+const meta = it => `${esc(it.note || '')}${it.note ? ' · ' : ''}${esc(it.date || '날짜 미등록')}`;
+
+function render(){
+  const items = DATA.items;
+  shown = items.filter(it => (f === 'all' || it.type === f) && (!tag || (it.tags||[]).includes(tag)));
+  document.querySelectorAll('.tab').forEach(b => b.setAttribute('aria-pressed', b.dataset.f === f));
+  $('#chip').classList.toggle('on', !!tag); $('#chipT').textContent = tag.toUpperCase();
+  document.querySelectorAll('.nav a').forEach(a => a.setAttribute('aria-current', a.dataset.go === (tag || (f !== 'all' ? f : ''))));
+  $('#count').textContent = `${shown.length}개`;
+  $('#sampleNote').hidden = !items.some(it => it.sample);
+  $('#grid').innerHTML = shown.length ? shown.map((it, i) => `
+    <button class="card" data-i="${i}" aria-label="${esc(it.title)} 크게 보기">
+      <div class="thumb">
+        <img src="${esc(thumbOf(it))}" alt="" loading="lazy">
+        ${it.tags && it.tags.length ? `<span class="tag">${esc(it.tags[0].toUpperCase())}</span>` : ''}
+        ${it.type === 'video' ? `<span class="play">${arrow}</span>` : ''}
+      </div>
+      <p class="ct">${esc(it.title)}</p>
+      <p class="cn">${meta(it)}</p>
+    </button>`).join('')
+    : `<div class="empty">${f === 'video' ? '아직 올라온 영상이 없어요.' : '이 분류에는 아직 아무것도 없어요.'}</div>`;
+  store.set('juun-filter', JSON.stringify({f, tag}));
+  if (!$('#admPanel').hidden) renderList();
+}
+
+function open(i){
+  if (!shown.length) return;
+  cur = (i + shown.length) % shown.length;
+  const it = shown[cur], m = $('#lbM');
+  $('#lbT').textContent = it.title;
+  $('#lbN').innerHTML = `${meta(it)} &nbsp; ${cur + 1} / ${shown.length}`;
+  if (it.type === 'video' && it.src) {
+    m.innerHTML = `<video src="${esc(view(it.src))}" poster="${esc(view(it.poster || ''))}" controls playsinline></video>`;
+  } else if (it.type === 'video' && it.link) {
+    m.innerHTML = `<div style="text-align:center"><img src="${esc(view(it.poster || ''))}" alt="" style="max-height:60vh;margin:0 auto 16px"><a class="ext" href="${esc(it.link)}" target="_blank" rel="noopener">영상 보러 가기 ↗</a></div>`;
+  } else {
+    m.innerHTML = `<img src="${esc(view(it.src))}" alt="${esc(it.title)}">`;
+  }
+  const d = $('#lb'); if (!d.open) d.showModal();
+}
+function close(){ $('#lbM').innerHTML = ''; $('#lb').close(); }
+
+document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => { f = b.dataset.f; render(); }));
+$('#chip').addEventListener('click', () => { tag = ''; render(); });
+document.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', () => {
+  const g = a.dataset.go;
+  if (g === 'solo' || g === 'unit') { tag = g; f = 'all'; } else { f = g; tag = ''; }
+  render();
+}));
+$('#grid').addEventListener('click', e => { const c = e.target.closest('.card'); if (c) open(+c.dataset.i); });
+$('#lbX').addEventListener('click', close);
+$('#lbP').addEventListener('click', () => open(cur - 1));
+$('#lbF').addEventListener('click', () => open(cur + 1));
+$('#lb').addEventListener('cancel', e => { e.preventDefault(); close(); });
+$('#lb').addEventListener('click', e => { if (e.target.id === 'lbM') close(); });
+document.addEventListener('keydown', e => {
+  if (!$('#lb').open) return;
+  if (e.key === 'ArrowLeft') open(cur - 1);
+  if (e.key === 'ArrowRight') open(cur + 1);
+});
+
+/* ───────── 관리자 ───────── */
+const SALT = 'juun-archive:';
+async function hash(t){
+  const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(SALT + t));
+  return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
+}
+const say = (id, text, kind='') => { const el = $(id); el.textContent = text; el.className = 'msg ' + kind; };
+
+$('#admOpen').addEventListener('click', () => {
+  $('#adm').classList.add('on');
+  $('#adm').scrollIntoView({behavior:'smooth'});
+  setTimeout(() => ($('#admPanel').hidden ? $('#pw') : $('#upFile')).focus({preventScroll:true}), 400);
+});
+$('#loginF').addEventListener('submit', async e => {
+  e.preventDefault();
+  if (await hash($('#pw').value) === DATA.admin) {
+    try { sessionStorage.setItem('juun-admin', '1'); } catch(_) {}
+    $('#pw').value = ''; say('#loginMsg', ''); enter();
+  } else say('#loginMsg', '비밀번호가 맞지 않아요.', 'err');
+});
+$('#logout').addEventListener('click', () => {
+  try { sessionStorage.removeItem('juun-admin'); } catch(_) {}
+  $('#admPanel').hidden = true; $('#admLogin').hidden = false;
+});
+function enter(){
+  $('#admLogin').hidden = true; $('#admPanel').hidden = false;
+  const gh = gset();
+  $('#ghO').value = gh.o; $('#ghR').value = gh.r; $('#ghB').value = gh.b; $('#ghT').value = gh.t;
+  $('#ghSet').open = !gh.t;
+  $('#upDate').value = today();
+  renderList();
+}
+function today(){ const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; }
+
+/* 깃허브 연결 */
+function gset(){
+  let s = {}; try { s = JSON.parse(store.get('juun-gh') || '{}'); } catch(e) {}
+  const h = location.hostname, seg = location.pathname.split('/').filter(Boolean);
+  const auto = h.endsWith('.github.io') ? {o: h.split('.')[0], r: seg[0] && !seg[0].includes('.') ? seg[0] : h} : {o:'', r:''};
+  return {o: s.o || auto.o, r: s.r || auto.r, b: s.b || 'main', t: s.t || ''};
+}
+$('#ghSave').addEventListener('click', () => {
+  store.set('juun-gh', JSON.stringify({o:$('#ghO').value.trim(), r:$('#ghR').value.trim(), b:$('#ghB').value.trim() || 'main', t:$('#ghT').value.trim()}));
+  say('#ghMsg', '저장했어요.', 'ok');
+});
+async function gh(path, opt = {}){
+  const g = gset();
+  if (!g.o || !g.r || !g.t) throw new Error('깃허브 연결 설정(아이디, 저장소, 토큰)을 먼저 채워주세요.');
+  const url = `https://api.github.com/repos/${encodeURIComponent(g.o)}/${encodeURIComponent(g.r)}/contents/${path.split('/').map(encodeURIComponent).join('/')}`;
+  let res;
+  try {
+    res = await fetch(url + (opt.method ? '' : `?ref=${encodeURIComponent(g.b)}`), {
+      ...opt, headers: {Authorization: `Bearer ${g.t}`, Accept: 'application/vnd.github+json'}, cache: 'no-store'
+    });
+  } catch(e) { throw new Error('깃허브에 연결하지 못했어요. 깃허브 페이지에 올린 사이트에서 다시 해주세요.'); }
+  if (res.status === 404 && !opt.method) return null;
+  if (!res.ok) {
+    const j = await res.json().catch(() => ({}));
+    throw new Error(res.status === 401 ? '토큰이 맞지 않아요.' : res.status === 403 ? '토큰 권한이 부족해요 (Contents: Read and write).' : `깃허브 오류 ${res.status}: ${j.message || ''}`);
+  }
+  return res.json();
+}
+async function put(path, b64, message){
+  const cur = await gh(path);
+  return gh(path, {method:'PUT', body: JSON.stringify({message, content: b64, branch: gset().b, ...(cur && cur.sha ? {sha: cur.sha} : {})})});
+}
+async function remove(path, message){
+  const cur = await gh(path); if (!cur) return;
+  return gh(path, {method:'DELETE', body: JSON.stringify({message, sha: cur.sha, branch: gset().b})});
+}
+async function b64(blob){
+  const u = new Uint8Array(await blob.arrayBuffer()); let s = '';
+  for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000));
+  return btoa(s);
+}
+const b64text = t => b64(new Blob([t]));
+async function saveData(msg){
+  const out = {admin: DATA.admin, items: DATA.items};
+  await put('data.json', await b64text(JSON.stringify(out, null, 2) + '\n'), msg);
+}
+
+/* 파일 준비: 사진은 줄이고, 영상은 첫 장면을 썸네일로 */
+function toJpeg(src, w, h, max = 1600){
+  const k = Math.min(1, max / Math.max(w, h)), c = document.createElement('canvas');
+  c.width = Math.round(w * k); c.height = Math.round(h * k);
+  c.getContext('2d').drawImage(src, 0, 0, c.width, c.height);
+  return new Promise(r => c.toBlob(r, 'image/jpeg', .86));
+}
+async function shrink(file){
+  if (/gif|svg/.test(file.type)) return file;
+  const bmp = await createImageBitmap(file);
+  return toJpeg(bmp, bmp.width, bmp.height);
+}
+function posterOf(file){
+  return new Promise((ok, no) => {
+    const v = document.createElement('video'); v.muted = true; v.playsInline = true; v.preload = 'auto';
+    v.src = URL.createObjectURL(file);
+    v.onloadedmetadata = () => { v.currentTime = Math.min(1, (v.duration || 2) / 3); };
+    v.onseeked = async () => ok(await toJpeg(v, v.videoWidth, v.videoHeight, 1000));
+    v.onerror = () => no(new Error('영상을 읽지 못했어요. mp4 파일인지 확인해 주세요.'));
+  });
+}
+function nextTitle(type){
+  const n = DATA.items.filter(it => it.type === type)
+    .map(it => +((it.title || '').match(/(\d+)\s*$/) || [0, 0])[1]).reduce((a, b) => Math.max(a, b), 0);
+  return `${type.toUpperCase()} — ${String(n + 1).padStart(2, '0')}`;
+}
+const stamp = () => new Date().toISOString().replace(/\D/g, '').slice(0, 14);
+const ytId = u => (u.match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/) || [])[1];
+
+$('#upF').addEventListener('submit', async e => {
+  e.preventDefault();
+  const files = [...$('#upFile').files], link = $('#upLink').value.trim();
+  if (!files.length && !link) return say('#upMsg', '파일을 고르거나 유튜브 링크를 넣어주세요.', 'err');
+  const base = {date: ($('#upDate').value || '').replace(/-/g, '.'), note: $('#upNote').value.trim(), tags: $('#upTag').value ? [$('#upTag').value] : []};
+  const btn = $('#upBtn'); btn.disabled = true;
+  const added = [];
+  try {
+    for (const [i, file] of files.entries()) {
+      say('#upMsg', `올리는 중… ${i + 1} / ${files.length}`);
+      const id = stamp() + '-' + i;
+      if (file.type.startsWith('video/')) {
+        if (file.size > 90 * 1024 * 1024) throw new Error(`${file.name}: 90MB가 넘는 영상은 깃허브에 올릴 수 없어요. 유튜브 링크로 넣어주세요.`);
+        const ext = file.type.includes('webm') ? 'webm' : 'mp4';
+        const pos = await posterOf(file);
+        const src = `video/${id}.${ext}`, poster = `img/${id}-poster.jpg`;
+        await put(src, await b64(file), `영상 추가 ${src}`);
+        await put(poster, await b64(pos), `썸네일 추가 ${poster}`);
+        local[src] = URL.createObjectURL(file); local[poster] = URL.createObjectURL(pos);
+        added.push({type:'video', src, poster, title: nextTitle('video'), ...base}); DATA.items.unshift(added[added.length - 1]);
+      } else if (file.type.startsWith('image/')) {
+        const blob = await shrink(file);
+        const ext = blob.type === 'image/gif' ? 'gif' : 'jpg';
+        const src = `img/${id}.${ext}`;
+        await put(src, await b64(blob), `사진 추가 ${src}`);
+        local[src] = URL.createObjectURL(blob);
+        added.push({type:'photo', src, title: nextTitle('photo'), ...base}); DATA.items.unshift(added[added.length - 1]);
+      }
+    }
+    if (link) {
+      const yid = ytId(link);
+      added.push({type:'video', link, poster: yid ? `https://i.ytimg.com/vi/${yid}/hqdefault.jpg` : '', title: nextTitle('video'), ...base});
+      DATA.items.unshift(added[added.length - 1]);
+    }
+    say('#upMsg', '목록 저장 중…');
+    await saveData(`항목 ${added.length}개 추가`);
+    say('#upMsg', `${added.length}개 올렸어요. 사이트에는 1~2분 뒤 모두에게 보여요.`, 'ok');
+    $('#upFile').value = ''; $('#upLink').value = ''; $('#upNote').value = '';
+  } catch(err) {
+    say('#upMsg', err.message, 'err');
+    if (added.length) { try { await saveData(`항목 ${added.length}개 추가`); } catch(_) {} }
+  }
+  btn.disabled = false; render();
+});
+
+/* 목록: 순서 바꾸기, 지우기 */
+function renderList(){
+  $('#ilist').innerHTML = DATA.items.length ? DATA.items.map((it, i) => `
+    <div class="it">
+      <img src="${esc(thumbOf(it))}" alt="">
+      <div><b>${esc(it.title)}</b><small>${meta(it)}${(it.tags||[]).length ? ' · ' + esc(it.tags[0].toUpperCase()) : ''}</small></div>
+      <div class="acts">
+        <button data-up="${i}" aria-label="위로" ${i ? '' : 'disabled'}>↑</button>
+        <button class="del" data-del="${i}">삭제</button>
+      </div>
+    </div>`).join('') : '<div class="empty">아직 아무것도 없어요.</div>';
+}
+$('#ilist').addEventListener('click', async e => {
+  const up = e.target.closest('[data-up]'), del = e.target.closest('[data-del]');
+  if (!up && !del) return;
+  const btns = $('#ilist').querySelectorAll('button');
+  try {
+    if (up) {
+      const i = +up.dataset.up; if (!i) return;
+      [DATA.items[i - 1], DATA.items[i]] = [DATA.items[i], DATA.items[i - 1]];
+      render(); btns.forEach(b => b.disabled = true);
+      say('#listMsg', '저장 중…'); await saveData('순서 변경'); say('#listMsg', '순서를 바꿨어요.', 'ok');
+    } else {
+      if (!del.classList.contains('sure')) { del.classList.add('sure'); del.textContent = '정말?'; return; }
+      const it = DATA.items.splice(+del.dataset.del, 1)[0];
+      render(); say('#listMsg', '지우는 중…');
+      await saveData(`${it.title} 삭제`);
+      for (const p of [it.src, it.poster]) if (p && !/^https?:/.test(p) && !DATA.items.some(x => x.src === p || x.poster === p)) await remove(p, `${p} 삭제`);
+      say('#listMsg', `${it.title}을(를) 지웠어요.`, 'ok');
+    }
+  } catch(err) { say('#listMsg', err.message, 'err'); }
+  renderList();
+});
+
+$('#pwF').addEventListener('submit', async e => {
+  e.preventDefault();
+  if ($('#pw1').value !== $('#pw2').value) return say('#pwMsg', '두 비밀번호가 달라요.', 'err');
+  const old = DATA.admin;
+  DATA.admin = await hash($('#pw1').value);
+  try { say('#pwMsg', '저장 중…'); await saveData('관리자 비밀번호 변경'); say('#pwMsg', '바꿨어요. 다음부터 새 비밀번호로 들어와요.', 'ok'); e.target.reset(); }
+  catch(err) { DATA.admin = old; say('#pwMsg', err.message, 'err'); }
+});
+
+/* 시작: data.json 읽기 */
+render();
+fetch('data.json?t=' + Date.now(), {cache: 'no-store'})
+  .then(r => r.ok ? r.json() : Promise.reject())
+  .then(j => { if (j && Array.isArray(j.items)) { DATA = {admin: j.admin || SAMPLE.admin, items: j.items}; render(); } })
+  .catch(() => {})
+  .finally(() => { let s = null; try { s = sessionStorage.getItem('juun-admin'); } catch(_) {} if (s) { $('#adm').classList.add('on'); enter(); } });
+}
+</script>
+</body>
+</html>

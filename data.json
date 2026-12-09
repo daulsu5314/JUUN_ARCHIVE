@@ -1,0 +1,49 @@
+{
+  "admin": "3b0450ef7691f3afb3fb84f1fce24e285ff358285a00825df9d469c4590f7c0e",
+  "items": [
+    {
+      "type": "photo",
+      "src": "img/photo-01.jpg",
+      "title": "PHOTO — 01",
+      "date": "",
+      "note": "샘플 사진",
+      "tags": [
+        "solo"
+      ],
+      "sample": true
+    },
+    {
+      "type": "photo",
+      "src": "img/photo-02.jpg",
+      "title": "PHOTO — 02",
+      "date": "",
+      "note": "샘플 사진",
+      "tags": [
+        "solo"
+      ],
+      "sample": true
+    },
+    {
+      "type": "photo",
+      "src": "img/photo-03.jpg",
+      "title": "PHOTO — 03",
+      "date": "",
+      "note": "샘플 사진",
+      "tags": [
+        "solo"
+      ],
+      "sample": true
+    },
+    {
+      "type": "photo",
+      "src": "img/photo-04.jpg",
+      "title": "PHOTO — 04",
+      "date": "",
+      "note": "샘플 사진",
+      "tags": [
+        "solo"
+      ],
+      "sample": true
+    }
+  ]
+}
