@@ -37,21 +37,6 @@
   "items": [
     {
       "type": "photo",
-      "images": [
-        "img/20261209150604-1.jpg"
-      ],
-      "title": "야르렁",
-      "source": "위버스",
-      "date": "2026.12.09",
-      "hashtags": [
-        "출근길"
-      ],
-      "tags": [
-        "solo"
-      ]
-    },
-    {
-      "type": "photo",
       "src": "img/photo-01.jpg",
       "title": "PHOTO — 01",
       "date": "",

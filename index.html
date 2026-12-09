@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JUUN Archive</title>
+<title>JUUN GALLERY</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 1.5C17.2 10.2 21.8 14.8 30.5 16C21.8 17.2 17.2 21.8 16 30.5C14.8 21.8 10.2 17.2 1.5 16C10.2 14.8 14.8 10.2 16 1.5Z' fill='%23b9a6f0'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="64x64" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <meta name="claude:search" content="A personal photo and video archive page for JUUN. A big bold JUUN wordmark sits behind a cut-out photo with a thin lavender orbit, followed by a Recent Updates grid you can filter by photo, video, solo and unit, with a full-screen viewer. Navy and lavender on white, like a fan archive or idol photo gallery.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,500;0,700;0,800;1,800&display=swap">
@@ -650,9 +653,9 @@ function route(){
   document.body.dataset.view = vw === 'home' ? 'home' : 'arc';
   if (vw !== 'home') {
     $('#arcT').textContent = PAGES[vw][0];
-    document.title = `${PAGES[vw][0]} · JUUN Archive`;
+    document.title = `${PAGES[vw][0]} · JUUN GALLERY`;
     renderArc();
-  } else document.title = 'JUUN Archive';
+  } else document.title = 'JUUN GALLERY';
   if (moved && vw !== 'home') window.scrollTo(0, 0);
   else if (vw === 'home' && !$('#adm').classList.contains('on')) window.scrollTo(0, 0);
 }
@@ -712,10 +715,11 @@ function enter(){
 function today(){ const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; }
 
 /* 깃허브 연결 */
+const REPO = {o: 'daulsu5314', r: 'JUUN_ARCHIVE'};   // 이 사이트의 깃허브 저장소
 function gset(){
   let s = {}; try { s = JSON.parse(store.get('juun-gh') || '{}'); } catch(e) {}
   const h = location.hostname, seg = location.pathname.split('/').filter(Boolean);
-  const auto = h.endsWith('.github.io') ? {o: h.split('.')[0], r: seg[0] && !seg[0].includes('.') ? seg[0] : h} : {o:'', r:''};
+  const auto = h.endsWith('.github.io') ? {o: h.split('.')[0], r: seg[0] && !seg[0].includes('.') ? seg[0] : h} : {o: REPO.o, r: REPO.r};
   return {o: s.o || auto.o, r: s.r || auto.r, b: s.b || 'main', t: s.t || ''};
 }
 $('#ghSave').addEventListener('click', () => {
