@@ -124,7 +124,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   </div>
   <div class="grid" id="grid"></div>
   <div class="more" id="homeMore"></div>
-  <p class="note" id="sampleNote">지금 보이는 사진은 샘플이에요.</p>
 </main>
 
 <style>
@@ -203,12 +202,14 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 <style>
 .foot{border-top:1px solid var(--line);padding:28px max(5vw,18px) 36px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;color:var(--mute);font-size:14px}
+.foot .fmid{text-align:center;line-height:1.7}.foot .fmid b{color:var(--ink);font-weight:700}
+@media(max-width:700px){.foot .fmid{text-align:left}}
 .foot .logo{color:var(--ink);font-size:22px}
 .adm-open{font-size:13px;color:var(--mute);text-decoration:underline;padding:12px 0}
 </style>
 <footer class="foot">
   <a class="logo" href="#">JUUN.</a>
-  <span>팬이 만든 비공식 아카이브 · 사진과 영상의 저작권은 각 원작자에게 있어요</span>
+  <span class="fmid">팬이 만든 비공식 아카이브 · 사진과 영상의 저작권은 각 원작자에게 있어요<br>문의사항은 <b>@juunney</b> 로 연락 보내주세요</span>
   <button class="adm-open" id="admOpen">관리자</button>
 </footer>
 
@@ -216,6 +217,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .adm{display:none;background:var(--hero);border-top:1px solid var(--line)}
 .adm.on{display:block}
 .adm .in{max-width:880px;margin:0 auto;padding:clamp(28px,4vw,56px) max(5vw,18px)}
+.admh{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:6px}.admh h3{margin:0!important}
+.admx{font-size:14px;font-weight:700;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:10px 16px;min-height:44px}
+.admx:hover{background:var(--card)}
 .adm h3{font:800 28px/1.1 "Inter Tight",sans-serif;letter-spacing:-.02em;margin:0 0 6px}
 .adm h4{font-size:17px;margin:32px 0 12px}
 .adm .hint{font-size:14px;color:var(--mute);margin:0 0 16px}
@@ -269,10 +273,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .ib2{width:40px;height:40px;border-radius:50%;background:var(--card)}
 .edb{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}
 #edCov{grid-template-columns:repeat(auto-fill,minmax(72px,1fr))}
-.ltools{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;margin-bottom:10px}
+.ltools{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin-bottom:10px}
 .lcats{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
 .ltools input,.ltools select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
-@media(max-width:600px){.ltools{grid-template-columns:1fr 1fr}.ltools input{grid-column:1/-1}}
+@media(max-width:600px){.ltools{grid-template-columns:1fr}}
 .lsel{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:14px;color:var(--mute);margin-bottom:4px}
 .lsel button:not(.btn){text-decoration:underline;padding:10px 0;font-size:14px}
 .lsel #lByDate.sure{color:#d0405a;font-weight:700}
@@ -305,12 +309,28 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .seg button{font-weight:700;font-size:15px;padding:10px 22px;border-radius:9px;color:var(--mute);min-height:44px}
 .seg button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 4px rgb(0 0 0/.08)}
 .seg.sm button{font-size:14px;padding:9px 16px}
+.pf .seg{justify-self:start}
 .pv{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
 .pv:empty{display:none}
 .pv.one{grid-template-columns:minmax(0,220px);margin-top:10px}
 .pv figure{position:relative;margin:0;aspect-ratio:3/4;border-radius:10px;overflow:hidden;background:var(--card);cursor:pointer;outline:3px solid transparent;outline-offset:-3px}
 .pv figure.cv{outline-color:var(--lav)}
 .pv img,.pv video{width:100%;height:100%;object-fit:cover;display:block}
+.linkrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.linkrow textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;resize:vertical}
+.pv .lk{position:absolute;left:6px;bottom:6px;font:700 11px/1 Pretendard,sans-serif;background:rgb(8 12 28/.6);color:#fff;border-radius:99px;padding:5px 8px}
+.pv figure.bad img{opacity:.15}.pv figure.bad::after{content:'불러올 수 없는 링크';position:absolute;inset:auto 6px 30px;font-size:11px;color:#d0405a;text-align:center}
+.fp{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:16px;align-items:start;margin-top:10px}
+@media(max-width:560px){.fp{grid-template-columns:minmax(0,1fr)}}
+.fpv{border-radius:10px;overflow:hidden;background:#000;aspect-ratio:9/16;max-height:340px}
+.fpv video{width:100%;height:100%;object-fit:contain;display:block}
+.fpc{display:grid;gap:10px}
+.fpc input[type=range]{width:100%;accent-color:var(--ink);min-height:36px}
+.fpr{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:14px;color:var(--mute)}
+.fpr .fpt{margin-right:auto;font-variant-numeric:tabular-nums}
+.fpr .btn{padding:8px 12px;min-height:40px;font-size:13px}
+.fpo{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mute)}
+.fpo img{width:72px;height:96px;object-fit:cover;border-radius:8px;background:var(--card);outline:3px solid var(--lav);outline-offset:-3px}
 .pv .cvb{position:absolute;left:6px;top:6px;font:700 11px/1 Pretendard,sans-serif;background:var(--lav);color:#1b2f66;border-radius:99px;padding:5px 8px}
 .pv .rm{position:absolute;right:4px;top:4px;width:32px;height:32px;border-radius:50%;background:rgb(0 0 0/.55);color:#fff;font-size:14px}
 .pv .dur{position:absolute;left:6px;bottom:6px;font-size:12px;color:#fff;background:rgb(0 0 0/.55);border-radius:6px;padding:3px 6px}
@@ -326,7 +346,7 @@ details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
 </style>
 <section class="adm" id="adm" aria-label="관리자">
   <div class="in">
-    <h3>관리자</h3>
+    <div class="admh"><h3>관리자</h3><button type="button" class="admx" id="admClose" aria-label="관리자 창 닫기">닫기 ✕</button></div>
     <div id="admLogin">
       <p class="hint">비밀번호를 입력하면 사진과 영상을 올리고 지울 수 있어요.</p>
       <form class="box" id="loginF">
@@ -356,7 +376,7 @@ details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
       <div class="box use" id="useBox">
         <div class="use-top"><b id="useNum">—</b><span id="useTxt">깃허브 연결 후 표시돼요</span></div>
         <div class="bar" id="useBar"><i></i></div>
-        <p class="hint" style="margin:0">깃허브 페이지는 1GB까지 쓸 수 있어요. 지운 파일도 기록에 남아서 용량이 줄지 않아요. 깃허브가 계산하는 값이라 몇 분 늦게 바뀔 수 있어요. <button class="adm-open" id="useRe" type="button">새로고침</button></p>
+        <p class="hint" style="margin:0">Vercel로 배포해서 깃허브 저장소 기준으로 5GB까지 쓸 수 있어요(1GB까지가 가장 쾌적). 파일 하나는 100MB 이하여야 해요. 지운 파일도 기록에 남아서 용량이 줄지 않아요. 깃허브가 계산하는 값이라 몇 분 늦게 바뀔 수 있어요. <button class="adm-open" id="useRe" type="button">새로고침</button></p>
       </div>
 
       <h4>새로 올리기</h4>
@@ -368,7 +388,15 @@ details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
 
         <div id="pPane">
           <label class="fld">사진 (여러 장 가능)<input type="file" id="pFiles" accept="image/*" multiple></label>
-          <p class="hint" style="margin:8px 0 10px">사진을 누르면 <b>대표 이미지</b>로 정해져요. 목록에는 대표 이미지가 보이고, 열면 전부 넘겨볼 수 있어요.</p>
+          <div class="fld pf" style="margin-top:12px"><span>화질</span>
+            <div class="seg sm" role="group" aria-label="화질" style="margin:0">
+              <button type="button" data-q="hq" aria-pressed="true">고화질 (추천)</button>
+              <button type="button" data-q="orig" aria-pressed="false">원본 그대로</button>
+              <button type="button" data-q="lite" aria-pressed="false">가볍게</button>
+            </div>
+            <small class="hint" id="qHint" style="margin:0"></small>
+          </div>
+          <p class="hint" style="margin:10px 0 10px">사진을 누르면 <b>대표 이미지</b>로 정해져요. 목록에는 대표 이미지가 보이고, 열면 전부 넘겨볼 수 있어요.</p>
           <div class="pv" id="pPrev"></div>
         </div>
 
@@ -390,6 +418,7 @@ details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
           <label class="fld">날짜<input type="date" id="upDate"></label>
           <label class="fld">분류<select id="upTag"></select></label>
         </div>
+        <label class="fld">링크 <small style="font-weight:400;color:var(--mute)">(선택 · 이 사진/영상이 올라온 위버스 글, X·인스타 게시물 등 · 크게 보기에서 "링크 열기"로 나와요)</small><input id="upUrl" placeholder="https://weverse.io/…" inputmode="url"></label>
         <div class="fld pf"><span>출처 <small>하나 고르기</small></span><div class="picks" id="upSrcPick"></div></div>
         <div class="fld pf"><span>해시태그 <small>여러 개 고르기</small></span><div class="picks" id="upTagPick"></div></div>
         <p class="warnbox" id="vidWarn"></p>
@@ -424,10 +453,9 @@ details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
       <h4>올라간 목록 <small style="font-weight:400;color:var(--mute)" id="lCount"></small></h4>
       <div class="ltools" id="lTools">
         <input type="search" id="lQ" placeholder="제목, 출처, #해시태그, 날짜로 찾기" aria-label="목록 검색">
-        <select id="lType" aria-label="종류"><option value="">종류 전체</option><option value="photo">사진</option><option value="youtube">유튜브</option><option value="reel">릴스</option></select>
         <select id="lSort" aria-label="정렬"><option value="site">사이트 순서</option><option value="new">날짜 최신순</option><option value="old">날짜 오래된순</option></select>
       </div>
-      <div class="lcats" id="lCatTabs" role="group" aria-label="분류"></div>
+      <div class="lcats" id="lCatTabs" role="group" aria-label="종류"></div>
       <div class="lsel">
         <button type="button" id="lAll">이 페이지 전체 선택</button>
         <button type="button" id="lByDate">사이트 순서를 날짜순으로 맞추기</button>
@@ -457,11 +485,13 @@ details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
   <form id="edF">
     <div class="edh"><b id="edHead">수정</b><button type="button" class="ib2" id="edX" aria-label="닫기">✕</button></div>
     <div id="edCovWrap"><p class="hint" style="margin:0 0 6px">대표 이미지 (눌러서 바꾸기)</p><div class="pv" id="edCov"></div></div>
+    <div id="edPosWrap" hidden><p class="hint" style="margin:0"><b>릴스 썸네일 바꾸기</b></p><div id="edPos"></div></div>
     <div class="row" style="margin-top:12px">
       <label class="fld">제목<input id="edT" maxlength="60" required></label>
       <label class="fld">날짜<input type="date" id="edD"></label>
       <label class="fld">분류<select id="edC"></select></label>
     </div>
+    <label class="fld" style="margin-top:4px">링크<input id="edU" placeholder="https://…" inputmode="url"></label>
     <div class="fld pf"><span>출처</span><div class="picks" id="edSrcPick"></div></div>
     <div class="fld pf"><span>해시태그</span><div class="picks" id="edTagPick"></div></div>
     <div class="edb"><button type="button" class="btn ghost" id="edCancel">취소</button><button class="btn" id="edSave">저장</button></div>
@@ -535,7 +565,7 @@ const catName = id => (DATA.cats.find(c => c.id === id) || {}).name || '';
 const catOf = it => (it.tags || []).map(catName).filter(Boolean)[0] || '';
 const imgs = it => it.images || (it.type === 'photo' && it.src ? [it.src] : []);
 const kindOf = it => it.type === 'photo' ? 'photo' : it.kind || (it.link ? 'youtube' : 'reel');
-const thumbOf = it => view((it.type === 'photo' ? imgs(it)[0] : it.poster) || '');
+const thumbOf = it => view((it.type === 'photo' ? it.thumb || imgs(it)[0] : it.poster) || '');
 const meta = it => `${esc(it.date || '날짜 미등록')}${it.source ? ' · ' + esc(it.source) : it.note ? ' · ' + esc(it.note) : ''}`;
 const badgeOf = it => it.type === 'photo' ? (imgs(it).length > 1 ? `<span class="badge">▦ ${imgs(it).length}</span>` : '')
   : `<span class="badge">${kindOf(it) === 'youtube' ? 'YouTube' : 'REELS'}</span>`;
@@ -550,7 +580,6 @@ function render(){
   const sel = $('#upTag'), keep = sel.value;
   sel.innerHTML = '<option value="">없음</option>' + DATA.cats.map(c => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('');
   sel.value = DATA.cats.some(c => c.id === keep) ? keep : '';
-  $('#sampleNote').hidden = !items.some(it => it.sample);
   const HOME_N = 8, full = shown.length;
   shown = shown.slice(0, HOME_N);
   $('#count').textContent = `${full}개`;
@@ -580,7 +609,8 @@ function open(i, list, sIdx = 0){
   if (si < 0) si = Math.max(0, pics.length - 1);
   $('#lbT').textContent = it.title;
   const tags = (it.hashtags || []).map(h => `<button class="ht" data-ht="${esc(h)}">#${esc(h)}</button>`).join(' ');
-  $('#lbN').innerHTML = `${meta(it)}${tags ? '<br>' + tags : ''}<br><small>${pics.length > 1 ? `사진 ${si + 1}/${pics.length} · ` : ''}${cur + 1} / ${lbList.length}</small>`;
+  const orig = it.url ? ` · <a class="ext" href="${esc(it.url)}" target="_blank" rel="noopener">링크 열기 ↗</a>` : '';
+  $('#lbN').innerHTML = `${meta(it)}${orig}${tags ? '<br>' + tags : ''}<br><small>${pics.length > 1 ? `사진 ${si + 1}/${pics.length} · ` : ''}${cur + 1} / ${lbList.length}</small>`;
   const k = kindOf(it);
   if (k === 'reel') {
     m.innerHTML = `<video src="${esc(view(it.src))}" poster="${esc(view(it.poster || ''))}" controls playsinline autoplay muted loop></video>`;
@@ -688,6 +718,10 @@ async function hash(t){
 }
 const say = (id, text, kind='') => { const el = $(id); el.textContent = text; el.className = 'msg ' + kind; };
 
+$('#admClose').addEventListener('click', () => {
+  $('#adm').classList.remove('on');
+  $('.foot').scrollIntoView({block: 'end'});
+});
 $('#admOpen').addEventListener('click', () => {
   $('#adm').classList.add('on');
   $('#adm').scrollIntoView({behavior:'smooth'});
@@ -710,7 +744,7 @@ function enter(){
   $('#ghO').value = gh.o; $('#ghR').value = gh.r; $('#ghB').value = gh.b; $('#ghT').value = gh.t;
   $('#ghSet').open = !gh.t;
   $('#upDate').value = today();
-  renderList(); renderCats(); loadUsage(); setKind(upKind);
+  renderList(); renderCats(); loadUsage(); setKind(upKind); setQ(qMode);
 }
 function today(){ const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; }
 
@@ -726,7 +760,7 @@ $('#ghSave').addEventListener('click', () => {
   store.set('juun-gh', JSON.stringify({o:$('#ghO').value.trim(), r:$('#ghR').value.trim(), b:$('#ghB').value.trim() || 'main', t:$('#ghT').value.trim()}));
   say('#ghMsg', '저장했어요.', 'ok'); loadUsage();
 });
-const LIMIT = 1024 * 1024 * 1024;
+const LIMIT = 5 * 1024 * 1024 * 1024, SOFT = 1024 * 1024 * 1024;   // 깃허브 저장소: 1GB 권장, 5GB 이하 강력 권장
 const mb = n => n >= 1024 * 1024 * 1024 ? (n / 1024 / 1024 / 1024).toFixed(2) + 'GB' : (n / 1024 / 1024).toFixed(n < 10 * 1024 * 1024 ? 1 : 0) + 'MB';
 let used = null;
 async function loadUsage(){
@@ -744,9 +778,9 @@ async function loadUsage(){
 function showUsage(){
   if (used == null) return;
   const pct = Math.min(100, used / LIMIT * 100);
-  $('#useNum').textContent = `${mb(used)} / 1GB`;
-  $('#useTxt').textContent = pct >= 90 ? '거의 다 찼어요. 영상은 유튜브 링크로 넣어주세요.' : pct >= 70 ? `${pct.toFixed(0)}% 사용 · 영상 파일은 줄이는 게 좋아요` : `${pct.toFixed(0)}% 사용 · 여유 ${mb(LIMIT - used)}`;
-  $('#useBar').className = 'bar' + (pct >= 90 ? ' full' : pct >= 70 ? ' warn' : '');
+  $('#useNum').textContent = `${mb(used)} / 5GB`;
+  $('#useTxt').textContent = pct >= 80 ? '거의 다 찼어요. 영상은 유튜브 링크로 넣고, 외부 저장소로 옮길 때예요.' : used >= SOFT ? `${pct.toFixed(0)}% 사용 · 1GB를 넘어서 저장소가 조금 느려질 수 있어요` : `${pct.toFixed(0)}% 사용 · 여유 ${mb(LIMIT - used)}`;
+  $('#useBar').className = 'bar' + (pct >= 80 ? ' full' : used >= SOFT ? ' warn' : '');
   $('#useBar i').style.width = Math.max(pct, 1) + '%';
 }
 $('#useRe').addEventListener('click', loadUsage);
@@ -797,11 +831,39 @@ function toJpeg(src, w, h, max = 1600, type = 'image/jpeg'){
     c.toBlob(r, 'image/jpeg', .86);                  // WebP를 못 만드는 브라우저는 JPG로
   }, type, type === 'image/webp' ? .82 : .86));
 }
+/* 화질: 고화질 = 긴 쪽 2560px 고품질 WebP / 원본 그대로 / 가볍게 = 1600px */
+const QUALITY = {
+  hq:   {max: 2560, q: .92, hint: '긴 쪽 2560px로 선명하게 저장해요. 한 장 보통 0.5~1.5MB예요.'},
+  orig: {max: 0,    q: 1,   hint: '받은 파일을 손대지 않고 그대로 올려요. 위버스 원본은 한 장 3~10MB라 용량을 많이 써요.'},
+  lite: {max: 1600, q: .82, hint: '긴 쪽 1600px로 가볍게 저장해요. 한 장 보통 0.2~0.4MB예요.'}
+};
+let qMode = 'hq';
+try { qMode = QUALITY[store.get('juun-q')] ? store.get('juun-q') : 'hq'; } catch(e) {}
+function setQ(m){
+  qMode = m; store.set('juun-q', m);
+  document.querySelectorAll('[data-q]').forEach(b => b.setAttribute('aria-pressed', b.dataset.q === m));
+  $('#qHint').textContent = QUALITY[m].hint;
+}
+document.querySelectorAll('[data-q]').forEach(b => b.addEventListener('click', () => setQ(b.dataset.q)));
+const BROWSER_OK = /^image\/(jpeg|png|webp|gif|avif)$/;
+function toImg(src, w, h, max, type, q){
+  const k = max ? Math.min(1, max / Math.max(w, h)) : 1, c = document.createElement('canvas');
+  c.width = Math.round(w * k); c.height = Math.round(h * k);
+  const g = c.getContext('2d'); g.imageSmoothingQuality = 'high'; g.drawImage(src, 0, 0, c.width, c.height);
+  return new Promise(r => c.toBlob(b => b && b.type === type ? r(b) : c.toBlob(r, 'image/jpeg', Math.min(q, .92)), type, q));
+}
 async function shrink(file){
   if (/gif|svg/.test(file.type)) return file;
-  const bmp = await createImageBitmap(file);
-  return toJpeg(bmp, bmp.width, bmp.height, 1600, 'image/webp');
+  if (qMode === 'orig' && BROWSER_OK.test(file.type)) return file;          // 원본 그대로 (아이폰 HEIC 등은 변환)
+  const bmp = await createImageBitmap(file), Q = QUALITY[qMode === 'orig' ? 'hq' : qMode];
+  return toImg(bmp, bmp.width, bmp.height, Q.max, 'image/webp', Q.q);
 }
+async function makeThumb(blobOrUrl){
+  const blob = typeof blobOrUrl === 'string' ? await (await fetch(blobOrUrl)).blob() : blobOrUrl;
+  const bmp = await createImageBitmap(blob);
+  return toImg(bmp, bmp.width, bmp.height, 720, 'image/webp', .8);
+}
+const extOf = t => ({'image/gif':'gif','image/webp':'webp','image/svg+xml':'svg','image/png':'png','image/avif':'avif'})[t] || 'jpg';
 function nextTitle(type){
   const n = DATA.items.filter(it => it.type === type)
     .map(it => +((it.title || '').match(/(\d+)\s*$/) || [0, 0])[1]).reduce((a, b) => Math.max(a, b), 0);
@@ -830,8 +892,8 @@ document.querySelectorAll('[data-v]').forEach(b => b.addEventListener('click', (
 function renderPicks(){
   $('#pPrev').innerHTML = pSel.map((p, n) => `
     <figure class="${n === 0 ? 'cv' : ''}" data-n="${n}" title="눌러서 대표 이미지로">
-      <img src="${p.url}" alt="">
-      ${n === 0 ? '<span class="cvb">대표</span>' : ''}
+      <img src="${esc(p.url)}" alt="" onerror="this.parentNode.classList.add('bad')">
+      ${n === 0 ? '<span class="cvb">대표</span>' : ''}${p.link ? '<span class="lk">링크</span>' : ''}
       <button type="button" class="rm" data-rm="${n}" aria-label="빼기">✕</button>
     </figure>`).join('');
 }
@@ -839,6 +901,7 @@ $('#pFiles').addEventListener('change', e => {
   for (const file of e.target.files) if (file.type.startsWith('image/')) pSel.push({file, url: URL.createObjectURL(file)});
   e.target.value = ''; renderPicks();
 });
+const okUrl = u => { try { const x = new URL(u); return /^https?:$/.test(x.protocol) ? x.href : ''; } catch(_) { return ''; } };
 $('#pPrev').addEventListener('click', e => {
   const rm = e.target.closest('[data-rm]');
   if (rm) { pSel.splice(+rm.dataset.rm, 1); return renderPicks(); }
@@ -850,6 +913,32 @@ $('#upLink').addEventListener('input', () => {
   const id = ytId($('#upLink').value);
   $('#ytPrev').innerHTML = id ? `<figure><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt=""></figure>` : '';
 });
+/* 영상에서 원하는 장면을 골라 썸네일 만들기 */
+function framePicker(box, src, startAt, onPick){
+  box.innerHTML = `
+    <div class="fp">
+      <div class="fpv"><video src="${esc(src)}" muted playsinline preload="auto" crossorigin="anonymous"></video></div>
+      <div class="fpc">
+        <p class="hint" style="margin:0">슬라이더를 움직여 <b>썸네일로 쓸 장면</b>을 골라요.</p>
+        <input type="range" min="0" step="0.04" value="0" aria-label="썸네일 장면 위치">
+        <div class="fpr"><span class="fpt">0.0초</span><button type="button" class="btn ghost fpb">◀ 0.1초</button><button type="button" class="btn ghost fpf">0.1초 ▶</button></div>
+        <div class="fpo"><span>썸네일</span><img alt="선택한 썸네일"></div>
+      </div>
+    </div>`;
+  const v = box.querySelector('video'), r = box.querySelector('input'), t = box.querySelector('.fpt'), o = box.querySelector('.fpo img');
+  let timer = 0;
+  const grab = async () => {
+    try {
+      const b = await toJpeg(v, v.videoWidth, v.videoHeight, 1000);
+      o.src = URL.createObjectURL(b); onPick(b, v.currentTime);
+    } catch(e) { box.querySelector('.hint').textContent = '이 영상에서는 장면을 가져올 수 없어요. 사이트(깃허브 주소)에서 다시 해보세요.'; }
+  };
+  v.addEventListener('loadedmetadata', () => { r.max = v.duration.toFixed(2); r.value = Math.min(startAt, v.duration); v.currentTime = +r.value; });
+  v.addEventListener('seeked', () => { t.textContent = `${v.currentTime.toFixed(1)}초 / ${v.duration.toFixed(1)}초`; clearTimeout(timer); timer = setTimeout(grab, 80); });
+  r.addEventListener('input', () => { v.currentTime = +r.value; });
+  box.querySelector('.fpb').addEventListener('click', () => { r.value = Math.max(0, +r.value - .1); v.currentTime = +r.value; });
+  box.querySelector('.fpf').addEventListener('click', () => { r.value = Math.min(+r.max, +r.value + .1); v.currentTime = +r.value; });
+}
 function readVideo(file){
   return new Promise((ok, no) => {
     const v = document.createElement('video'); v.muted = true; v.playsInline = true; v.preload = 'auto';
@@ -867,7 +956,9 @@ $('#rFile').addEventListener('change', async e => {
     if (r.dur > 20.5) { e.target.value = ''; say('#upMsg', `영상이 ${Math.round(r.dur)}초예요. 20초 이하로 잘라서 올려주세요.`, 'err'); return warnReel(); }
     if (file.size > 50 * 1024 * 1024) { e.target.value = ''; say('#upMsg', `파일이 ${mb(file.size)}예요. 50MB 이하로 올려주세요.`, 'err'); return warnReel(); }
     reel = {file, ...r};
-    $('#rPrev').innerHTML = `<figure><video src="${r.url}" muted loop autoplay playsinline></video><span class="dur">${r.dur.toFixed(1)}초 · ${mb(file.size)}</span></figure>`;
+    $('#rPrev').classList.remove('pv', 'one');
+    $('#rPrev').innerHTML = `<p class="hint" style="margin:8px 0 0">${r.dur.toFixed(1)}초 · ${mb(file.size)}</p><div id="rPick"></div>`;
+    framePicker($('#rPick'), r.url, Math.min(r.dur * .3, 3), b => { if (reel) reel.poster = b; });
   } catch(err) { e.target.value = ''; say('#upMsg', err.message, 'err'); }
   warnReel();
 });
@@ -881,9 +972,9 @@ function warnReel(){
 }
 function resetForm(){
   pSel = []; reel = null; renderPicks();
-  for (const id of ['#upLink', '#rFile', '#upTitle']) $(id).value = '';
+  for (const id of ['#upLink', '#rFile', '#upTitle', '#upUrl']) $(id).value = '';
   upSrc.set([]); upTags.set([]);
-  $('#ytPrev').innerHTML = ''; $('#rPrev').innerHTML = ''; setKind(upKind);
+  $('#ytPrev').innerHTML = ''; $('#rPrev').innerHTML = ''; $('#rPrev').classList.add('pv', 'one'); setKind(upKind);
 }
 const parseTags = t => [...new Set(t.split(/[\s,#]+/).map(x => x.trim()).filter(Boolean))].slice(0, 20);
 
@@ -897,6 +988,7 @@ $('#upF').addEventListener('submit', async e => {
   const type = k === 'photo' ? 'photo' : 'video';
   const base = {
     title: $('#upTitle').value.trim() || nextTitle(type),
+    url: okUrl($('#upUrl').value.trim()),
     source: upSrc.sel[0] || '',
     date: ($('#upDate').value || '').replace(/-/g, '.'),
     hashtags: [...upTags.sel],
@@ -909,9 +1001,27 @@ $('#upF').addEventListener('submit', async e => {
       const images = [];
       for (const [n, p] of pSel.entries()) {
         say('#upMsg', `사진 올리는 중… ${n + 1} / ${pSel.length}`);
-        const blob = await shrink(p.file), src = `img/${id}-${n + 1}.${({'image/gif':'gif','image/webp':'webp','image/svg+xml':'svg'})[blob.type] || 'jpg'}`;
+        if (p.link) {                                              // 링크 사진: 파일은 안 올리고 주소만 저장
+          images.push(p.link);
+          if (n === 0) {
+            try {                                                  // 사이트가 허락하면 썸네일도 만들어요
+              const tb = await makeThumb(p.link), thumb = `img/${id}-thumb.${extOf(tb.type)}`;
+              await put(thumb, await b64(tb), `썸네일 추가 ${thumb}`);
+              local[thumb] = URL.createObjectURL(tb); bytes += tb.size; base.thumb = thumb;
+            } catch(_) {}
+          }
+          continue;
+        }
+        const blob = await shrink(p.file), src = `img/${id}-${n + 1}.${extOf(blob.type)}`;
         await put(src, await b64(blob), `사진 추가 ${src}`);
         local[src] = URL.createObjectURL(blob); images.push(src); bytes += blob.size;
+        if (n === 0) {                                               // 목록용 작은 썸네일 (대표 이미지)
+          try {
+            const tb = await makeThumb(blob), thumb = `img/${id}-thumb.${extOf(tb.type)}`;
+            await put(thumb, await b64(tb), `썸네일 추가 ${thumb}`);
+            local[thumb] = URL.createObjectURL(tb); bytes += tb.size; base.thumb = thumb;
+          } catch(_) {}
+        }
       }
       item = {type, images, ...base};
     } else if (k === 'youtube') {
@@ -1035,10 +1145,9 @@ const PER = 25;
 let lPage = 0, lSel = new Set(), lCat = '';
 const dkey = it => (it.date || '').replace(/\D/g, '');
 function listFiltered(){
-  const q = $('#lQ').value.trim().toLowerCase(), t = $('#lType').value, c = lCat, srt = $('#lSort').value;
+  const q = $('#lQ').value.trim().toLowerCase(), t = lCat, srt = $('#lSort').value;
   const rows = DATA.items.map((it, i) => ({it, i})).filter(({it}) =>
-    (!t || kindOf(it) === t) &&
-    (!c || (c === '-' ? !(it.tags || []).length : (it.tags || []).includes(c))) &&
+    (!t || it.type === t) &&
     (!q || [it.title, it.source, it.note, it.date, catOf(it), ...(it.hashtags || []).map(h => '#' + h)].join(' ').toLowerCase().includes(q)));
   if (srt !== 'site') rows.sort((a, b) => {
     const x = dkey(a.it), y = dkey(b.it);
@@ -1048,9 +1157,8 @@ function listFiltered(){
   return rows;
 }
 function renderList(){
-  if (lCat && !DATA.cats.some(c => c.id === lCat)) lCat = '';
-  $('#lCatTabs').innerHTML = [...DATA.cats, {id: '', name: 'ALL'}].map(c =>
-    `<button type="button" class="pick" data-lc="${esc(c.id)}" aria-pressed="${c.id === lCat}">${esc(c.name)} <small>${c.id ? DATA.items.filter(it => (it.tags || []).includes(c.id)).length : DATA.items.length}</small></button>`).join('');
+  $('#lCatTabs').innerHTML = [{id: 'photo', name: 'PHOTO'}, {id: 'video', name: 'VIDEO'}, {id: '', name: 'ALL'}].map(c =>
+    `<button type="button" class="pick" data-lc="${c.id}" aria-pressed="${c.id === lCat}">${c.name} <small>${c.id ? DATA.items.filter(it => it.type === c.id).length : DATA.items.length}</small></button>`).join('');
   const rows = listFiltered(), pages = Math.max(1, Math.ceil(rows.length / PER));
   if (lPage >= pages) lPage = pages - 1;
   const part = rows.slice(lPage * PER, lPage * PER + PER);
@@ -1084,10 +1192,10 @@ async function commit(msg, done){
 }
 async function dropFiles(gone){
   for (const it of gone)
-    for (const p of new Set([...imgs(it), it.src, it.poster]))
-      if (p && !/^https?:/.test(p) && !DATA.items.some(x => imgs(x).includes(p) || x.src === p || x.poster === p)) await remove(p, `${p} 삭제`);
+    for (const p of new Set([...imgs(it), it.src, it.poster, it.thumb]))
+      if (p && !/^https?:/.test(p) && !DATA.items.some(x => imgs(x).includes(p) || x.src === p || x.poster === p || x.thumb === p)) await remove(p, `${p} 삭제`);
 }
-['#lQ', '#lType', '#lSort'].forEach(id => $(id).addEventListener('input', () => { lPage = 0; renderList(); }));
+['#lQ', '#lSort'].forEach(id => $(id).addEventListener('input', () => { lPage = 0; renderList(); }));
 $('#lCatTabs').addEventListener('click', e => { const b = e.target.closest('[data-lc]'); if (b) { lCat = b.dataset.lc; lPage = 0; renderList(); } });
 $('#lByDate').addEventListener('click', async e => {
   const b = e.currentTarget;
@@ -1143,18 +1251,29 @@ $('#ilist').addEventListener('click', async e => {
 });
 
 /* 수정 창 */
-let edItem = null, edCover = 0;
+let edItem = null, edCover = 0, edPoster = null, edPosterTouched = false;
 function openEdit(i){
   edItem = DATA.items[i]; edCover = 0;
   const it = edItem, pics = imgs(it);
   $('#edHead').textContent = it.title;
   $('#edT').value = it.title;
   $('#edD').value = (it.date || '').replace(/\./g, '-');
+  $('#edU').value = it.url || '';
   edSrc.set(it.source ? [it.source] : []);
   edTags.set(it.hashtags || []);
   $('#edC').innerHTML = '<option value="">없음</option>' + DATA.cats.map(c => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('');
   $('#edC').value = (it.tags || [])[0] || '';
   $('#edCovWrap').hidden = pics.length < 2;
+  edPoster = null;
+  const isReel = kindOf(it) === 'reel' && it.src;
+  $('#edPosWrap').hidden = !isReel;
+  $('#edPos').innerHTML = '';
+  edPosterTouched = false;
+  if (isReel) {
+    framePicker($('#edPos'), view(it.src), 0, b => { edPoster = b; });
+    $('#edPos').addEventListener('input', () => { edPosterTouched = true; }, {once: true});
+    $('#edPos').addEventListener('click', e => { if (e.target.closest('.fpb, .fpf')) edPosterTouched = true; });
+  }
   renderCover();
   say('#edMsg', '');
   $('#edDlg').showModal();
@@ -1174,9 +1293,32 @@ $('#edF').addEventListener('submit', async e => {
   it.date = ($('#edD').value || '').replace(/-/g, '.');
   it.hashtags = [...edTags.sel];
   it.tags = $('#edC').value ? [$('#edC').value] : [];
-  if (it.images && edCover) it.images.unshift(it.images.splice(edCover, 1)[0]);
+  it.url = okUrl($('#edU').value.trim());
+  const oldThumb = it.thumb, oldPoster = it.poster;
+  if (edPoster && edPosterTouched) {
+    try {
+      say('#edMsg', '썸네일 올리는 중…');
+      const pth = `img/${stamp()}-poster.jpg`;
+      await put(pth, await b64(edPoster), `릴스 썸네일 변경 ${pth}`);
+      local[pth] = URL.createObjectURL(edPoster); it.poster = pth;
+    } catch(err) { say('#edMsg', err.message, 'err'); return; }
+  }
+  if (it.images && edCover) {
+    it.images.unshift(it.images.splice(edCover, 1)[0]);
+    delete it.thumb;
+    try {
+      say('#edMsg', '대표 썸네일 만드는 중…');
+      const tb = await makeThumb(view(it.images[0])), thumb = `img/${stamp()}-thumb.${extOf(tb.type)}`;
+      await put(thumb, await b64(tb), `썸네일 추가 ${thumb}`);
+      local[thumb] = URL.createObjectURL(tb); it.thumb = thumb;
+    } catch(_) {}
+  }
   const btn = $('#edSave'); btn.disabled = true; say('#edMsg', '저장 중…');
-  try { await saveData(`${it.title} 수정`); $('#edDlg').close(); say('#listMsg', `'${it.title}'을(를) 고쳤어요.`, 'ok'); }
+  try {
+    await saveData(`${it.title} 수정`); $('#edDlg').close(); say('#listMsg', `'${it.title}'을(를) 고쳤어요.`, 'ok');
+    if (oldThumb && oldThumb !== it.thumb) { try { await remove(oldThumb, `${oldThumb} 삭제`); } catch(_) {} }
+    if (oldPoster && oldPoster !== it.poster && !/^https?:/.test(oldPoster)) { try { await remove(oldPoster, `${oldPoster} 삭제`); } catch(_) {} }
+  }
   catch(err) { Object.assign(it, JSON.parse(old)); say('#edMsg', err.message, 'err'); }
   btn.disabled = false; render();
 });

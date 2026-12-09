@@ -37,70 +37,25 @@
   "items": [
     {
       "type": "photo",
-      "images": [
-        "img/20261209150604-1.jpg"
-      ],
-      "title": "야르렁",
-      "source": "위버스",
-      "date": "2026.12.09",
-      "hashtags": [
-        "출근길"
-      ],
-      "tags": [
-        "solo"
-      ]
-    },
-    {
-      "type": "video",
-      "kind": "reel",
-      "src": "video/20261209153256.mp4",
-      "poster": "img/20261209153256-poster.jpg",
-      "title": "첫눈온다아아앙",
-      "source": "유튜브",
-      "date": "2026.12.06",
-      "hashtags": [],
-      "tags": [
-        "solo"
-      ]
-    },
-    {
-      "type": "photo",
       "src": "img/photo-01.jpg",
       "title": "PHOTO — 01",
-      "date": "2026.12.03",
+      "date": "",
       "note": "샘플 사진",
       "tags": [
         "solo"
       ],
-      "sample": true,
-      "source": "",
-      "hashtags": []
-    },
-    {
-      "type": "video",
-      "kind": "youtube",
-      "link": "https://youtube.com/shorts/5mekJMacf1w?si=EWzNAI6Vk1uB_rCx",
-      "poster": "https://i.ytimg.com/vi/5mekJMacf1w/hqdefault.jpg",
-      "title": "아ㅋㅋ 되고싶다고",
-      "source": "유튜브",
-      "date": "2026.12.02",
-      "hashtags": [],
-      "tags": [
-        "unit"
-      ]
+      "sample": true
     },
     {
       "type": "photo",
       "src": "img/photo-02.jpg",
       "title": "PHOTO — 02",
-      "date": "2026.12.01",
+      "date": "",
       "note": "샘플 사진",
       "tags": [
         "solo"
       ],
-      "sample": true,
-      "source": "",
-      "hashtags": []
+      "sample": true
     },
     {
       "type": "photo",
