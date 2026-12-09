@@ -19,6 +19,7 @@
 --ink:light-dark(#1b2f66,#e9e6ff);--sub:light-dark(#7d6fae,#b9a6f0);
 --mute:light-dark(#8a8a96,#8f93aa);--line:light-dark(#e7e4f3,#262f4d);
 --lav:light-dark(#b9a6f0,#9c86ea);--glow:light-dark(#e6defc,#2a2350);--card:light-dark(#eef0f6,#1a2240)}
+:root{--pad:max(5vw,18px);--max:1320px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:20px}
@@ -33,14 +34,15 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 <body>
 
 <style>
-.hero{position:relative;height:clamp(540px,86vh,860px);background:var(--hero);overflow:hidden;container-type:size}
-.top{position:absolute;inset:0 0 auto;z-index:6;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:clamp(16px,2.4vw,28px) max(5vw,18px)}
+.hero{position:relative;height:clamp(540px,88vh,960px);background:var(--hero);overflow:hidden}
+.hin{position:relative;height:100%;width:min(100% - 2*var(--pad),var(--max));margin:0 auto;container-type:size}
+.top{position:absolute;inset:0 0 auto;z-index:6;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:clamp(16px,2.4vw,28px) 0}
 .logo{font:italic 800 clamp(24px,2.6vw,34px)/1 "Inter Tight",sans-serif;letter-spacing:-.06em}
 .nav{display:flex;flex-wrap:wrap;gap:clamp(12px,2.2vw,32px)}
 .nav a{font:700 clamp(13px,1.1vw,15px)/1 "Inter Tight",sans-serif;padding:14px 0;position:relative}
 .nav a::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:2px;background:var(--lav);transform:scaleX(0);transition:transform .25s}
 .nav a:hover::after,.nav a[aria-current=true]::after{transform:scaleX(1)}
-.word{position:absolute;left:0;right:0;top:15cqh;z-index:1;margin:0;text-align:center;font:800 min(31cqw,52cqh)/.8 "Inter Tight",sans-serif;letter-spacing:-.065em;padding-right:.06em;color:var(--ink);user-select:none}
+.word{position:absolute;left:50%;translate:-50% 0;width:max-content;top:12cqh;z-index:1;margin:0;text-align:center;font:800 min(40cqw,58cqh)/.8 "Inter Tight",sans-serif;letter-spacing:-.065em;white-space:nowrap;color:var(--ink);user-select:none}
 .glow{position:absolute;left:50%;bottom:6cqh;width:min(70cqw,90cqh);aspect-ratio:1.3;translate:-50% 0;border-radius:50%;background:radial-gradient(closest-side,var(--glow),transparent);z-index:0}
 .stage{position:absolute;left:50%;bottom:2cqh;z-index:3;height:min(76cqh,60cqw);aspect-ratio:959/846;translate:-48% 0;animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
 .fig{position:absolute;inset:0;width:100%;height:100%;z-index:1;filter:drop-shadow(0 18px 24px rgb(27 47 102/.18))}
@@ -52,17 +54,17 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .go{position:absolute;bottom:clamp(20px,9cqh,70px);z-index:5;display:flex;align-items:center;gap:.25em;font:800 clamp(20px,3.4cqw,40px)/1 "Inter Tight",sans-serif;letter-spacing:-.03em;padding:10px 0}
 .go svg{width:1em;height:1em;transition:transform .25s}
 .go:hover svg{transform:translate(4px,-4px)}
-.go.l{left:max(5vw,18px)}.go.r{right:max(5vw,18px)}
+.go.l{left:0}.go.r{right:0}
 @media(max-width:700px){
  .hero{height:50svh;min-height:380px;max-height:none}
- .word{top:21cqh;font-size:min(30cqw,40cqh)}
+ .word{top:21cqh;font-size:min(40cqw,40cqh)}
  .stage{height:min(62cqh,76cqw);bottom:18cqh}
  .glow{bottom:16cqh}
  .go{bottom:7cqh;font-size:clamp(19px,5.4cqw,26px)}
  .nav a{font-size:12.5px}
 }
 </style>
-<header class="hero" id="top">
+<header class="hero" id="top"><div class="hin" id="hin">
   <div class="top">
     <a class="logo" href="#top" aria-label="JUUN 처음으로">JUUN.</a>
     <nav class="nav en" aria-label="메뉴">
@@ -85,10 +87,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   </div>
   <a class="go l" href="#updates" data-go="photo">PHOTO <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></a>
   <a class="go r" href="#updates" data-go="video">VIDEO <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M9 5h10v10"/></svg></a>
-</header>
+</div></header>
 
 <style>
-.band{padding:clamp(40px,6vw,88px) max(5vw,18px);max-width:1400px;margin:0 auto}
+.band{padding:clamp(40px,6vw,88px) var(--pad);max-width:calc(var(--max) + 2*var(--pad));margin:0 auto}
 .h2{font:800 clamp(34px,4.6vw,56px)/1.05 "Inter Tight",sans-serif;letter-spacing:-.035em;margin:0 0 clamp(18px,2.4vw,28px)}
 .tabs{display:flex;flex-wrap:wrap;align-items:center;gap:6px clamp(20px,3vw,36px);margin-bottom:clamp(22px,3vw,36px)}
 .tab{font:500 clamp(18px,1.8vw,22px)/1 "Inter Tight",sans-serif;color:var(--sub);padding:12px 0;min-height:44px}
@@ -528,6 +530,17 @@ $('#pwF').addEventListener('submit', async e => {
   try { say('#pwMsg', '저장 중…'); await saveData('관리자 비밀번호 변경'); say('#pwMsg', '바꿨어요. 다음부터 새 비밀번호로 들어와요.', 'ok'); e.target.reset(); }
   catch(err) { DATA.admin = old; say('#pwMsg', err.message, 'err'); }
 });
+
+/* JUUN 글자를 사진 목록 폭에 꽉 맞추기 */
+const word = $('.word'), hin = $('#hin');
+function fit(){
+  word.style.fontSize = '';
+  const fs = parseFloat(getComputedStyle(word).fontSize), w = word.scrollWidth;
+  const r = hin.clientWidth / (w || 1), cap = hin.clientHeight * (innerWidth <= 700 ? .42 : .66);
+  word.style.fontSize = Math.min(fs * r, cap) + 'px';
+}
+const fitObs = new ResizeObserver(fit); fitObs.observe(hin);
+if (document.fonts) document.fonts.ready.then(fit);
 
 /* 시작: data.json 읽기 */
 render();
