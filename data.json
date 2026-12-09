@@ -37,8 +37,8 @@
   "items": [
     {
       "type": "photo",
-      "src": "img/photo-01.jpg",
-      "title": "PHOTO — 01",
+      "src": "img/photo-02.jpg",
+      "title": "PHOTO — 02",
       "date": "",
       "note": "샘플 사진",
       "tags": [
@@ -48,8 +48,23 @@
     },
     {
       "type": "photo",
-      "src": "img/photo-02.jpg",
-      "title": "PHOTO — 02",
+      "images": [
+        "img/20261209150604-1.jpg"
+      ],
+      "title": "야르렁",
+      "source": "위버스",
+      "date": "2026.12.09",
+      "hashtags": [
+        "출근길"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "photo",
+      "src": "img/photo-01.jpg",
+      "title": "PHOTO — 01",
       "date": "",
       "note": "샘플 사진",
       "tags": [
