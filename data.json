@@ -36,6 +36,19 @@
   ],
   "items": [
     {
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/5mekJMacf1w?si=EWzNAI6Vk1uB_rCx",
+      "poster": "https://i.ytimg.com/vi/5mekJMacf1w/hqdefault.jpg",
+      "title": "아ㅋㅋ 되고싶다고",
+      "source": "유튜브",
+      "date": "2026.12.02",
+      "hashtags": [],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
       "type": "photo",
       "src": "img/photo-01.jpg",
       "title": "PHOTO — 01",
