@@ -54,6 +54,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/EkxE2wGY8Uw?si=VjSnmDogw8XDgCic",
+      "poster": "https://i.ytimg.com/vi/EkxE2wGY8Uw/hqdefault.jpg",
+      "title": "just answered",
+      "url": "https://youtube.com/shorts/EkxE2wGY8Uw?si=VjSnmDogw8XDgCic",
+      "source": "유튜브",
+      "date": "2025.06.24",
+      "hashtags": [
+        "얼굴",
+        "햄빵즈",
+        "예온"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/BICC15AHKXw?si=P_sABFZYYL-qxVwT",
       "poster": "https://i.ytimg.com/vi/BICC15AHKXw/hqdefault.jpg",
       "title": "𝘚𝘩𝘶𝘧𝘧𝘭𝘪𝘯𝘨!",
