@@ -55,6 +55,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/Iiena4OS84Q?si=XpOuA7XYrf7Lm40i",
+      "poster": "https://i.ytimg.com/vi/Iiena4OS84Q/hqdefault.jpg",
+      "title": "에블바디 씽잇 프리티 플리즈!",
+      "url": "https://youtube.com/shorts/Iiena4OS84Q?si=XpOuA7XYrf7Lm40i",
+      "source": "유튜브",
+      "date": "2025.09.30",
+      "hashtags": [
+        "쭈잉껌",
+        "춤",
+        "이안",
+        "PrettyPlease"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/yg889uuBkDU?si=41Aedmcc-zyZ0GJU",
       "poster": "https://i.ytimg.com/vi/yg889uuBkDU/hqdefault.jpg",
       "title": "what",
