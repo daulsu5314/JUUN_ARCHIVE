@@ -56,6 +56,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/KuKXbLtwnLU?si=bAz4eqAfyZW08N1V",
+      "poster": "https://i.ytimg.com/vi/KuKXbLtwnLU/hqdefault.jpg",
+      "title": "Hop.ᐟ 내 모험의 ⊹ ࣪",
+      "url": "https://youtube.com/shorts/KuKXbLtwnLU?si=bAz4eqAfyZW08N1V",
+      "source": "유튜브",
+      "date": "2026.02.15",
+      "hashtags": [
+        "예온",
+        "햄빵즈",
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/J_mvUSRT4L0?si=qc56Jh6GoLxRzcTG",
       "poster": "https://i.ytimg.com/vi/J_mvUSRT4L0/hqdefault.jpg",
       "title": "let the party begin",
