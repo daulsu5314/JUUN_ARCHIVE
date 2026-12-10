@@ -54,6 +54,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/mJ85nTNeMuU?si=zv0wWnzkJ3aWah42",
+      "poster": "https://i.ytimg.com/vi/mJ85nTNeMuU/hqdefault.jpg",
+      "title": "🤟😆",
+      "url": "https://youtube.com/shorts/mJ85nTNeMuU?si=zv0wWnzkJ3aWah42",
+      "source": "유튜브",
+      "date": "2025.08.22",
+      "hashtags": [
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/7Atyh3l9R9g?si=aw83S7XQ5bySbVBx",
       "poster": "https://i.ytimg.com/vi/7Atyh3l9R9g/hqdefault.jpg",
       "title": "👏👏👏👏",
