@@ -58,6 +58,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/FjMm2SUeIi0?si=e2xwYONDnz1xr3hF",
+      "poster": "https://i.ytimg.com/vi/FjMm2SUeIi0/hqdefault.jpg",
+      "title": "EAT or PASS Lemon Edition",
+      "url": "https://youtube.com/shorts/FjMm2SUeIi0?si=e2xwYONDnz1xr3hF",
+      "source": "유튜브",
+      "date": "2026.07.13",
+      "hashtags": [
+        "LemonTang",
+        "단체",
+        "얼굴"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/8gDlSqxOGyY?si=EwfQwvNhCc2eaFOO",
       "poster": "https://i.ytimg.com/vi/8gDlSqxOGyY/hqdefault.jpg",
       "title": "언젠간 나에게도 사랑이 올까♥",
