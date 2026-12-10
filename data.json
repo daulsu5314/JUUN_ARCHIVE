@@ -58,6 +58,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/T1_BZSRyrdE?si=iD19fQUN7l6-_V9p",
+      "poster": "https://i.ytimg.com/vi/T1_BZSRyrdE/hqdefault.jpg",
+      "title": "@@노래방에서 이렇게 놀 친구 태그탱ㄱㄱ",
+      "url": "https://youtube.com/shorts/T1_BZSRyrdE?si=iD19fQUN7l6-_V9p",
+      "source": "유튜브",
+      "date": "2026.06.25",
+      "hashtags": [
+        "단체",
+        "LemonTang",
+        "얼굴"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/AcBfJugJxF0?si=xvUxVKEyRCCPlFuh",
       "poster": "https://i.ytimg.com/vi/AcBfJugJxF0/hqdefault.jpg",
       "title": "@@이렇게 밤샐 친구들 태그탱ㄱㄱ",
