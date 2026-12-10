@@ -60,6 +60,26 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/EX5ZgEiDPRc?si=AmdNgqkH9IgZcLVI",
+      "poster": "https://i.ytimg.com/vi/EX5ZgEiDPRc/hqdefault.jpg",
+      "title": "빨리 빨리 피해 right",
+      "url": "https://youtube.com/shorts/EX5ZgEiDPRc?si=AmdNgqkH9IgZcLVI",
+      "source": "유튜브",
+      "date": "2026.09.28",
+      "hashtags": [
+        "춤",
+        "에이나",
+        "이안",
+        "유하",
+        "지우"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/egNAQCGmJDY?si=2we8dSeWWUmWXJ57",
       "poster": "https://i.ytimg.com/vi/egNAQCGmJDY/hqdefault.jpg",
       "title": "sorry we are that generation",
