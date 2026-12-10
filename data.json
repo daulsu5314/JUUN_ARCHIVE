@@ -54,6 +54,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/RGTrrcegUjQ?si=4bukoMv6IElXHXMq",
+      "poster": "https://i.ytimg.com/vi/RGTrrcegUjQ/hqdefault.jpg",
+      "title": "강당으로 모여",
+      "url": "https://youtube.com/shorts/RGTrrcegUjQ?si=4bukoMv6IElXHXMq",
+      "source": "유튜브",
+      "date": "2025.07.06",
+      "hashtags": [
+        "춤",
+        "단체",
+        "STYLE"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/1MVApU8LYkU?si=yqrRzLlAS5WDukoL",
       "poster": "https://i.ytimg.com/vi/1MVApU8LYkU/hqdefault.jpg",
       "title": "Choreography by our precious",
