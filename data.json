@@ -59,6 +59,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/JCyf5heNFOE?si=-E5Vcuabycfbuqfc",
+      "poster": "https://i.ytimg.com/vi/JCyf5heNFOE/hqdefault.jpg",
+      "title": "R U ready?",
+      "url": "https://youtube.com/shorts/JCyf5heNFOE?si=-E5Vcuabycfbuqfc",
+      "source": "유튜브",
+      "date": "2026.08.12",
+      "hashtags": [
+        "IconicHeart",
+        "단체",
+        "춤"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/_Zw8-lff--0?si=wdQvQcK41KpCnJoV",
       "poster": "https://i.ytimg.com/vi/_Zw8-lff--0/hqdefault.jpg",
       "title": "같이 추자",
