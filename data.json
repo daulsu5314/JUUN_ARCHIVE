@@ -8,6 +8,10 @@
     {
       "id": "unit",
       "name": "UNIT"
+    },
+    {
+      "id": "group",
+      "name": "GROUP"
     }
   ],
   "tagList": [
