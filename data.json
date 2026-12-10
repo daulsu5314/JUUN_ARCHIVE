@@ -57,6 +57,26 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/cNgfivp3Xz0?si=-pi0LekcaoR0D68g",
+      "poster": "https://i.ytimg.com/vi/cNgfivp3Xz0/hqdefault.jpg",
+      "title": "dare to ttarahae",
+      "url": "https://youtube.com/shorts/cNgfivp3Xz0?si=-pi0LekcaoR0D68g",
+      "source": "유튜브",
+      "date": "2026.03.12",
+      "hashtags": [
+        "RUDE!",
+        "얼굴",
+        "유하",
+        "에이나",
+        "이안"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/gNCwYR1G4yA?si=T-TlJw-x-p5UoJ13",
       "poster": "https://i.ytimg.com/vi/gNCwYR1G4yA/hqdefault.jpg",
       "title": "#whatsinmydrafts",
