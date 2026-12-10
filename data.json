@@ -58,6 +58,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/JINorNvVm6A?si=ylsTxDGY-HAfF8yJ",
+      "poster": "https://i.ytimg.com/vi/JINorNvVm6A/hqdefault.jpg",
+      "title": "레몬레몬레몬싸워",
+      "url": "https://youtube.com/shorts/JINorNvVm6A?si=ylsTxDGY-HAfF8yJ",
+      "source": "유튜브",
+      "date": "2026.06.25",
+      "hashtags": [
+        "우주즈",
+        "지우",
+        "LemonTang",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/5ioTRJ-JiXU?si=PMj2fUSqPp0VVge3",
       "poster": "https://i.ytimg.com/vi/5ioTRJ-JiXU/hqdefault.jpg",
       "title": "레몬따러갈탱야",
