@@ -56,6 +56,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/XjIXPHRA0ME?si=-Fe_X_shrAlFNMmy",
+      "poster": "https://i.ytimg.com/vi/XjIXPHRA0ME/hqdefault.jpg",
+      "title": "반전있음",
+      "url": "https://youtube.com/shorts/XjIXPHRA0ME?si=-Fe_X_shrAlFNMmy",
+      "source": "유튜브",
+      "date": "2025.11.18",
+      "hashtags": [
+        "하멍쭈멍",
+        "유하",
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/5LC0FuzdYr0?si=YJBbILyU666Hq8hH",
       "poster": "https://i.ytimg.com/vi/5LC0FuzdYr0/hqdefault.jpg",
       "title": "멋지게 엔딩",
