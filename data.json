@@ -56,6 +56,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/IAXTd9Iv_FQ?si=qpvXhjYuKqG_d0Hj",
+      "poster": "https://i.ytimg.com/vi/IAXTd9Iv_FQ/hqdefault.jpg",
+      "title": "드근드시",
+      "url": "https://youtube.com/shorts/IAXTd9Iv_FQ?si=qpvXhjYuKqG_d0Hj",
+      "source": "유튜브",
+      "date": "2025.10.27",
+      "hashtags": [
+        "FOCUS",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/n6HXxT7sHRQ?si=dUO2lRefsSq5-Hsc",
       "poster": "https://i.ytimg.com/vi/n6HXxT7sHRQ/hqdefault.jpg",
       "title": "so amazing⁴",
