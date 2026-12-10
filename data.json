@@ -59,6 +59,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/Uv_V56SCK-k?si=IQG1Upy2cxC1_sud",
+      "poster": "https://i.ytimg.com/vi/Uv_V56SCK-k/hqdefault.jpg",
+      "title": "魔法少女、出撃🪄🩵",
+      "url": "https://youtube.com/shorts/Uv_V56SCK-k?si=IQG1Upy2cxC1_sud",
+      "source": "유튜브",
+      "date": "2026.08.18",
+      "hashtags": [
+        "IconicHeart",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/n1Z1O3X-33E?si=ByWq5D-8HU7s-5Hn",
       "poster": "https://i.ytimg.com/vi/n1Z1O3X-33E/hqdefault.jpg",
       "title": "変身完了🩵",
