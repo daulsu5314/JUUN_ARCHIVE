@@ -58,6 +58,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/8yj2V7cg_Og?si=T5s3zFOrHQ0sgVLW",
+      "poster": "https://i.ytimg.com/vi/8yj2V7cg_Og/hqdefault.jpg",
+      "title": "flyering under the lemon sun",
+      "url": "https://youtube.com/shorts/8yj2V7cg_Og?si=T5s3zFOrHQ0sgVLW",
+      "source": "유튜브",
+      "date": "2026.06.09",
+      "hashtags": [
+        "예온",
+        "이안",
+        "유하",
+        "하멍쭈멍"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/eafAo8FRomQ?si=EIM1azUgxloe_kHR",
       "poster": "https://i.ytimg.com/vi/eafAo8FRomQ/hqdefault.jpg",
       "title": "Tang…Tang…Tang…",
