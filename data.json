@@ -61,6 +61,27 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/y-RAgmXJ01Q?si=z-2M8IuZAdYTh-aL",
+      "poster": "https://i.ytimg.com/vi/y-RAgmXJ01Q/hqdefault.jpg",
+      "title": "here's the bts",
+      "url": "https://youtube.com/shorts/y-RAgmXJ01Q?si=z-2M8IuZAdYTh-aL",
+      "source": "유튜브",
+      "date": "2026.10.06",
+      "hashtags": [
+        "애니모션즈",
+        "에이나",
+        "지우",
+        "IconicHeart",
+        "얼굴",
+        "주인장픽"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/DKsrSyX5WDo?si=Hj2YZBHJ_RlXt9ZM",
       "poster": "https://i.ytimg.com/vi/DKsrSyX5WDo/hqdefault.jpg",
       "title": "the city needs to be aware of this shoulder move",
