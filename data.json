@@ -56,6 +56,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/qtQ9fhlJ5Cs?si=zWHgmvhSg1l3hKwN",
+      "poster": "https://i.ytimg.com/vi/qtQ9fhlJ5Cs/hqdefault.jpg",
+      "title": "FOCUS",
+      "url": "https://youtube.com/shorts/qtQ9fhlJ5Cs?si=zWHgmvhSg1l3hKwN",
+      "source": "유튜브",
+      "date": "2025.10.20",
+      "hashtags": [
+        "FOCUS",
+        "단체",
+        "춤"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/AtNqAlUcnmg?si=1jvDa-zoEtSbhxeJ",
       "poster": "https://i.ytimg.com/vi/AtNqAlUcnmg/hqdefault.jpg",
       "title": "Girlhood = Love + Matching shirts",
