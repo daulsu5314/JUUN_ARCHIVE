@@ -54,6 +54,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/qYu2zDK07JM?si=xPoVPGa7N9s6Lb77",
+      "poster": "https://i.ytimg.com/vi/qYu2zDK07JM/hqdefault.jpg",
+      "title": "(바)이(보)안",
+      "url": "https://youtube.com/shorts/qYu2zDK07JM?si=xPoVPGa7N9s6Lb77",
+      "source": "유튜브",
+      "date": "2025.07.27",
+      "hashtags": [
+        "에이나",
+        "이안",
+        "예온"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/_nL0MheKDZg?si=SjLONnRmGvY5xn3Y",
       "poster": "https://i.ytimg.com/vi/_nL0MheKDZg/hqdefault.jpg",
       "title": "my first 💞 story",
