@@ -55,6 +55,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/F_-N4TBTjBU?si=6kppQKRmK3boRE26",
+      "poster": "https://i.ytimg.com/vi/F_-N4TBTjBU/hqdefault.jpg",
+      "title": "으쌰으쌰",
+      "url": "https://youtube.com/shorts/F_-N4TBTjBU?si=6kppQKRmK3boRE26",
+      "source": "유튜브",
+      "date": "2025.10.02",
+      "hashtags": [
+        "애니모션즈",
+        "지우",
+        "에이나",
+        "PrettyPlease"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/nMR0ecTJG0A?si=adJSSqFKok9r33B1",
       "poster": "https://i.ytimg.com/vi/nMR0ecTJG0A/hqdefault.jpg",
       "title": "zz뒤에서 뭐해",
