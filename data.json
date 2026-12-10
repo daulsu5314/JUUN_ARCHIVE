@@ -54,6 +54,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/ftSh4jKRnaY?si=wtiTUtlut7cGjbln",
+      "poster": "https://i.ytimg.com/vi/ftSh4jKRnaY/hqdefault.jpg",
+      "title": "SAY STYLE 😁",
+      "url": "https://youtube.com/shorts/ftSh4jKRnaY?si=wtiTUtlut7cGjbln",
+      "source": "유튜브",
+      "date": "2025.07.04",
+      "hashtags": [
+        "STYLE",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/t7IuNJ2Pl00?si=yWiE-2DkvCAu2X1i",
       "poster": "https://i.ytimg.com/vi/t7IuNJ2Pl00/hqdefault.jpg",
       "title": "같이 걷자🫵",
