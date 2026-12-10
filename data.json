@@ -60,6 +60,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/8eiMT3Pboi4?si=IptaDcGDjavyaEil",
+      "poster": "https://i.ytimg.com/vi/8eiMT3Pboi4/hqdefault.jpg",
+      "title": "I need that 15-💛",
+      "url": "https://youtube.com/shorts/8eiMT3Pboi4?si=IptaDcGDjavyaEil",
+      "source": "유튜브",
+      "date": "2026.08.28",
+      "hashtags": [
+        "춤",
+        "15LOVE"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/e-2_XFA7t6U?si=woZs1CmX9diuiSw0",
       "poster": "https://i.ytimg.com/vi/e-2_XFA7t6U/hqdefault.jpg",
       "title": "we clicked in a while",
