@@ -54,6 +54,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/X86rACZC1sE?si=Bo_aaS9gmHuw58CM",
+      "poster": "https://i.ytimg.com/vi/X86rACZC1sE/hqdefault.jpg",
+      "title": "주은핑 STYLE 👾",
+      "url": "https://youtube.com/shorts/X86rACZC1sE?si=Bo_aaS9gmHuw58CM",
+      "source": "유튜브",
+      "date": "2025.07.17",
+      "hashtags": [
+        "STYLE"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/QWY8BeMrV6g?si=v-BzkU0ZvZ2XI1NB",
       "poster": "https://i.ytimg.com/vi/QWY8BeMrV6g/hqdefault.jpg",
       "title": "having fun with our teeniepings",
