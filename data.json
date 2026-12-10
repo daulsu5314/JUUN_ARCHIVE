@@ -58,6 +58,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/bp-iF3zg94s?si=3sjEcE5-Fu86mFS1",
+      "poster": "https://i.ytimg.com/vi/bp-iF3zg94s/hqdefault.jpg",
+      "title": "𝒷ℴ𝓃𝒿ℴ𝓊𝓇",
+      "url": "https://youtube.com/shorts/bp-iF3zg94s?si=3sjEcE5-Fu86mFS1",
+      "source": "유튜브",
+      "date": "2026.06.19",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/sHQMY5lcEDc?si=lWY_uCrkuWMW6Rhr",
       "poster": "https://i.ytimg.com/vi/sHQMY5lcEDc/hqdefault.jpg",
       "title": "say Dai Dai",
