@@ -56,6 +56,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/3OLauLB232Q?si=5ufGWbycSQq9_sK6",
+      "poster": "https://i.ytimg.com/vi/3OLauLB232Q/hqdefault.jpg",
+      "title": "bestie problems",
+      "url": "https://youtube.com/shorts/3OLauLB232Q?si=5ufGWbycSQq9_sK6",
+      "source": "유튜브",
+      "date": "2025.11.05",
+      "hashtags": [
+        "쭈잉껌",
+        "이안",
+        "FOCUS",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/yY07UTeF4o0?si=QJBGTzsx82sD5Kp1",
       "poster": "https://i.ytimg.com/vi/yY07UTeF4o0/hqdefault.jpg",
       "title": "FOCUS (🩰ballet ver.)",
