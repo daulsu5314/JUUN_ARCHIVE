@@ -58,6 +58,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/n2rpKpdDvgM?si=BGyyFEliL8Ra18FL",
+      "poster": "https://i.ytimg.com/vi/n2rpKpdDvgM/hqdefault.jpg",
+      "title": "꽁꽁꽁",
+      "url": "https://youtube.com/shorts/n2rpKpdDvgM?si=BGyyFEliL8Ra18FL",
+      "source": "유튜브",
+      "date": "2026.06.23",
+      "hashtags": [
+        "스텔라",
+        "이안",
+        "예온",
+        "LemonTang"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/6TA9x3aYwng?si=enF4G6Yiw0kWRGDK",
       "poster": "https://i.ytimg.com/vi/6TA9x3aYwng/hqdefault.jpg",
       "title": "레몬탱 어탱?",
