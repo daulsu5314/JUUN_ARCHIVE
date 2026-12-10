@@ -54,6 +54,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/YQPr9lbf6SA?si=Z2TyBoUU3zEqUhm3",
+      "poster": "https://i.ytimg.com/vi/YQPr9lbf6SA/hqdefault.jpg",
+      "title": "Don't cha baby?",
+      "url": "https://youtube.com/shorts/YQPr9lbf6SA?si=Z2TyBoUU3zEqUhm3",
+      "source": "유튜브",
+      "date": "2025.07.10",
+      "hashtags": [
+        "얼굴",
+        "스텔라",
+        "쭈텔라"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/CjZa_EY-3I0?si=kdL7eXbeZBPtcUSv",
       "poster": "https://i.ytimg.com/vi/CjZa_EY-3I0/hqdefault.jpg",
       "title": "SUPER STYLE",
