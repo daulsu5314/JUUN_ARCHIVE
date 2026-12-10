@@ -21,7 +21,12 @@
     "하멍쭈멍",
     "칼국쭈",
     "오빠즈",
-    "클릭즈"
+    "클릭즈",
+    "우주즈",
+    "쭈텔라",
+    "팥빵즈",
+    "쭈잉껌",
+    "햄빵즈"
   ],
   "srcList": [
     "위버스",
@@ -34,6 +39,22 @@
     "팬 촬영"
   ],
   "items": [
+    {
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/cd4Lud_Vis4?si=wjTpPUxNDRegPjSG",
+      "poster": "https://i.ytimg.com/vi/cd4Lud_Vis4/hqdefault.jpg",
+      "title": "주은 언니랑😊",
+      "url": "https://youtube.com/shorts/cd4Lud_Vis4?si=wjTpPUxNDRegPjSG",
+      "source": "유튜브",
+      "date": "2025.03.04",
+      "hashtags": [
+        "햄빵즈"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
     {
       "type": "video",
       "kind": "youtube",
