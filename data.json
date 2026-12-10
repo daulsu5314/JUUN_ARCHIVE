@@ -59,6 +59,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/ZhPA361c3a8?si=WpU5uKY5FM39LqeY",
+      "poster": "https://i.ytimg.com/vi/ZhPA361c3a8/hqdefault.jpg",
+      "title": "가보자 🎾",
+      "url": "https://youtube.com/shorts/ZhPA361c3a8?si=WpU5uKY5FM39LqeY",
+      "source": "유튜브",
+      "date": "2026.08.25",
+      "hashtags": [
+        "춤"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/2GTmj7KKSVs?si=KYKz9bx7UH1GO8nR",
       "poster": "https://i.ytimg.com/vi/2GTmj7KKSVs/hqdefault.jpg",
       "title": "imtalkingtoyou",
