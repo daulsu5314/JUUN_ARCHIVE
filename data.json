@@ -58,6 +58,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/an-JnYQy_uw?si=TgtR7Umgbhd6CtdO",
+      "poster": "https://i.ytimg.com/vi/an-JnYQy_uw/hqdefault.jpg",
+      "title": "i've been practicing the move",
+      "url": "https://youtube.com/shorts/an-JnYQy_uw?si=TgtR7Umgbhd6CtdO",
+      "source": "유튜브",
+      "date": "2026.06.30",
+      "hashtags": [
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/1tAMgYGxPTE?si=HLdEDf6ygIcsROfQ",
       "poster": "https://i.ytimg.com/vi/1tAMgYGxPTE/hqdefault.jpg",
       "title": "같이 레몬탱 부를 사람 모집",
