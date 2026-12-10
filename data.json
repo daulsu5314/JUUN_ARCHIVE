@@ -61,6 +61,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/iAgx2Sj8co0?si=38aVg-o1GfradurV",
+      "poster": "https://i.ytimg.com/vi/iAgx2Sj8co0/hqdefault.jpg",
+      "title": "같이 할 친구 @@",
+      "url": "https://youtube.com/shorts/iAgx2Sj8co0?si=38aVg-o1GfradurV",
+      "source": "유튜브",
+      "date": "2026.10.16",
+      "hashtags": [
+        "IconicHeart",
+        "우주즈",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/E5anaolkL3w?si=PPB0fDQ1CBkhbMXf",
       "poster": "https://i.ytimg.com/vi/E5anaolkL3w/hqdefault.jpg",
       "title": "Tap into the world 🕹️",
