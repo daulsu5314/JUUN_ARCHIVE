@@ -61,6 +61,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/OzEJsMfGI5s?si=TwS5CxhqI4SGKKON",
+      "poster": "https://i.ytimg.com/vi/OzEJsMfGI5s/hqdefault.jpg",
+      "title": "gotcha",
+      "url": "https://youtube.com/shorts/OzEJsMfGI5s?si=TwS5CxhqI4SGKKON",
+      "source": "유튜브",
+      "date": "2026.10.20",
+      "hashtags": [
+        "에이나",
+        "카르멘",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/1Kf9iR2csr4?si=zlz2QWUJO1Sh2G7O",
       "poster": "https://i.ytimg.com/vi/1Kf9iR2csr4/hqdefault.jpg",
       "title": "manifesting",
