@@ -55,6 +55,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/yg889uuBkDU?si=41Aedmcc-zyZ0GJU",
+      "poster": "https://i.ytimg.com/vi/yg889uuBkDU/hqdefault.jpg",
+      "title": "what",
+      "url": "https://youtube.com/shorts/yg889uuBkDU?si=41Aedmcc-zyZ0GJU",
+      "source": "유튜브",
+      "date": "2025.09.30",
+      "hashtags": [
+        "스텔라",
+        "예온"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/lEXg5U5OhBI?si=IVH5gROZOKWbJgg0",
       "poster": "https://i.ytimg.com/vi/lEXg5U5OhBI/hqdefault.jpg",
       "title": "the sky is pretty as well",
