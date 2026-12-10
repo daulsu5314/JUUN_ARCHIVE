@@ -58,6 +58,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/Va86OjPb2YE?si=AysJEWK4MMRDTjee",
+      "poster": "https://i.ytimg.com/vi/Va86OjPb2YE/hqdefault.jpg",
+      "title": "its JUUN again 😏",
+      "url": "https://youtube.com/shorts/Va86OjPb2YE?si=AysJEWK4MMRDTjee",
+      "source": "유튜브",
+      "date": "2026.07.06",
+      "hashtags": [
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/bEiD3Psx84Y?si=FW1_ZlF-NgiaAGWb",
       "poster": "https://i.ytimg.com/vi/bEiD3Psx84Y/hqdefault.jpg",
       "title": "탱탱탱 탱탱탱 탱탱탱",
