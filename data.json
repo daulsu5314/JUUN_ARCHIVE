@@ -57,6 +57,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/LC0pIk63qcI?si=qH_YnPJ8buZKqz7R",
+      "poster": "https://i.ytimg.com/vi/LC0pIk63qcI/hqdefault.jpg",
+      "title": "도전! #slickback",
+      "url": "https://youtube.com/shorts/LC0pIk63qcI?si=qH_YnPJ8buZKqz7R",
+      "source": "유튜브",
+      "date": "2026.04.14",
+      "hashtags": [
+        "춤",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/y234b8-jqVw?si=KTj_OtEC23idNDNK",
       "poster": "https://i.ytimg.com/vi/y234b8-jqVw/hqdefault.jpg",
       "title": "lets normalize this",
