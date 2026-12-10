@@ -59,6 +59,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/lnyeWm3VNLc?si=VUNCaGjrtRNempt_",
+      "poster": "https://i.ytimg.com/vi/lnyeWm3VNLc/hqdefault.jpg",
+      "title": "bruhh",
+      "url": "https://youtube.com/shorts/lnyeWm3VNLc?si=VUNCaGjrtRNempt_",
+      "source": "유튜브",
+      "date": "2026.07.28",
+      "hashtags": [
+        "얼굴",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/8Zs9HdzR8Y4?si=3V0dUXRNU86xOnyR",
       "poster": "https://i.ytimg.com/vi/8Zs9HdzR8Y4/hqdefault.jpg",
       "title": "레쭈고",
