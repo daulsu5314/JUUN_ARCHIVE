@@ -58,6 +58,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/vNymBPD-ef0?si=qKVREC18GpcAMmfn",
+      "poster": "https://i.ytimg.com/vi/vNymBPD-ef0/hqdefault.jpg",
+      "title": "10 count",
+      "url": "https://youtube.com/shorts/vNymBPD-ef0?si=qKVREC18GpcAMmfn",
+      "source": "유튜브",
+      "date": "2026.06.26",
+      "hashtags": [
+        "우주즈",
+        "지우",
+        "춤"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/l5NeGI9G1-A?si=9NNRQB_gCsJHJyJA",
       "poster": "https://i.ytimg.com/vi/l5NeGI9G1-A/hqdefault.jpg",
       "title": "🍋스파이크탱🏐 with #김연경 님",
