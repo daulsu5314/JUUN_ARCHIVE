@@ -57,6 +57,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/DIIY5_TGL3M?si=SxxQkrR3IT5eDTWr",
+      "poster": "https://i.ytimg.com/vi/DIIY5_TGL3M/hqdefault.jpg",
+      "title": "perfect finale",
+      "url": "https://youtube.com/shorts/DIIY5_TGL3M?si=SxxQkrR3IT5eDTWr",
+      "source": "유튜브",
+      "date": "2026.03.14",
+      "hashtags": [
+        "단체",
+        "RUDE!"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/rzsgP29lJiE?si=un152dh1mLAauV6q",
       "poster": "https://i.ytimg.com/vi/rzsgP29lJiE/hqdefault.jpg",
       "title": "가자고 dc: jayacody",
