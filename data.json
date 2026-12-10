@@ -54,6 +54,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/4_odkejEgxk?si=hhC0jPswtXLb-QlR",
+      "poster": "https://i.ytimg.com/vi/4_odkejEgxk/hqdefault.jpg",
+      "title": "The STYLE must go on !",
+      "url": "https://youtube.com/shorts/4_odkejEgxk?si=hhC0jPswtXLb-QlR",
+      "source": "유튜브",
+      "date": "2025.06.29",
+      "hashtags": [
+        "STYLE",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/lvU3AWJyhPY?si=7DFnoncXJt9w2HTY",
       "poster": "https://i.ytimg.com/vi/lvU3AWJyhPY/hqdefault.jpg",
       "title": "Back to the shuffle style!",
