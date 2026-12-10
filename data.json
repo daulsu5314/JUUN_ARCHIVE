@@ -56,6 +56,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/9UYij5JuX_4?si=3UiyqMp41OQkazz2",
+      "poster": "https://i.ytimg.com/vi/9UYij5JuX_4/hqdefault.jpg",
+      "title": "S2U와 함께 FOCUS in Guangzhou🩵",
+      "url": "https://youtube.com/shorts/9UYij5JuX_4?si=3UiyqMp41OQkazz2",
+      "source": "유튜브",
+      "date": "2025.11.06",
+      "hashtags": [
+        "단체",
+        "FOCUS"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/5SAhAYlrI5Y?si=lV0Farw12x_P0aVb",
       "poster": "https://i.ytimg.com/vi/5SAhAYlrI5Y/hqdefault.jpg",
       "title": "야 나와",
