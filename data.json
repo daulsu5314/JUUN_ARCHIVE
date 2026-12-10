@@ -54,6 +54,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/CjZa_EY-3I0?si=kdL7eXbeZBPtcUSv",
+      "poster": "https://i.ytimg.com/vi/CjZa_EY-3I0/hqdefault.jpg",
+      "title": "SUPER STYLE",
+      "url": "https://youtube.com/shorts/CjZa_EY-3I0?si=kdL7eXbeZBPtcUSv",
+      "source": "유튜브",
+      "date": "2025.07.10",
+      "hashtags": [
+        "STYLE",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/-t1SAAEkSuY?si=YYm5cUJAx6Ubu0bU",
       "poster": "https://i.ytimg.com/vi/-t1SAAEkSuY/hqdefault.jpg",
       "title": "Who are you…?",
