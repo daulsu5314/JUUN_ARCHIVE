@@ -56,6 +56,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/PgoD_3tkU5E?si=oVcMAH4mt_ZEUk6N",
+      "poster": "https://i.ytimg.com/vi/PgoD_3tkU5E/hqdefault.jpg",
+      "title": "Shh… don’t tell anyone. This one’s just for us. 🤫🩵",
+      "url": "https://youtube.com/shorts/PgoD_3tkU5E?si=oVcMAH4mt_ZEUk6N",
+      "source": "유튜브",
+      "date": "2025.12.17",
+      "hashtags": [
+        "단체",
+        "얼굴"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/o_d4Euvd2VA?si=2AjaCIKvWdxpQxzX",
       "poster": "https://i.ytimg.com/vi/o_d4Euvd2VA/hqdefault.jpg",
       "title": "thisishowwedo",
