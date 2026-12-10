@@ -61,6 +61,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/6hoq6RdKZmE?si=f_5Wp8VYpqRRPD6O",
+      "poster": "https://i.ytimg.com/vi/6hoq6RdKZmE/hqdefault.jpg",
+      "title": "막내로 살아남기",
+      "url": "https://youtube.com/shorts/6hoq6RdKZmE?si=f_5Wp8VYpqRRPD6O",
+      "source": "유튜브",
+      "date": "2026.10.17",
+      "hashtags": [
+        "IconicHeart",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/iAgx2Sj8co0?si=38aVg-o1GfradurV",
       "poster": "https://i.ytimg.com/vi/iAgx2Sj8co0/hqdefault.jpg",
       "title": "같이 할 친구 @@",
