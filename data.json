@@ -57,6 +57,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/npOKVE3QIj0?si=xcPyo_uTBTpykf-K",
+      "poster": "https://i.ytimg.com/vi/npOKVE3QIj0/hqdefault.jpg",
+      "title": "meet the fam 💓",
+      "url": "https://youtube.com/shorts/npOKVE3QIj0?si=xcPyo_uTBTpykf-K",
+      "source": "유튜브",
+      "date": "2026.05.05",
+      "hashtags": [
+        "단체",
+        "얼굴"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/PTXHj3GCUBo?si=yFwZOiOlRwCZmxrO",
       "poster": "https://i.ytimg.com/vi/PTXHj3GCUBo/hqdefault.jpg",
       "title": "고생했숭 🩵",
