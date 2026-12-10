@@ -57,6 +57,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/3E1NXQJ1tbE?si=3SPKDaPNzQfVbWbp",
+      "poster": "https://i.ytimg.com/vi/3E1NXQJ1tbE/hqdefault.jpg",
+      "title": "breakfast dance 🥣",
+      "url": "https://youtube.com/shorts/3E1NXQJ1tbE?si=3SPKDaPNzQfVbWbp",
+      "source": "유튜브",
+      "date": "2026.02.16",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/jNZghdVkLMQ?si=oiYSynsZYmPZuFJV",
       "poster": "https://i.ytimg.com/vi/jNZghdVkLMQ/hqdefault.jpg",
       "title": "아직 아니라고",
