@@ -61,6 +61,26 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/rKPNsOmtYRE?si=KhUsWbjnM6o8pwIU",
+      "poster": "https://i.ytimg.com/vi/rKPNsOmtYRE/hqdefault.jpg",
+      "title": "different",
+      "url": "https://youtube.com/shorts/rKPNsOmtYRE?si=KhUsWbjnM6o8pwIU",
+      "source": "유튜브",
+      "date": "2026.10.03",
+      "hashtags": [
+        "춤",
+        "지우",
+        "얼굴",
+        "주인장픽",
+        "우주즈"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/ms_QLPLeM58?si=0t9sIAUQgttYE7gY",
       "poster": "https://i.ytimg.com/vi/ms_QLPLeM58/hqdefault.jpg",
       "title": "오오 잘노네 ጿ ኈ ቼ ጿ",
