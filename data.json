@@ -54,6 +54,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/mHJhBqgQTAM?si=Pcia_ahpHEOrQ-ta",
+      "poster": "https://i.ytimg.com/vi/mHJhBqgQTAM/hqdefault.jpg",
+      "title": "barabambarabambarabambarabam",
+      "url": "https://youtube.com/shorts/mHJhBqgQTAM?si=Pcia_ahpHEOrQ-ta",
+      "source": "유튜브",
+      "date": "2025.07.19",
+      "hashtags": [
+        "카르멘",
+        "스텔라"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/wxBTcheOZH4?si=Y449DnR98UF8ztZg",
       "poster": "https://i.ytimg.com/vi/wxBTcheOZH4/hqdefault.jpg",
       "title": "친구들 같이 응원해줘요 위아래위위아래",
