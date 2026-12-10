@@ -59,6 +59,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/oYBKoK9czr8?si=Kcqh091TYwFLC3K_",
+      "poster": "https://i.ytimg.com/vi/oYBKoK9czr8/hqdefault.jpg",
+      "title": "출격 하투하",
+      "url": "https://youtube.com/shorts/oYBKoK9czr8?si=Kcqh091TYwFLC3K_",
+      "source": "유튜브",
+      "date": "2026.08.23",
+      "hashtags": [
+        "IconicHeart",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/qBIQ-n2zdSw?si=SDkQcXxTa3YUqbH0",
       "poster": "https://i.ytimg.com/vi/qBIQ-n2zdSw/hqdefault.jpg",
       "title": "친구 태그 ㄱㄱ",
