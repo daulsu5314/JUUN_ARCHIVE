@@ -58,6 +58,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/aid6Yvk_8kE?si=oRBvo1WOVvC_I4Fp",
+      "poster": "https://i.ytimg.com/vi/aid6Yvk_8kE/hqdefault.jpg",
+      "title": "we can beat it if we S2 together",
+      "url": "https://youtube.com/shorts/aid6Yvk_8kE?si=oRBvo1WOVvC_I4Fp",
+      "source": "유튜브",
+      "date": "2026.06.15",
+      "hashtags": [
+        "단체",
+        "LemonTang"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/OnqJUmY31Z4?si=ufZESehq01HBSPNl",
       "poster": "https://i.ytimg.com/vi/OnqJUmY31Z4/hqdefault.jpg",
       "title": "Don't try us",
