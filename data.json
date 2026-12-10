@@ -56,6 +56,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/nlavaYFEqM4?si=BPrArtB8Hiw8ozrS",
+      "poster": "https://i.ytimg.com/vi/nlavaYFEqM4/hqdefault.jpg",
+      "title": "break your legs for 첫방",
+      "url": "https://youtube.com/shorts/nlavaYFEqM4?si=BPrArtB8Hiw8ozrS",
+      "source": "유튜브",
+      "date": "2025.10.23",
+      "hashtags": [
+        "단체",
+        "FOCUS"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/HWqkj-2adBE?si=DmZd9XWUs6UqwbJN",
       "poster": "https://i.ytimg.com/vi/HWqkj-2adBE/hqdefault.jpg",
       "title": "반장 쟤들 앉혀라",
