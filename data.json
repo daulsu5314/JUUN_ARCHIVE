@@ -57,6 +57,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/bq73mZ9uGxM?si=8UJT4ah9uv2sb6p0",
+      "poster": "https://i.ytimg.com/vi/bq73mZ9uGxM/hqdefault.jpg",
+      "title": "we 8",
+      "url": "https://youtube.com/shorts/bq73mZ9uGxM?si=8UJT4ah9uv2sb6p0",
+      "source": "유튜브",
+      "date": "2026.04.26",
+      "hashtags": [
+        "단체",
+        "햄빵즈"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/bAhxqRcY_fs?si=75169MAm8Jso-wIJ",
       "poster": "https://i.ytimg.com/vi/bAhxqRcY_fs/hqdefault.jpg",
       "title": "already in summer mode☀️",
