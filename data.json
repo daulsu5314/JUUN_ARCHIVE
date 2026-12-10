@@ -58,6 +58,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/230s6-Dm-hw?si=HStlvwki7Qm835Fa",
+      "poster": "https://i.ytimg.com/vi/230s6-Dm-hw/hqdefault.jpg",
+      "title": "친구들한테 브라질댄스 알려줬어요",
+      "url": "https://youtube.com/shorts/230s6-Dm-hw?si=HStlvwki7Qm835Fa",
+      "source": "유튜브",
+      "date": "2026.07.09",
+      "hashtags": [
+        "지우",
+        "이안",
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/7NxR0sGA8vU?si=Zi1GprvwwuxGwpiS",
       "poster": "https://i.ytimg.com/vi/7NxR0sGA8vU/hqdefault.jpg",
       "title": "우리끼리",
