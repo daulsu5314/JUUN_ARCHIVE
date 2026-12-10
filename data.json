@@ -40,7 +40,8 @@
     "단체",
     "STYLE",
     "PrettyPlease",
-    "FOCUS"
+    "FOCUS",
+    "RUDE!"
   ],
   "srcList": [
     "위버스",
@@ -53,6 +54,26 @@
     "팬 촬영"
   ],
   "items": [
+    {
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/jNZghdVkLMQ?si=oiYSynsZYmPZuFJV",
+      "poster": "https://i.ytimg.com/vi/jNZghdVkLMQ/hqdefault.jpg",
+      "title": "아직 아니라고",
+      "url": "https://youtube.com/shorts/jNZghdVkLMQ?si=oiYSynsZYmPZuFJV",
+      "source": "유튜브",
+      "date": "2026.02.15",
+      "hashtags": [
+        "RUDE!",
+        "쭈잉껌",
+        "이안",
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
     {
       "type": "video",
       "kind": "youtube",
