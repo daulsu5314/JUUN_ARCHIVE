@@ -57,6 +57,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/POIkyNw6y6g?si=Nw0EPHcZCcOWjxsF",
+      "poster": "https://i.ytimg.com/vi/POIkyNw6y6g/hqdefault.jpg",
+      "title": "I can beat 🍋 for you",
+      "url": "https://youtube.com/shorts/POIkyNw6y6g?si=Nw0EPHcZCcOWjxsF",
+      "source": "유튜브",
+      "date": "2026.03.27",
+      "hashtags": [
+        "얼굴"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/S4O5BZjzLB8?si=lwJCaVQym43y4vLW",
       "poster": "https://i.ytimg.com/vi/S4O5BZjzLB8/hqdefault.jpg",
       "title": "cant stop being rude😒",
