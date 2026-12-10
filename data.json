@@ -58,6 +58,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/LF0zRJ6b0jY?si=q2pqauSFZ_B6_aE0",
+      "poster": "https://i.ytimg.com/vi/LF0zRJ6b0jY/hqdefault.jpg",
+      "title": "다 이겨 여름 Heart",
+      "url": "https://youtube.com/shorts/LF0zRJ6b0jY?si=q2pqauSFZ_B6_aE0",
+      "source": "유튜브",
+      "date": "2026.06.17",
+      "hashtags": [
+        "춤",
+        "LemonTang",
+        "쭈잉껌",
+        "이안"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/aid6Yvk_8kE?si=oRBvo1WOVvC_I4Fp",
       "poster": "https://i.ytimg.com/vi/aid6Yvk_8kE/hqdefault.jpg",
       "title": "we can beat it if we S2 together",
