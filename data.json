@@ -55,6 +55,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/AAd3PAHXweA?si=8rkGYLSBAQdv8wgF",
+      "poster": "https://i.ytimg.com/vi/AAd3PAHXweA/hqdefault.jpg",
+      "title": "choose your players",
+      "url": "https://youtube.com/shorts/AAd3PAHXweA?si=8rkGYLSBAQdv8wgF",
+      "source": "유튜브",
+      "date": "2025.10.08",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/BKkeLQxk6_A?si=xg2Iy0LW7WynbHVP",
       "poster": "https://i.ytimg.com/vi/BKkeLQxk6_A/hqdefault.jpg",
       "title": "같이 걷자",
