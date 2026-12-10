@@ -57,6 +57,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/c6E3w84Bjhg?si=PjggEqTjZ7uSUT34",
+      "poster": "https://i.ytimg.com/vi/c6E3w84Bjhg/hqdefault.jpg",
+      "title": "a black mamba music box",
+      "url": "https://youtube.com/shorts/c6E3w84Bjhg?si=PjggEqTjZ7uSUT34",
+      "source": "유튜브",
+      "date": "2026.03.03",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/IrFl2WCFt5Q?si=Q5Cfw5CWElrN2SR2",
       "poster": "https://i.ytimg.com/vi/IrFl2WCFt5Q/hqdefault.jpg",
       "title": "a normal day in jjimjilbang",
