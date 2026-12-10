@@ -60,6 +60,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/rhWHu893u8A?si=D3VisltKIJaPYF02",
+      "poster": "https://i.ytimg.com/vi/rhWHu893u8A/hqdefault.jpg",
+      "title": "dc by us",
+      "url": "https://youtube.com/shorts/rhWHu893u8A?si=D3VisltKIJaPYF02",
+      "source": "유튜브",
+      "date": "2026.09.19",
+      "hashtags": [
+        "얼굴",
+        "쭈잉껌",
+        "이안"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/s9xwVUBFTbc?si=RYeq70ZK8MQ7bRCR",
       "poster": "https://i.ytimg.com/vi/s9xwVUBFTbc/hqdefault.jpg",
       "title": "somebody explain this",
