@@ -57,6 +57,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/LNQa0emia_4?si=wDoNZ9yKBi_AdD7R",
+      "poster": "https://i.ytimg.com/vi/LNQa0emia_4/hqdefault.jpg",
+      "title": "가족투가족👩‍👩‍👧‍👦👩‍👩‍👧‍👦",
+      "url": "https://youtube.com/shorts/LNQa0emia_4?si=wDoNZ9yKBi_AdD7R",
+      "source": "유튜브",
+      "date": "2026.05.12",
+      "hashtags": [
+        "우주즈",
+        "단체",
+        "얼굴"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/pSqDRXBflgc?si=rWxRwN7JrdYp2vXC",
       "poster": "https://i.ytimg.com/vi/pSqDRXBflgc/hqdefault.jpg",
       "title": "until my unc knows 67 agenda",
