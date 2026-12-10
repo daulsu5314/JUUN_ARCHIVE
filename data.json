@@ -57,6 +57,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/gNCwYR1G4yA?si=T-TlJw-x-p5UoJ13",
+      "poster": "https://i.ytimg.com/vi/gNCwYR1G4yA/hqdefault.jpg",
+      "title": "#whatsinmydrafts",
+      "url": "https://youtube.com/shorts/gNCwYR1G4yA?si=T-TlJw-x-p5UoJ13",
+      "source": "유튜브",
+      "date": "2026.03.12",
+      "hashtags": [
+        "팥빵즈",
+        "에이나"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/TtsLufCVNSk?si=sgZVN3pdLChSUGaR",
       "poster": "https://i.ytimg.com/vi/TtsLufCVNSk/hqdefault.jpg",
       "title": "twooo",
