@@ -56,6 +56,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/vPrw9_k9xkw?si=phzBjQWkSlm0OrUm",
+      "poster": "https://i.ytimg.com/vi/vPrw9_k9xkw/hqdefault.jpg",
+      "title": "couldnt miss the view 🎆",
+      "url": "https://youtube.com/shorts/vPrw9_k9xkw?si=phzBjQWkSlm0OrUm",
+      "source": "유튜브",
+      "date": "2025.10.23",
+      "hashtags": [
+        "단체",
+        "FOCUS"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/nlavaYFEqM4?si=BPrArtB8Hiw8ozrS",
       "poster": "https://i.ytimg.com/vi/nlavaYFEqM4/hqdefault.jpg",
       "title": "break your legs for 첫방",
