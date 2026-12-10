@@ -56,6 +56,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/yY07UTeF4o0?si=QJBGTzsx82sD5Kp1",
+      "poster": "https://i.ytimg.com/vi/yY07UTeF4o0/hqdefault.jpg",
+      "title": "FOCUS (🩰ballet ver.)",
+      "url": "https://youtube.com/shorts/yY07UTeF4o0?si=QJBGTzsx82sD5Kp1",
+      "source": "유튜브",
+      "date": "2025.11.04",
+      "hashtags": [
+        "춤",
+        "우주즈",
+        "지우",
+        "FOCUS"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/WnIPTO4JAhw?si=A6I6HIhYPN7TqfT5",
       "poster": "https://i.ytimg.com/vi/WnIPTO4JAhw/hqdefault.jpg",
       "title": "FOCUS 연습",
