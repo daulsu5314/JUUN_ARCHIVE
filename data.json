@@ -60,6 +60,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/9iEOz1zWCLc?si=yZknHsUhgDYz8bye",
+      "poster": "https://i.ytimg.com/vi/9iEOz1zWCLc/hqdefault.jpg",
+      "title": "thank you for the remix",
+      "url": "https://youtube.com/shorts/9iEOz1zWCLc?si=yZknHsUhgDYz8bye",
+      "source": "유튜브",
+      "date": "2026.09.01",
+      "hashtags": [
+        "춤",
+        "얼굴",
+        "팥빵즈",
+        "에이나"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/wCwm3R6KrY8?si=_AmEL9cB91UI6PsG",
       "poster": "https://i.ytimg.com/vi/wCwm3R6KrY8/hqdefault.jpg",
       "title": "날 위한 춤을 추지",
