@@ -116,17 +116,6 @@
       "tags": [
         "unit"
       ]
-    },
-    {
-      "type": "photo",
-      "src": "img/photo-01.jpg",
-      "title": "PHOTO — 01",
-      "date": "",
-      "note": "샘플 사진",
-      "tags": [
-        "solo"
-      ],
-      "sample": true
     }
   ]
 }
