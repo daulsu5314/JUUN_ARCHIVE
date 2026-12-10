@@ -57,6 +57,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/R1J3v4Pw914?si=vKjVJ1MhDzsYMrXq",
+      "poster": "https://i.ytimg.com/vi/R1J3v4Pw914/hqdefault.jpg",
+      "title": "no caption needed",
+      "url": "https://youtube.com/shorts/R1J3v4Pw914?si=vKjVJ1MhDzsYMrXq",
+      "source": "유튜브",
+      "date": "2026.03.25",
+      "hashtags": [
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/2bfV2AQrzks?si=MbRnAxWxMCQc8ks-",
       "poster": "https://i.ytimg.com/vi/2bfV2AQrzks/hqdefault.jpg",
       "title": "careless vibes big city lights",
