@@ -57,6 +57,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/U7mDYySzqZk?si=51ONE0Ucm6csBayg",
+      "poster": "https://i.ytimg.com/vi/U7mDYySzqZk/hqdefault.jpg",
+      "title": "I don’t care 이게 나라구",
+      "url": "https://youtube.com/shorts/U7mDYySzqZk?si=51ONE0Ucm6csBayg",
+      "source": "유튜브",
+      "date": "2026.02.27",
+      "hashtags": [
+        "RUDE!",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/QayyadnUmYk?si=GSQp5Vbzay0Tw07D",
       "poster": "https://i.ytimg.com/vi/QayyadnUmYk/hqdefault.jpg",
       "title": "RUDE! w/ ‪@Bada_bebe‬",
