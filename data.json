@@ -42,6 +42,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/6jRoMyoMo0M?si=9v04B7txm5Aldnea",
+      "poster": "https://i.ytimg.com/vi/6jRoMyoMo0M/hqdefault.jpg",
+      "title": "난 더 알고 싶어",
+      "url": "https://youtube.com/shorts/6jRoMyoMo0M?si=9v04B7txm5Aldnea",
+      "source": "유튜브",
+      "date": "2025.02.25",
+      "hashtags": [
+        "TheChase"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/DSeZSBODt80?si=xROt6b8UTH-ON_nh",
       "poster": "https://i.ytimg.com/vi/DSeZSBODt80/hqdefault.jpg",
       "title": "i just followed my heart and it led me here..♥",
