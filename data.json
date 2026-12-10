@@ -54,6 +54,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/6s-7W82IzsQ?si=QOHD83dKmHjsOyFp",
+      "poster": "https://i.ytimg.com/vi/6s-7W82IzsQ/hqdefault.jpg",
+      "title": "안녕하세요 하츠투하츠입니다~ 선배님 스타일이 너무 좋으십니다~",
+      "url": "https://youtube.com/shorts/6s-7W82IzsQ?si=QOHD83dKmHjsOyFp",
+      "source": "유튜브",
+      "date": "2025.06.24",
+      "hashtags": [
+        "춤",
+        "STYLE"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/EkxE2wGY8Uw?si=VjSnmDogw8XDgCic",
       "poster": "https://i.ytimg.com/vi/EkxE2wGY8Uw/hqdefault.jpg",
       "title": "just answered",
