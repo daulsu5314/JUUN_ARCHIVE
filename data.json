@@ -58,6 +58,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/_lXhfHCrSmY?si=8hw9Qfv_XdOCR2_O",
+      "poster": "https://i.ytimg.com/vi/_lXhfHCrSmY/hqdefault.jpg",
+      "title": "beauty(우리ㅋ) and a beat",
+      "url": "https://youtube.com/shorts/_lXhfHCrSmY?si=8hw9Qfv_XdOCR2_O",
+      "source": "유튜브",
+      "date": "2026.06.24",
+      "hashtags": [
+        "단체",
+        "LemonTang"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/id9-o4HPXyY?si=p5LEYmgMZfP-bDLM",
       "poster": "https://i.ytimg.com/vi/id9-o4HPXyY/hqdefault.jpg",
       "title": "mwah😘",
