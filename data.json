@@ -53,6 +53,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/WfXXlGgJorU?si=up8TRBpZFRUyUmMu",
+      "poster": "https://i.ytimg.com/vi/WfXXlGgJorU/hqdefault.jpg",
+      "title": "in the school 🤝",
+      "url": "https://youtube.com/shorts/WfXXlGgJorU?si=up8TRBpZFRUyUmMu",
+      "source": "유튜브",
+      "date": "2025.03.21",
+      "hashtags": [
+        "TheChase",
+        "이안",
+        "쭈잉껌"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/CSwDUorFg6E?si=mmDwVC3MsZlKk_EH",
       "poster": "https://i.ytimg.com/vi/CSwDUorFg6E/hqdefault.jpg",
       "title": "어지러워 난",
