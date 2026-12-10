@@ -55,6 +55,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/nMR0ecTJG0A?si=adJSSqFKok9r33B1",
+      "poster": "https://i.ytimg.com/vi/nMR0ecTJG0A/hqdefault.jpg",
+      "title": "zz뒤에서 뭐해",
+      "url": "https://youtube.com/shorts/nMR0ecTJG0A?si=adJSSqFKok9r33B1",
+      "source": "유튜브",
+      "date": "2025.10.02",
+      "hashtags": [
+        "이안",
+        "지우",
+        "에이나",
+        "PrettyPlease"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/47qq023GMmk?si=VK4oYko9_sB13F3x",
       "poster": "https://i.ytimg.com/vi/47qq023GMmk/hqdefault.jpg",
       "title": "우리의 정체를 물으신다면 .ᐟ",
