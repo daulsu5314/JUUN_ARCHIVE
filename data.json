@@ -59,6 +59,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/1yu3QEe2geY?si=H9q-Ymd1sCf-e5c5",
+      "poster": "https://i.ytimg.com/vi/1yu3QEe2geY/hqdefault.jpg",
+      "title": "도쿄 일상",
+      "url": "https://youtube.com/shorts/1yu3QEe2geY?si=H9q-Ymd1sCf-e5c5",
+      "source": "유튜브",
+      "date": "2026.07.27",
+      "hashtags": [
+        "단체",
+        "얼굴"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/w3_duAs2ONs?si=reK2FkZQbMdqIs0m",
       "poster": "https://i.ytimg.com/vi/w3_duAs2ONs/hqdefault.jpg",
       "title": "this part",
