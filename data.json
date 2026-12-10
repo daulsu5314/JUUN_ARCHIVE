@@ -58,6 +58,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/gBXgnRn_1NA?si=WQFMvnLw923bCFRN",
+      "poster": "https://i.ytimg.com/vi/gBXgnRn_1NA/hqdefault.jpg",
+      "title": "TRACKLIST REVEAL!",
+      "url": "https://youtube.com/shorts/gBXgnRn_1NA?si=WQFMvnLw923bCFRN",
+      "source": "유튜브",
+      "date": "2026.06.18",
+      "hashtags": [
+        "LemonTang",
+        "단체",
+        "쭈텔라"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/LF0zRJ6b0jY?si=q2pqauSFZ_B6_aE0",
       "poster": "https://i.ytimg.com/vi/LF0zRJ6b0jY/hqdefault.jpg",
       "title": "다 이겨 여름 Heart",
