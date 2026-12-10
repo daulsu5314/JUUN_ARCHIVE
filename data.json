@@ -58,6 +58,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/AnfqQ3sd1GA?si=Owp0TVFlBdkJfJjx",
+      "poster": "https://i.ytimg.com/vi/AnfqQ3sd1GA/hqdefault.jpg",
+      "title": "응 우리왔어",
+      "url": "https://youtube.com/shorts/AnfqQ3sd1GA?si=Owp0TVFlBdkJfJjx",
+      "source": "유튜브",
+      "date": "2026.05.29",
+      "hashtags": [
+        "팥빵즈",
+        "에이나",
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/bFSUUS2XkbE?si=tzKds66PvIrPZZ3Q",
       "poster": "https://i.ytimg.com/vi/bFSUUS2XkbE/hqdefault.jpg",
       "title": "LEMONADE with ♡",
