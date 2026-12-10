@@ -61,6 +61,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/pbu1sTejWuE?si=p6hQFjYzJcD14IRR",
+      "poster": "https://i.ytimg.com/vi/pbu1sTejWuE/hqdefault.jpg",
+      "title": "couldnt be more iconic",
+      "url": "https://youtube.com/shorts/pbu1sTejWuE?si=p6hQFjYzJcD14IRR",
+      "source": "유튜브",
+      "date": "2026.10.22",
+      "hashtags": [
+        "IconicHeart",
+        "단체",
+        "춤"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/nLcpfm-dp5E?si=WzArhnsBvWL8Ig5F",
       "poster": "https://i.ytimg.com/vi/nLcpfm-dp5E/hqdefault.jpg",
       "title": "which one is your favorite?",
