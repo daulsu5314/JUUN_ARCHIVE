@@ -60,6 +60,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/yU-X3BDXRT4?si=blillFrJVQcxgyhI",
+      "poster": "https://i.ytimg.com/vi/yU-X3BDXRT4/hqdefault.jpg",
+      "title": "별걸 다 라이브로 하는..",
+      "url": "https://youtube.com/shorts/yU-X3BDXRT4?si=blillFrJVQcxgyhI",
+      "source": "유튜브",
+      "date": "2026.09.01",
+      "hashtags": [
+        "팥빵즈",
+        "에이나",
+        "얼굴",
+        "춤"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/9iEOz1zWCLc?si=yZknHsUhgDYz8bye",
       "poster": "https://i.ytimg.com/vi/9iEOz1zWCLc/hqdefault.jpg",
       "title": "thank you for the remix",
