@@ -56,6 +56,26 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/vpxo8kNCJgo?si=iaBE2L5AnWcqWfAZ",
+      "poster": "https://i.ytimg.com/vi/vpxo8kNCJgo/hqdefault.jpg",
+      "title": "we out here",
+      "url": "https://youtube.com/shorts/vpxo8kNCJgo?si=iaBE2L5AnWcqWfAZ",
+      "source": "유튜브",
+      "date": "2025.11.24",
+      "hashtags": [
+        "얼굴",
+        "춤",
+        "이안",
+        "에이나",
+        "오빠즈"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/XjIXPHRA0ME?si=-Fe_X_shrAlFNMmy",
       "poster": "https://i.ytimg.com/vi/XjIXPHRA0ME/hqdefault.jpg",
       "title": "반전있음",
