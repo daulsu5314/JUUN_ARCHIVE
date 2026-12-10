@@ -61,6 +61,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/GMG12fhsNH0?si=yQGNjwjypvnJONeV",
+      "poster": "https://i.ytimg.com/vi/GMG12fhsNH0/hqdefault.jpg",
+      "title": "love me?",
+      "url": "https://youtube.com/shorts/GMG12fhsNH0?si=yQGNjwjypvnJONeV",
+      "source": "유튜브",
+      "date": "2026.11.09",
+      "hashtags": [
+        "스텔라",
+        "에이나",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/F0_J7lqVGV4?si=houtSr6OFr7E7_9e",
       "poster": "https://i.ytimg.com/vi/F0_J7lqVGV4/hqdefault.jpg",
       "title": "BEYOND YOUR EXPECTATIONS",
