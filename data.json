@@ -61,6 +61,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/YTo8w-PUlZM?si=0KM8BFQ7ptKVavpI",
+      "poster": "https://i.ytimg.com/vi/YTo8w-PUlZM/hqdefault.jpg",
+      "title": "it’s oct 3rd yk",
+      "url": "https://youtube.com/shorts/YTo8w-PUlZM?si=0KM8BFQ7ptKVavpI",
+      "source": "유튜브",
+      "date": "2026.10.03",
+      "hashtags": [
+        "얼굴",
+        "스텔라",
+        "쭈텔라",
+        "주인장픽"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/rKPNsOmtYRE?si=KhUsWbjnM6o8pwIU",
       "poster": "https://i.ytimg.com/vi/rKPNsOmtYRE/hqdefault.jpg",
       "title": "different",
