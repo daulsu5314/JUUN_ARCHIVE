@@ -57,6 +57,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/rzsgP29lJiE?si=un152dh1mLAauV6q",
+      "poster": "https://i.ytimg.com/vi/rzsgP29lJiE/hqdefault.jpg",
+      "title": "가자고 dc: jayacody",
+      "url": "https://youtube.com/shorts/rzsgP29lJiE?si=un152dh1mLAauV6q",
+      "source": "유튜브",
+      "date": "2026.03.14",
+      "hashtags": [
+        "춤",
+        "쭈잉껌",
+        "이안",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/cNgfivp3Xz0?si=-pi0LekcaoR0D68g",
       "poster": "https://i.ytimg.com/vi/cNgfivp3Xz0/hqdefault.jpg",
       "title": "dare to ttarahae",
