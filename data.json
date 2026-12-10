@@ -58,6 +58,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/_WnmSxs20r8?si=e6MOTLYAZozwuxYh",
+      "poster": "https://i.ytimg.com/vi/_WnmSxs20r8/hqdefault.jpg",
+      "title": "they said do your dance so i did",
+      "url": "https://youtube.com/shorts/_WnmSxs20r8?si=e6MOTLYAZozwuxYh",
+      "source": "유튜브",
+      "date": "2026.07.02",
+      "hashtags": [
+        "춤"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/oyG5ghAQBWk?si=eEj44MdqDK6Hrr4K",
       "poster": "https://i.ytimg.com/vi/oyG5ghAQBWk/hqdefault.jpg",
       "title": "🫨 감사합니탱",
