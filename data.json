@@ -53,6 +53,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/KEp0dHmDyXU?si=VF_CfIUUuRUrVE8m",
+      "poster": "https://i.ytimg.com/vi/KEp0dHmDyXU/hqdefault.jpg",
+      "title": "Sorry, not a spoiler but this might spoil you😏",
+      "url": "https://youtube.com/shorts/KEp0dHmDyXU?si=VF_CfIUUuRUrVE8m",
+      "source": "유튜브",
+      "date": "2025.06.08",
+      "hashtags": [
+        "춤",
+        "쭈잉껌"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/WZ_Y3PGfrCc?si=PRZZwa7khX7N7XKr",
       "poster": "https://i.ytimg.com/vi/WZ_Y3PGfrCc/hqdefault.jpg",
       "title": "see you thereee",
