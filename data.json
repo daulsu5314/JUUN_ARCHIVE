@@ -56,6 +56,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/Add6Igz0Gqs?si=j9ORI8fm1HRqA5oI",
+      "poster": "https://i.ytimg.com/vi/Add6Igz0Gqs/hqdefault.jpg",
+      "title": "dont mess w santa",
+      "url": "https://youtube.com/shorts/Add6Igz0Gqs?si=j9ORI8fm1HRqA5oI",
+      "source": "유튜브",
+      "date": "2025.12.24",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/NtwjI2iM0Ms?si=rXVikPJD8PwiGQEG",
       "poster": "https://i.ytimg.com/vi/NtwjI2iM0Ms/hqdefault.jpg",
       "title": "so what are your hoilday plans?",
