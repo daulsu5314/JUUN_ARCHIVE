@@ -60,6 +60,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/0H3X3zTZd1k?si=FvR84W9D_XciI0q8",
+      "poster": "https://i.ytimg.com/vi/0H3X3zTZd1k/hqdefault.jpg",
+      "title": "all the girls go 🤩",
+      "url": "https://youtube.com/shorts/0H3X3zTZd1k?si=FvR84W9D_XciI0q8",
+      "source": "유튜브",
+      "date": "2026.09.19",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/rhWHu893u8A?si=D3VisltKIJaPYF02",
       "poster": "https://i.ytimg.com/vi/rhWHu893u8A/hqdefault.jpg",
       "title": "dc by us",
