@@ -58,6 +58,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/NpqQWgi4r2k?si=VcWnNA8rYMy5W1kP",
+      "poster": "https://i.ytimg.com/vi/NpqQWgi4r2k/hqdefault.jpg",
+      "title": "레몬탕에서 한바탕",
+      "url": "https://youtube.com/shorts/NpqQWgi4r2k?si=VcWnNA8rYMy5W1kP",
+      "source": "유튜브",
+      "date": "2026.06.18",
+      "hashtags": [
+        "LemonTang",
+        "이안",
+        "에이나",
+        "스텔라"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/HBS6ukFIaV4?si=_yU3815ZPM_GYue1",
       "poster": "https://i.ytimg.com/vi/HBS6ukFIaV4/hqdefault.jpg",
       "title": "레몬탕 시원허다♨️",
