@@ -56,6 +56,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/GDcdefVER4A?si=bJsT5PRPsDb14ChW",
+      "poster": "https://i.ytimg.com/vi/GDcdefVER4A/hqdefault.jpg",
+      "title": "focus on us",
+      "url": "https://youtube.com/shorts/GDcdefVER4A?si=bJsT5PRPsDb14ChW",
+      "source": "",
+      "date": "2025.10.22",
+      "hashtags": [
+        "스텔라",
+        "쭈텔라",
+        "FOCUS"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/s4_ssQ-5tx0?si=BBOYP96OaUD3wvEP",
       "poster": "https://i.ytimg.com/vi/s4_ssQ-5tx0/hqdefault.jpg",
       "title": "anything but you",
