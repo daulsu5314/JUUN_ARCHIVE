@@ -53,6 +53,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/wUOkFvGu8bY?si=ucJBRCMW-rXZyErd",
+      "poster": "https://i.ytimg.com/vi/wUOkFvGu8bY/hqdefault.jpg",
+      "title": "back flexibility test",
+      "url": "https://youtube.com/shorts/wUOkFvGu8bY?si=ucJBRCMW-rXZyErd",
+      "source": "유튜브",
+      "date": "2025.04.15",
+      "hashtags": [
+        "이안",
+        "카르멘",
+        "유하"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/8ixUIVdFjDM?si=iMvbQbNH6Hfajacw",
       "poster": "https://i.ytimg.com/vi/8ixUIVdFjDM/hqdefault.jpg",
       "title": "잠시만요!",
