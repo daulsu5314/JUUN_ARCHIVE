@@ -59,6 +59,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/BspAQTJmkKs?si=tXNL49kqLBTUt70V",
+      "poster": "https://i.ytimg.com/vi/BspAQTJmkKs/hqdefault.jpg",
+      "title": "🩵 受け取って",
+      "url": "https://youtube.com/shorts/BspAQTJmkKs?si=tXNL49kqLBTUt70V",
+      "source": "유튜브",
+      "date": "2026.08.07",
+      "hashtags": [
+        "카르멘",
+        "스텔라",
+        "IconicHeart"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/XFgQWBqGxIQ?si=EQ989VdBC4h7ksmK",
       "poster": "https://i.ytimg.com/vi/XFgQWBqGxIQ/hqdefault.jpg",
       "title": "zenmebanya",
