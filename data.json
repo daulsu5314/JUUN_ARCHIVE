@@ -61,6 +61,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/rzFp-zIzSAw?si=3XfiNvQi7J2k9Vm5",
+      "poster": "https://i.ytimg.com/vi/rzFp-zIzSAw/hqdefault.jpg",
+      "title": "print(\"thank you S2U🏆\")",
+      "url": "https://youtube.com/shorts/rzFp-zIzSAw?si=3XfiNvQi7J2k9Vm5",
+      "source": "유튜브",
+      "date": "2026.11.20",
+      "hashtags": [
+        "얼굴",
+        "단체",
+        "주인장픽"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/zfky3wm_K5A?si=2V1YoWLiwuwWWy8O",
       "poster": "https://i.ytimg.com/vi/zfky3wm_K5A/hqdefault.jpg",
       "title": "돌격 하투하 at MAMA",
