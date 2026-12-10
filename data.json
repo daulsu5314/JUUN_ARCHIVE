@@ -27,7 +27,8 @@
     "TheChase",
     "춤",
     "하멍쭈멍",
-    "칼국쭈"
+    "칼국쭈",
+    "오빠즈"
   ],
   "srcList": [
     "위버스",
@@ -40,6 +41,24 @@
     "팬 촬영"
   ],
   "items": [
+    {
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/88XLbjftNGM?si=tLFMJzm-Sx9xteAI",
+      "poster": "https://i.ytimg.com/vi/88XLbjftNGM/hqdefault.jpg",
+      "title": "HOP!",
+      "url": "https://youtube.com/shorts/88XLbjftNGM?si=tLFMJzm-Sx9xteAI",
+      "source": "유튜브",
+      "date": "2025.03.02",
+      "hashtags": [
+        "오빠즈",
+        "춤",
+        "TheChase"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
     {
       "type": "video",
       "kind": "youtube",
