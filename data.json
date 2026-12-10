@@ -54,6 +54,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/ypGjlQk5cDg?si=1JVIZldK-aCwlLFx",
+      "poster": "https://i.ytimg.com/vi/ypGjlQk5cDg/hqdefault.jpg",
+      "title": "your personality is outfit dependent",
+      "url": "https://youtube.com/shorts/ypGjlQk5cDg?si=1JVIZldK-aCwlLFx",
+      "source": "유튜브",
+      "date": "2025.09.02",
+      "hashtags": [
+        "얼굴"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/--Y5k_NdL-Q?si=StyzzmfZU5-kCxPB",
       "poster": "https://i.ytimg.com/vi/--Y5k_NdL-Q/hqdefault.jpg",
       "title": "not my keychain",
