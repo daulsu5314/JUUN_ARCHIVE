@@ -58,6 +58,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/roUHuD3edJk?si=Z4U-IomHifJ38zyT",
+      "poster": "https://i.ytimg.com/vi/roUHuD3edJk/hqdefault.jpg",
+      "title": "마레몬땡",
+      "url": "https://youtube.com/shorts/roUHuD3edJk?si=Z4U-IomHifJ38zyT",
+      "source": "유튜브",
+      "date": "2026.06.22",
+      "hashtags": [
+        "LemonTang",
+        "예온",
+        "햄빵즈",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/d3BXbZfXCuU?si=wrZlSDoMGwQ6O9NS",
       "poster": "https://i.ytimg.com/vi/d3BXbZfXCuU/hqdefault.jpg",
       "title": "Lemon Tang 🍋🏖️ Create Short with Lemon Tang",
