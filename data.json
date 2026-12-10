@@ -59,6 +59,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/XFgQWBqGxIQ?si=EQ989VdBC4h7ksmK",
+      "poster": "https://i.ytimg.com/vi/XFgQWBqGxIQ/hqdefault.jpg",
+      "title": "zenmebanya",
+      "url": "https://youtube.com/shorts/XFgQWBqGxIQ?si=EQ989VdBC4h7ksmK",
+      "source": "유튜브",
+      "date": "2026.08.05",
+      "hashtags": [
+        "얼굴"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/89WJDitSqOg?si=geJbpf7BGzHU6969",
       "poster": "https://i.ytimg.com/vi/89WJDitSqOg/hqdefault.jpg",
       "title": "basic english",
