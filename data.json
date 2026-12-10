@@ -53,6 +53,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/8ixUIVdFjDM?si=iMvbQbNH6Hfajacw",
+      "poster": "https://i.ytimg.com/vi/8ixUIVdFjDM/hqdefault.jpg",
+      "title": "잠시만요!",
+      "url": "https://youtube.com/shorts/8ixUIVdFjDM?si=iMvbQbNH6Hfajacw",
+      "source": "유튜브",
+      "date": "2025.04.08",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/vG88OjXm0h0?si=-rNOweiV4zIMaoZI",
       "poster": "https://i.ytimg.com/vi/vG88OjXm0h0/hqdefault.jpg",
       "title": "🐈🐈🐈 ⋆.˚⋆🐾°",
