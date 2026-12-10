@@ -58,6 +58,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/aFTFYV1-QWA?si=FGLDkwM3-YDeDC2Q",
+      "poster": "https://i.ytimg.com/vi/aFTFYV1-QWA/hqdefault.jpg",
+      "title": "고맙탱",
+      "url": "https://youtube.com/shorts/aFTFYV1-QWA?si=FGLDkwM3-YDeDC2Q",
+      "source": "유튜브",
+      "date": "2026.06.20",
+      "hashtags": [
+        "LemonTang",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/tV2lf-c5S0E?si=aLQwPSWA4VMEGm6Q",
       "poster": "https://i.ytimg.com/vi/tV2lf-c5S0E/hqdefault.jpg",
       "title": "눈빛만 봐도",
