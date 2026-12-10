@@ -56,6 +56,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/OVIQ4sc1kM8?si=Eh25MQkjd2mAWq5S",
+      "poster": "https://i.ytimg.com/vi/OVIQ4sc1kM8/hqdefault.jpg",
+      "title": "last 10 seconds of a cooking show",
+      "url": "https://youtube.com/shorts/OVIQ4sc1kM8?si=Eh25MQkjd2mAWq5S",
+      "source": "유튜브",
+      "date": "2026.02.10",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/H-oEUiBX9Lo?si=xDDIBAPF9GVyCTcj",
       "poster": "https://i.ytimg.com/vi/H-oEUiBX9Lo/hqdefault.jpg",
       "title": "🌊이걸 마셔",
