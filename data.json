@@ -53,6 +53,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/mOsYAKzNOjE?si=bwVbh0Vma_NZhY6p",
+      "poster": "https://i.ytimg.com/vi/mOsYAKzNOjE/hqdefault.jpg",
+      "title": "my style cannot be ruined nevertheless",
+      "url": "https://youtube.com/shorts/mOsYAKzNOjE?si=bwVbh0Vma_NZhY6p",
+      "source": "유튜브",
+      "date": "2025.05.11",
+      "hashtags": [
+        "유하",
+        "스텔라",
+        "카르멘"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/shA6RFpbcEY?si=ZBFz1feKpy_4dOvp",
       "poster": "https://i.ytimg.com/vi/shA6RFpbcEY/hqdefault.jpg",
       "title": "The Chase with #마크 선배님🐆",
