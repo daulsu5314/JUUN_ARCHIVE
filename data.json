@@ -61,6 +61,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/zfky3wm_K5A?si=2V1YoWLiwuwWWy8O",
+      "poster": "https://i.ytimg.com/vi/zfky3wm_K5A/hqdefault.jpg",
+      "title": "돌격 하투하 at MAMA",
+      "url": "https://youtube.com/shorts/zfky3wm_K5A?si=2V1YoWLiwuwWWy8O",
+      "source": "유튜브",
+      "date": "2026.11.20",
+      "hashtags": [
+        "춤",
+        "단체",
+        "RUDE!"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/u-0J0GgFQTA?si=CLbtqvyJreHDkMc8",
       "poster": "https://i.ytimg.com/vi/u-0J0GgFQTA/hqdefault.jpg",
       "title": "누가 제일 멋져?ㅋ",
