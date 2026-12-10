@@ -56,6 +56,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/eBVcir3DNYU?si=HqZXDLjArfjrJ8Sc",
+      "poster": "https://i.ytimg.com/vi/eBVcir3DNYU/hqdefault.jpg",
+      "title": "now you cant unhear it",
+      "url": "https://youtube.com/shorts/eBVcir3DNYU?si=HqZXDLjArfjrJ8Sc",
+      "source": "유튜브",
+      "date": "2025.11.08",
+      "hashtags": [
+        "쭈텔라",
+        "스텔라"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/YSUf7zjmx9k?si=FH52Fl0dqqeWwgkv",
       "poster": "https://i.ytimg.com/vi/YSUf7zjmx9k/hqdefault.jpg",
       "title": "Lovely view from Guangzhou",
