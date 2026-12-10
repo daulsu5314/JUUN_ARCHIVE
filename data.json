@@ -61,6 +61,26 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/kRowbbEGLQM?si=WpU9g0M4HSmqnf_M",
+      "poster": "https://i.ytimg.com/vi/kRowbbEGLQM/hqdefault.jpg",
+      "title": "흥",
+      "url": "https://youtube.com/shorts/kRowbbEGLQM?si=WpU9g0M4HSmqnf_M",
+      "source": "유튜브",
+      "date": "2026.11.25",
+      "hashtags": [
+        "얼굴",
+        "오빠즈",
+        "에이나",
+        "이안",
+        "주인장픽"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/aBbpRLuM3uc?si=38k6Hf8uFAF3UW4h",
       "poster": "https://i.ytimg.com/vi/aBbpRLuM3uc/hqdefault.jpg",
       "title": "기억하고 싶어",
