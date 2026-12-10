@@ -60,6 +60,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/wLA09L4tbDg?si=7fhOqZkLqqjquGKT",
+      "poster": "https://i.ytimg.com/vi/wLA09L4tbDg/hqdefault.jpg",
+      "title": "In tennis, the word \"LOVE\" means a score of zero",
+      "url": "https://youtube.com/shorts/wLA09L4tbDg?si=7fhOqZkLqqjquGKT",
+      "source": "유튜브",
+      "date": "2026.08.28",
+      "hashtags": [
+        "단체",
+        "15LOVE"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/VcXTeWs0Blc?si=t3Pnlkizyq7YMy_O",
       "poster": "https://i.ytimg.com/vi/VcXTeWs0Blc/hqdefault.jpg",
       "title": "내 정체는 바로…",
