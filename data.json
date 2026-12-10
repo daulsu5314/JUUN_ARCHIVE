@@ -54,6 +54,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/Qux8GdsQnME?si=j8-YTNTYVmVRIw-Z",
+      "poster": "https://i.ytimg.com/vi/Qux8GdsQnME/hqdefault.jpg",
+      "title": "eye to eye",
+      "url": "https://youtube.com/shorts/Qux8GdsQnME?si=j8-YTNTYVmVRIw-Z",
+      "source": "유튜브",
+      "date": "2025.09.21",
+      "hashtags": [
+        "하멍쭈멍",
+        "얼굴",
+        "유하"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/HISGjIJ0XYU?si=-aJ-zlBcQdJztwcT",
       "poster": "https://i.ytimg.com/vi/HISGjIJ0XYU/hqdefault.jpg",
       "title": "❤️",
