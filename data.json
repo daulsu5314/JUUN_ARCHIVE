@@ -58,6 +58,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/BZ_YG7MqD8s?si=tVq_1shTpuNoDlO5",
+      "poster": "https://i.ytimg.com/vi/BZ_YG7MqD8s/hqdefault.jpg",
+      "title": "다 모였지?",
+      "url": "https://youtube.com/shorts/BZ_YG7MqD8s?si=tVq_1shTpuNoDlO5",
+      "source": "유튜브",
+      "date": "2026.06.11",
+      "hashtags": [
+        "단체",
+        "LemonTang"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/8yj2V7cg_Og?si=T5s3zFOrHQ0sgVLW",
       "poster": "https://i.ytimg.com/vi/8yj2V7cg_Og/hqdefault.jpg",
       "title": "flyering under the lemon sun",
