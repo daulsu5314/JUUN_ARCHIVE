@@ -54,6 +54,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/NhooWUttmr4?si=d3FzAPRHCtNqK_CX",
+      "poster": "https://i.ytimg.com/vi/NhooWUttmr4/hqdefault.jpg",
+      "title": "the answer is",
+      "url": "https://youtube.com/shorts/NhooWUttmr4?si=d3FzAPRHCtNqK_CX",
+      "source": "유튜브",
+      "date": "2025.06.30",
+      "hashtags": [
+        "카르멘",
+        "에이나",
+        "STYLE"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/4_odkejEgxk?si=hhC0jPswtXLb-QlR",
       "poster": "https://i.ytimg.com/vi/4_odkejEgxk/hqdefault.jpg",
       "title": "The STYLE must go on !",
