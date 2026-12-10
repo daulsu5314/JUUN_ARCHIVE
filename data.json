@@ -41,6 +41,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/kAhULB1LRzQ?si=dRjHA5JPAAbgbF1T",
+      "poster": "https://i.ytimg.com/vi/kAhULB1LRzQ/hqdefault.jpg",
+      "title": "RATATATATA (🎥 by IAN) dc: @itsdann____",
+      "url": "https://youtube.com/shorts/kAhULB1LRzQ?si=dRjHA5JPAAbgbF1T",
+      "source": "유튜브",
+      "date": "2025.03.05",
+      "hashtags": [
+        "우주즈",
+        "춤"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/2itNdtKn238?si=P8kCbxO2hrYi1gCm",
       "poster": "https://i.ytimg.com/vi/2itNdtKn238/hqdefault.jpg",
       "title": "내 반쪽💔",
