@@ -58,6 +58,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/wYV4OLHIjSI?si=elUmg88zNNrkrBKO",
+      "poster": "https://i.ytimg.com/vi/wYV4OLHIjSI/hqdefault.jpg",
+      "title": "yet my move wont bug you",
+      "url": "https://youtube.com/shorts/wYV4OLHIjSI?si=elUmg88zNNrkrBKO",
+      "source": "유튜브",
+      "date": "2026.07.19",
+      "hashtags": [
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/9FwqW3pS3i4?si=bQbchJz9_v3tTMEE",
       "poster": "https://i.ytimg.com/vi/9FwqW3pS3i4/hqdefault.jpg",
       "title": "why why˘꒷꒦",
