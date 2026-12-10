@@ -57,6 +57,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/y234b8-jqVw?si=KTj_OtEC23idNDNK",
+      "poster": "https://i.ytimg.com/vi/y234b8-jqVw/hqdefault.jpg",
+      "title": "lets normalize this",
+      "url": "https://youtube.com/shorts/y234b8-jqVw?si=KTj_OtEC23idNDNK",
+      "source": "유튜브",
+      "date": "2026.04.07",
+      "hashtags": [
+        "햄빵즈",
+        "예온",
+        "RUDE!"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/JJi63_Vnqdo?si=6yt05B5lRem4-uaU",
       "poster": "https://i.ytimg.com/vi/JJi63_Vnqdo/hqdefault.jpg",
       "title": "who would you team up with?",
