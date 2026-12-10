@@ -54,6 +54,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/wxBTcheOZH4?si=Y449DnR98UF8ztZg",
+      "poster": "https://i.ytimg.com/vi/wxBTcheOZH4/hqdefault.jpg",
+      "title": "친구들 같이 응원해줘요 위아래위위아래",
+      "url": "https://youtube.com/shorts/wxBTcheOZH4?si=Y449DnR98UF8ztZg",
+      "source": "유튜브",
+      "date": "2025.07.17",
+      "hashtags": [
+        "단체",
+        "햄빵즈",
+        "예온"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/X86rACZC1sE?si=Bo_aaS9gmHuw58CM",
       "poster": "https://i.ytimg.com/vi/X86rACZC1sE/hqdefault.jpg",
       "title": "주은핑 STYLE 👾",
