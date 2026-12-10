@@ -26,7 +26,8 @@
     "팥빵",
     "TheChase",
     "춤",
-    "하멍쭈멍"
+    "하멍쭈멍",
+    "칼국쭈"
   ],
   "srcList": [
     "위버스",
@@ -39,6 +40,23 @@
     "팬 촬영"
   ],
   "items": [
+    {
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/6bupBasC24A?si=XyJYwkDuc-eOrDGA",
+      "poster": "https://i.ytimg.com/vi/6bupBasC24A/hqdefault.jpg",
+      "title": "bbywegotwatuneed",
+      "url": "https://youtube.com/shorts/6bupBasC24A?si=XyJYwkDuc-eOrDGA",
+      "source": "유튜브",
+      "date": "2025.03.02",
+      "hashtags": [
+        "칼국쭈",
+        "TheChase"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
     {
       "type": "video",
       "kind": "youtube",
