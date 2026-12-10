@@ -60,6 +60,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/fa6dpotGy-o?si=GlVZ7Rnl3YqSb9Pt",
+      "poster": "https://i.ytimg.com/vi/fa6dpotGy-o/hqdefault.jpg",
+      "title": "CLOSER🖤",
+      "url": "https://youtube.com/shorts/fa6dpotGy-o?si=GlVZ7Rnl3YqSb9Pt",
+      "source": "유튜브",
+      "date": "2026.10.02",
+      "hashtags": [
+        "단체",
+        "IconicHeart"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/hxj0x9cc72Q?si=fFzNjb1zuENJb6tH",
       "poster": "https://i.ytimg.com/vi/hxj0x9cc72Q/hqdefault.jpg",
       "title": "that one hotpot night..",
