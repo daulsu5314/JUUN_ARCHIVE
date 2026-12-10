@@ -53,6 +53,26 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/-q1l_a0N-yU?si=oejE0-CpjFat76zG",
+      "poster": "https://i.ytimg.com/vi/-q1l_a0N-yU/hqdefault.jpg",
+      "title": "ᵀᴴᴱ ᶜᴴᴬˢᴱ",
+      "url": "https://youtube.com/shorts/-q1l_a0N-yU?si=oejE0-CpjFat76zG",
+      "source": "유튜브",
+      "date": "2025.04.17",
+      "hashtags": [
+        "TheChase",
+        "칼국쭈",
+        "카르멘",
+        "스텔라",
+        "이안"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/wUOkFvGu8bY?si=ucJBRCMW-rXZyErd",
       "poster": "https://i.ytimg.com/vi/wUOkFvGu8bY/hqdefault.jpg",
       "title": "back flexibility test",
