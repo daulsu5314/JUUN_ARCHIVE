@@ -54,6 +54,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/-t1SAAEkSuY?si=YYm5cUJAx6Ubu0bU",
+      "poster": "https://i.ytimg.com/vi/-t1SAAEkSuY/hqdefault.jpg",
+      "title": "Who are you…?",
+      "url": "https://youtube.com/shorts/-t1SAAEkSuY?si=YYm5cUJAx6Ubu0bU",
+      "source": "유튜브",
+      "date": "2025.07.10",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/5LaWDB4qex0?si=5EwWb0lKXhVPZzOV",
       "poster": "https://i.ytimg.com/vi/5LaWDB4qex0/hqdefault.jpg",
       "title": "in TOKYO",
