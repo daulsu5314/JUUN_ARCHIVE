@@ -60,6 +60,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/igOhmeE857E?si=q1bUp9Mlt0j8XlRz",
+      "poster": "https://i.ytimg.com/vi/igOhmeE857E/hqdefault.jpg",
+      "title": "tokyo-log",
+      "url": "https://youtube.com/shorts/igOhmeE857E?si=q1bUp9Mlt0j8XlRz",
+      "source": "유튜브",
+      "date": "2026.09.16",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/leLQOq8rhVY?si=SwTF5hG4a2Tru1fP",
       "poster": "https://i.ytimg.com/vi/leLQOq8rhVY/hqdefault.jpg",
       "title": "Callmethe",
