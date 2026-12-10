@@ -57,6 +57,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/IrFl2WCFt5Q?si=Q5Cfw5CWElrN2SR2",
+      "poster": "https://i.ytimg.com/vi/IrFl2WCFt5Q/hqdefault.jpg",
+      "title": "a normal day in jjimjilbang",
+      "url": "https://youtube.com/shorts/IrFl2WCFt5Q?si=Q5Cfw5CWElrN2SR2",
+      "source": "유튜브",
+      "date": "2026.03.02",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/IDc398qVg4E?si=qaTfzmztxggpCD3R",
       "poster": "https://i.ytimg.com/vi/IDc398qVg4E/hqdefault.jpg",
       "title": "he was like \"ur so rude\"",
