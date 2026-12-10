@@ -56,6 +56,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/WnIPTO4JAhw?si=A6I6HIhYPN7TqfT5",
+      "poster": "https://i.ytimg.com/vi/WnIPTO4JAhw/hqdefault.jpg",
+      "title": "FOCUS 연습",
+      "url": "https://youtube.com/shorts/WnIPTO4JAhw?si=A6I6HIhYPN7TqfT5",
+      "source": "유튜브",
+      "date": "2025.10.31",
+      "hashtags": [
+        "단체",
+        "FOCUS"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/oCnyIXpjNos?si=pf2ZzyOk_Cj3BmZo",
       "poster": "https://i.ytimg.com/vi/oCnyIXpjNos/hqdefault.jpg",
       "title": "challenge me",
