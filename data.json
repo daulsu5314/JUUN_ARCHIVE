@@ -61,6 +61,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/XxCP3DMNr_s?si=ntKgEyStrxD8Dgsp",
+      "poster": "https://i.ytimg.com/vi/XxCP3DMNr_s/hqdefault.jpg",
+      "title": "산책길이 지루하신가요",
+      "url": "https://youtube.com/shorts/XxCP3DMNr_s?si=ntKgEyStrxD8Dgsp",
+      "source": "유튜브",
+      "date": "2026.10.07",
+      "hashtags": [
+        "단체",
+        "IconicHeart"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/y-RAgmXJ01Q?si=z-2M8IuZAdYTh-aL",
       "poster": "https://i.ytimg.com/vi/y-RAgmXJ01Q/hqdefault.jpg",
       "title": "here's the bts",
