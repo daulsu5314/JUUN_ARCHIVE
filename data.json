@@ -59,6 +59,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/a2DAmlJCOQI?si=FAKHpuvj-2nwpgcf",
+      "poster": "https://i.ytimg.com/vi/a2DAmlJCOQI/hqdefault.jpg",
+      "title": "星の下で S2Uとね",
+      "url": "https://youtube.com/shorts/a2DAmlJCOQI?si=FAKHpuvj-2nwpgcf",
+      "source": "유튜브",
+      "date": "2026.08.12",
+      "hashtags": [
+        "단체",
+        "IconicHeart"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/JCyf5heNFOE?si=-E5Vcuabycfbuqfc",
       "poster": "https://i.ytimg.com/vi/JCyf5heNFOE/hqdefault.jpg",
       "title": "R U ready?",
