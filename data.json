@@ -53,6 +53,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/ifX7aLNZxwc?si=wPRGTK98nJG1E72R",
+      "poster": "https://i.ytimg.com/vi/ifX7aLNZxwc/hqdefault.jpg",
+      "title": "heyy",
+      "url": "https://youtube.com/shorts/ifX7aLNZxwc?si=wPRGTK98nJG1E72R",
+      "source": "유튜브",
+      "date": "2025.05.21",
+      "hashtags": [
+        "단체",
+        "햄빵즈"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/3v7TMC2Lk24?si=SJ1hiy1Kl0HFyCjn",
       "poster": "https://i.ytimg.com/vi/3v7TMC2Lk24/hqdefault.jpg",
       "title": "but I think you like me 👀",
