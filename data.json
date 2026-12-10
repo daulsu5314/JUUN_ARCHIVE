@@ -58,6 +58,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/bEiD3Psx84Y?si=FW1_ZlF-NgiaAGWb",
+      "poster": "https://i.ytimg.com/vi/bEiD3Psx84Y/hqdefault.jpg",
+      "title": "탱탱탱 탱탱탱 탱탱탱",
+      "url": "https://youtube.com/shorts/bEiD3Psx84Y?si=FW1_ZlF-NgiaAGWb",
+      "source": "유튜브",
+      "date": "2026.07.06",
+      "hashtags": [
+        "단체",
+        "LemonTang"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/0xZbJcqBHVg?si=28DHNTHU_p_1hiVl",
       "poster": "https://i.ytimg.com/vi/0xZbJcqBHVg/hqdefault.jpg",
       "title": "not bad?",
