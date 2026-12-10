@@ -53,6 +53,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/QYsIt0hW-TI?si=FuO8AfseULVxWD2Q",
+      "poster": "https://i.ytimg.com/vi/QYsIt0hW-TI/hqdefault.jpg",
+      "title": "あ.な.た♡",
+      "url": "https://youtube.com/shorts/QYsIt0hW-TI?si=FuO8AfseULVxWD2Q",
+      "source": "유튜브",
+      "date": "2025.04.21",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/fRkO0gHpBYU?si=JkUlfjh6_vMON0Uk",
       "poster": "https://i.ytimg.com/vi/fRkO0gHpBYU/hqdefault.jpg",
       "title": "feels like",
