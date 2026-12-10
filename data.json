@@ -60,6 +60,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/leLQOq8rhVY?si=SwTF5hG4a2Tru1fP",
+      "poster": "https://i.ytimg.com/vi/leLQOq8rhVY/hqdefault.jpg",
+      "title": "Callmethe",
+      "url": "https://youtube.com/shorts/leLQOq8rhVY?si=SwTF5hG4a2Tru1fP",
+      "source": "유튜브",
+      "date": "2026.09.15",
+      "hashtags": [
+        "쭈텔라",
+        "얼굴",
+        "스텔라"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/R_oOSbbKS7E?si=juA82nvaBjKvf74N",
       "poster": "https://i.ytimg.com/vi/R_oOSbbKS7E/hqdefault.jpg",
       "title": "얘 나 좋아하나;",
