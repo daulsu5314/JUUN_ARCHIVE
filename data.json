@@ -58,6 +58,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/8gDlSqxOGyY?si=EwfQwvNhCc2eaFOO",
+      "poster": "https://i.ytimg.com/vi/8gDlSqxOGyY/hqdefault.jpg",
+      "title": "언젠간 나에게도 사랑이 올까♥",
+      "url": "https://youtube.com/shorts/8gDlSqxOGyY?si=EwfQwvNhCc2eaFOO",
+      "source": "유튜브",
+      "date": "2026.07.13",
+      "hashtags": [
+        "우주즈",
+        "지우",
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/F7kPHSMtc7c?si=DUamL6E8NUadh06m",
       "poster": "https://i.ytimg.com/vi/F7kPHSMtc7c/hqdefault.jpg",
       "title": "집에 혼자 있기 무섭다면 이걸 틀어보세요",
