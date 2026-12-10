@@ -41,7 +41,8 @@
     "STYLE",
     "PrettyPlease",
     "FOCUS",
-    "RUDE!"
+    "RUDE!",
+    "LemonTang"
   ],
   "srcList": [
     "위버스",
@@ -54,6 +55,22 @@
     "팬 촬영"
   ],
   "items": [
+    {
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/BZJJS-Eo6h4?si=pHQ5rO9a10Tog49F",
+      "poster": "https://i.ytimg.com/vi/BZJJS-Eo6h4/hqdefault.jpg",
+      "title": "여름 딱 기다려",
+      "url": "https://youtube.com/shorts/BZJJS-Eo6h4?si=pHQ5rO9a10Tog49F",
+      "source": "유튜브",
+      "date": "2026.05.15",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
     {
       "type": "video",
       "kind": "youtube",
