@@ -56,6 +56,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/40oU3WDG-eo?si=KDX1rPVcZ_2MAJjF",
+      "poster": "https://i.ytimg.com/vi/40oU3WDG-eo/hqdefault.jpg",
+      "title": "🥊",
+      "url": "https://youtube.com/shorts/40oU3WDG-eo?si=KDX1rPVcZ_2MAJjF",
+      "source": "",
+      "date": "2026.01.04",
+      "hashtags": [
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/VK8NywQ7zQw?si=t1kxPSJDaOOzH5H2",
       "poster": "https://i.ytimg.com/vi/VK8NywQ7zQw/hqdefault.jpg",
       "title": "Anymotion⛓️‍💥",
