@@ -57,6 +57,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/oKUxyf6SeOg?si=wIGr4p6OsQmyXB-E",
+      "poster": "https://i.ytimg.com/vi/oKUxyf6SeOg/hqdefault.jpg",
+      "title": "you're welcome",
+      "url": "https://youtube.com/shorts/oKUxyf6SeOg?si=wIGr4p6OsQmyXB-E",
+      "source": "유튜브",
+      "date": "2026.03.20",
+      "hashtags": [
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/wgEa4c67fHU?si=uBsLNt9ZuhHteA-p",
       "poster": "https://i.ytimg.com/vi/wgEa4c67fHU/hqdefault.jpg",
       "title": "RUDE in the 212",
