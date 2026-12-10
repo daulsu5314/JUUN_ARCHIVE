@@ -56,6 +56,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/VK8NywQ7zQw?si=t1kxPSJDaOOzH5H2",
+      "poster": "https://i.ytimg.com/vi/VK8NywQ7zQw/hqdefault.jpg",
+      "title": "Anymotion⛓️‍💥",
+      "url": "https://youtube.com/shorts/VK8NywQ7zQw?si=t1kxPSJDaOOzH5H2",
+      "source": "유튜브",
+      "date": "2026.01.01",
+      "hashtags": [
+        "애니모션즈",
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/WOKNVQ2gg_8?si=tUSyq3Ce-NxsmW2S",
       "poster": "https://i.ytimg.com/vi/WOKNVQ2gg_8/hqdefault.jpg",
       "title": "소원 하나씩 적고 가ㅋ",
