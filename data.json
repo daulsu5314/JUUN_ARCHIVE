@@ -56,6 +56,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/Ezre39FD3O8?si=sAV42LXpB4mpSPbQ",
+      "poster": "https://i.ytimg.com/vi/Ezre39FD3O8/hqdefault.jpg",
+      "title": "미.는.중",
+      "url": "https://youtube.com/shorts/Ezre39FD3O8?si=sAV42LXpB4mpSPbQ",
+      "source": "유튜브",
+      "date": "2025.11.10",
+      "hashtags": [
+        "FOCUS",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/1Sg6XDcytAY?si=LkqV0L4VFSsZKibU",
       "poster": "https://i.ytimg.com/vi/1Sg6XDcytAY/hqdefault.jpg",
       "title": "#유노윤호 선배님과 FOCUS 🔍",
