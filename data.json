@@ -61,6 +61,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/Q_QcdRH-Tcc?si=bndZ5uH-mMamL_si",
+      "poster": "https://i.ytimg.com/vi/Q_QcdRH-Tcc/hqdefault.jpg",
+      "title": "다 모였지?",
+      "url": "https://youtube.com/shorts/Q_QcdRH-Tcc?si=bndZ5uH-mMamL_si",
+      "source": "유튜브",
+      "date": "2026.10.05",
+      "hashtags": [
+        "IconicHeart",
+        "단체",
+        "주인장픽"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/yggAU7TJy4Y?si=TAlOLvaY3Saa5ELk",
       "poster": "https://i.ytimg.com/vi/yggAU7TJy4Y/hqdefault.jpg",
       "title": "낼 봥 ㅋㅋ ♡",
