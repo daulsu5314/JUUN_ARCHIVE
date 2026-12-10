@@ -61,6 +61,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/FqpYYVcTRWY?si=BadnfI5-Vn0Kg3Py",
+      "poster": "https://i.ytimg.com/vi/FqpYYVcTRWY/hqdefault.jpg",
+      "title": "we been alright",
+      "url": "https://youtube.com/shorts/FqpYYVcTRWY?si=BadnfI5-Vn0Kg3Py",
+      "source": "유튜브",
+      "date": "2026.11.11",
+      "hashtags": [
+        "춤",
+        "얼굴",
+        "쭈잉껌",
+        "이안"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/GMG12fhsNH0?si=yQGNjwjypvnJONeV",
       "poster": "https://i.ytimg.com/vi/GMG12fhsNH0/hqdefault.jpg",
       "title": "love me?",
