@@ -57,6 +57,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/qItmH86zn4U?si=MIwnV_hIEhDh88jB",
+      "poster": "https://i.ytimg.com/vi/qItmH86zn4U/hqdefault.jpg",
+      "title": "ㅇㄴㅎㅅㅇ",
+      "url": "https://youtube.com/shorts/qItmH86zn4U?si=MIwnV_hIEhDh88jB",
+      "source": "유튜브",
+      "date": "2026.03.05",
+      "hashtags": [
+        "팥빵즈",
+        "에이나",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/f8mdfQ2WwVk?si=1ERYoJN_Z7cf-ZBx",
       "poster": "https://i.ytimg.com/vi/f8mdfQ2WwVk/hqdefault.jpg",
       "title": "rude in jazz square attitude",
