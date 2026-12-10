@@ -59,6 +59,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/uoY-4t-rUwM?si=5EVoh-WwXf8YEz19",
+      "poster": "https://i.ytimg.com/vi/uoY-4t-rUwM/hqdefault.jpg",
+      "title": "how u feelin'",
+      "url": "https://youtube.com/shorts/uoY-4t-rUwM?si=5EVoh-WwXf8YEz19",
+      "source": "유튜브",
+      "date": "2026.08.08",
+      "hashtags": [
+        "단체",
+        "IconicHeart"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/HSJF-Wwalvw?si=1z0muVj2mikxHhnl",
       "poster": "https://i.ytimg.com/vi/HSJF-Wwalvw/hqdefault.jpg",
       "title": "simjuun",
