@@ -54,6 +54,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/BICC15AHKXw?si=P_sABFZYYL-qxVwT",
+      "poster": "https://i.ytimg.com/vi/BICC15AHKXw/hqdefault.jpg",
+      "title": "𝘚𝘩𝘶𝘧𝘧𝘭𝘪𝘯𝘨!",
+      "url": "https://youtube.com/shorts/BICC15AHKXw?si=P_sABFZYYL-qxVwT",
+      "source": "유튜브",
+      "date": "2025.06.23",
+      "hashtags": [
+        "춤",
+        "유하",
+        "이안",
+        "STYLE"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/NCBIUZUqJ9g?si=Ks2PG5Jk2iwrqQoP",
       "poster": "https://i.ytimg.com/vi/NCBIUZUqJ9g/hqdefault.jpg",
       "title": "1 sec before the flash 📸",
