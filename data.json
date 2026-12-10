@@ -58,6 +58,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/469mJ6t8_pc?si=UO7YQMYnuYK3WlGj",
+      "poster": "https://i.ytimg.com/vi/469mJ6t8_pc/hqdefault.jpg",
+      "title": "구름 걷히더니 쨍한 햇볕",
+      "url": "https://youtube.com/shorts/469mJ6t8_pc?si=UO7YQMYnuYK3WlGj",
+      "source": "유튜브",
+      "date": "2026.07.02",
+      "hashtags": [
+        "팥빵즈",
+        "에이나",
+        "LemonTang",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/7y9pgY_dZj0?si=ei8MTWzu-OIXU9jw",
       "poster": "https://i.ytimg.com/vi/7y9pgY_dZj0/hqdefault.jpg",
       "title": "It’s all about the balance ♡",
