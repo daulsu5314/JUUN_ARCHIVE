@@ -57,6 +57,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/PTXHj3GCUBo?si=yFwZOiOlRwCZmxrO",
+      "poster": "https://i.ytimg.com/vi/PTXHj3GCUBo/hqdefault.jpg",
+      "title": "고생했숭 🩵",
+      "url": "https://youtube.com/shorts/PTXHj3GCUBo?si=yFwZOiOlRwCZmxrO",
+      "source": "유튜브",
+      "date": "2026.05.02",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/lzVSneHt0w8?si=Ie20txsetAjO5xOg",
       "poster": "https://i.ytimg.com/vi/lzVSneHt0w8/hqdefault.jpg",
       "title": "you're welcome",
