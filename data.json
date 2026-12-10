@@ -25,7 +25,8 @@
     "일상",
     "팥빵",
     "TheChase",
-    "춤"
+    "춤",
+    "하멍쭈멍"
   ],
   "srcList": [
     "위버스",
@@ -38,6 +39,23 @@
     "팬 촬영"
   ],
   "items": [
+    {
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/wjiL0-FmnNY?si=7si6REOQOzsHHnje",
+      "poster": "https://i.ytimg.com/vi/wjiL0-FmnNY/hqdefault.jpg",
+      "title": "it POPS like candy",
+      "url": "https://youtube.com/shorts/wjiL0-FmnNY?si=7si6REOQOzsHHnje",
+      "source": "유튜브",
+      "date": "2025.02.28",
+      "hashtags": [
+        "하멍쭈멍",
+        "TheChase"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
     {
       "type": "video",
       "kind": "youtube",
