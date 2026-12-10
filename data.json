@@ -60,6 +60,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/ZFHi5awCZfQ?si=EBebU_ZA49o-n8ua",
+      "poster": "https://i.ytimg.com/vi/ZFHi5awCZfQ/hqdefault.jpg",
+      "title": "자리 비었으니까 타든지ㅋ",
+      "url": "https://youtube.com/shorts/ZFHi5awCZfQ?si=EBebU_ZA49o-n8ua",
+      "source": "유튜브",
+      "date": "2026.09.09",
+      "hashtags": [
+        "이안",
+        "에이나",
+        "스텔라",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/kkJxSQb80x0?si=9sJqHvpNV78n9s3b",
       "poster": "https://i.ytimg.com/vi/kkJxSQb80x0/hqdefault.jpg",
       "title": "헥헥💨",
