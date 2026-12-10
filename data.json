@@ -61,6 +61,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/aBbpRLuM3uc?si=38k6Hf8uFAF3UW4h",
+      "poster": "https://i.ytimg.com/vi/aBbpRLuM3uc/hqdefault.jpg",
+      "title": "기억하고 싶어",
+      "url": "https://youtube.com/shorts/aBbpRLuM3uc?si=38k6Hf8uFAF3UW4h",
+      "source": "유튜브",
+      "date": "2026.11.24",
+      "hashtags": [
+        "단체",
+        "주인장픽"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/R0GHUJWxZEg?si=MbeckYI5EKIelLh0",
       "poster": "https://i.ytimg.com/vi/R0GHUJWxZEg/hqdefault.jpg",
       "title": "쌤몰래 dab",
