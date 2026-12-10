@@ -61,6 +61,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/R0GHUJWxZEg?si=MbeckYI5EKIelLh0",
+      "poster": "https://i.ytimg.com/vi/R0GHUJWxZEg/hqdefault.jpg",
+      "title": "쌤몰래 dab",
+      "url": "https://youtube.com/shorts/R0GHUJWxZEg?si=MbeckYI5EKIelLh0",
+      "source": "유튜브",
+      "date": "2026.11.23",
+      "hashtags": [
+        "얼굴",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/wZQ1TlU2YT4?si=rFgFm59IKEi3ukHI",
       "poster": "https://i.ytimg.com/vi/wZQ1TlU2YT4/hqdefault.jpg",
       "title": "tooooooo good to be RUDE!",
