@@ -58,6 +58,26 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/xuldK6AFxmI?si=tVadhZB6xjCOIWE1",
+      "poster": "https://i.ytimg.com/vi/xuldK6AFxmI/hqdefault.jpg",
+      "title": "꿍싯꿍싯",
+      "url": "https://youtube.com/shorts/xuldK6AFxmI?si=tVadhZB6xjCOIWE1",
+      "source": "유튜브",
+      "date": "2026.07.09",
+      "hashtags": [
+        "유하",
+        "스텔라",
+        "LemonTang",
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/x_3LWNzwrA8?si=Hjp6iWeb1BR6uO8G",
       "poster": "https://i.ytimg.com/vi/x_3LWNzwrA8/hqdefault.jpg",
       "title": "사녹에서 누가 돌아왔게",
