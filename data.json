@@ -54,6 +54,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/cbXUr2AIuyY?si=INlqCCS12RuLpbOW",
+      "poster": "https://i.ytimg.com/vi/cbXUr2AIuyY/hqdefault.jpg",
+      "title": "literally everyday",
+      "url": "https://youtube.com/shorts/cbXUr2AIuyY?si=INlqCCS12RuLpbOW",
+      "source": "유튜브",
+      "date": "2025.07.06",
+      "hashtags": [
+        "춤"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/RGTrrcegUjQ?si=4bukoMv6IElXHXMq",
       "poster": "https://i.ytimg.com/vi/RGTrrcegUjQ/hqdefault.jpg",
       "title": "강당으로 모여",
