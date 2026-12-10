@@ -53,6 +53,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/nBdix2yGkTQ?si=EuDZQpLX19DASh3_",
+      "poster": "https://i.ytimg.com/vi/nBdix2yGkTQ/hqdefault.jpg",
+      "title": "Blick Blick",
+      "url": "https://youtube.com/shorts/nBdix2yGkTQ?si=EuDZQpLX19DASh3_",
+      "source": "유튜브",
+      "date": "2025.05.11",
+      "hashtags": [
+        "춤",
+        "우주즈",
+        "지우"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/mOsYAKzNOjE?si=bwVbh0Vma_NZhY6p",
       "poster": "https://i.ytimg.com/vi/mOsYAKzNOjE/hqdefault.jpg",
       "title": "my style cannot be ruined nevertheless",
