@@ -53,6 +53,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/WZ_Y3PGfrCc?si=PRZZwa7khX7N7XKr",
+      "poster": "https://i.ytimg.com/vi/WZ_Y3PGfrCc/hqdefault.jpg",
+      "title": "see you thereee",
+      "url": "https://youtube.com/shorts/WZ_Y3PGfrCc?si=PRZZwa7khX7N7XKr",
+      "source": "유튜브",
+      "date": "2025.06.05",
+      "hashtags": [
+        "우주즈",
+        "TheChase"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/6FJZ6vLDBjE?si=Kc_NE4GS5tPS2nFY",
       "poster": "https://i.ytimg.com/vi/6FJZ6vLDBjE/hqdefault.jpg",
       "title": "three best friends in a room, they might..",
