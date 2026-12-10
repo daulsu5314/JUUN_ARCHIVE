@@ -56,6 +56,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/W-Jy8YT629w?si=MTHbatJhy2SmffRR",
+      "poster": "https://i.ytimg.com/vi/W-Jy8YT629w/hqdefault.jpg",
+      "title": "선배님👉👈",
+      "url": "https://youtube.com/shorts/W-Jy8YT629w?si=MTHbatJhy2SmffRR",
+      "source": "유튜브",
+      "date": "2026.02.02",
+      "hashtags": [
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/DzutnSW9LRQ?si=4BODRCZbj2GDjd4X",
       "poster": "https://i.ytimg.com/vi/DzutnSW9LRQ/hqdefault.jpg",
       "title": "😎",
