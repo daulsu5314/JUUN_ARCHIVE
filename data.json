@@ -56,6 +56,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/0XV72PvYe0g?si=-tEUbfGr09QbAIOG",
+      "poster": "https://i.ytimg.com/vi/0XV72PvYe0g/hqdefault.jpg",
+      "title": "Guess the Choreo",
+      "url": "https://youtube.com/shorts/0XV72PvYe0g?si=-tEUbfGr09QbAIOG",
+      "source": "유튜브",
+      "date": "2026.02.11",
+      "hashtags": [
+        "얼굴",
+        "칼국쭈",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/OVIQ4sc1kM8?si=Eh25MQkjd2mAWq5S",
       "poster": "https://i.ytimg.com/vi/OVIQ4sc1kM8/hqdefault.jpg",
       "title": "last 10 seconds of a cooking show",
