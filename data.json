@@ -58,6 +58,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/F7kPHSMtc7c?si=DUamL6E8NUadh06m",
+      "poster": "https://i.ytimg.com/vi/F7kPHSMtc7c/hqdefault.jpg",
+      "title": "집에 혼자 있기 무섭다면 이걸 틀어보세요",
+      "url": "https://youtube.com/shorts/F7kPHSMtc7c?si=DUamL6E8NUadh06m",
+      "source": "유튜브",
+      "date": "2026.07.12",
+      "hashtags": [
+        "얼굴",
+        "오빠즈",
+        "이안",
+        "에이나"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/RTGtSKM7q3c?si=sM6uJuTqHFFkOk_U",
       "poster": "https://i.ytimg.com/vi/RTGtSKM7q3c/hqdefault.jpg",
       "title": "하늘아래두개의레몬이있을수있겠니 야차뜨자ㅋㅋ🍋",
