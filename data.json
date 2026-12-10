@@ -58,6 +58,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/5ioTRJ-JiXU?si=PMj2fUSqPp0VVge3",
+      "poster": "https://i.ytimg.com/vi/5ioTRJ-JiXU/hqdefault.jpg",
+      "title": "레몬따러갈탱야",
+      "url": "https://youtube.com/shorts/5ioTRJ-JiXU?si=PMj2fUSqPp0VVge3",
+      "source": "유튜브",
+      "date": "2026.06.25",
+      "hashtags": [
+        "LemonTang",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/T1_BZSRyrdE?si=iD19fQUN7l6-_V9p",
       "poster": "https://i.ytimg.com/vi/T1_BZSRyrdE/hqdefault.jpg",
       "title": "@@노래방에서 이렇게 놀 친구 태그탱ㄱㄱ",
