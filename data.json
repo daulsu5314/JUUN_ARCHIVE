@@ -56,6 +56,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/WOKNVQ2gg_8?si=tUSyq3Ce-NxsmW2S",
+      "poster": "https://i.ytimg.com/vi/WOKNVQ2gg_8/hqdefault.jpg",
+      "title": "소원 하나씩 적고 가ㅋ",
+      "url": "https://youtube.com/shorts/WOKNVQ2gg_8?si=tUSyq3Ce-NxsmW2S",
+      "source": "유튜브",
+      "date": "2025.12.31",
+      "hashtags": [
+        "단체",
+        "얼굴"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/DEY6-Usiq2M?si=YODDL3Kr0QrRxBWr",
       "poster": "https://i.ytimg.com/vi/DEY6-Usiq2M/hqdefault.jpg",
       "title": "소원을 말해봐 연습실 ver.",
