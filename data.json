@@ -54,6 +54,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/Czhp8R5l7Vs?si=SccwWB_lgs7m27qr",
+      "poster": "https://i.ytimg.com/vi/Czhp8R5l7Vs/hqdefault.jpg",
+      "title": "반짝반짝 눈이부신 #효연 선배님",
+      "url": "https://youtube.com/shorts/Czhp8R5l7Vs?si=SccwWB_lgs7m27qr",
+      "source": "유튜브",
+      "date": "2025.07.26",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/rtSLeeESpDU?si=YmJfqLLQxHexALYO",
       "poster": "https://i.ytimg.com/vi/rtSLeeESpDU/hqdefault.jpg",
       "title": "r u waiting for...",
