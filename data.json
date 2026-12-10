@@ -54,6 +54,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/vOia5SLvRv0?si=8F0oaOTgOwT-w1Xq",
+      "poster": "https://i.ytimg.com/vi/vOia5SLvRv0/hqdefault.jpg",
+      "title": "iknowhowtomakethegirlsgocrazy",
+      "url": "https://youtube.com/shorts/vOia5SLvRv0?si=8F0oaOTgOwT-w1Xq",
+      "source": "유튜브",
+      "date": "2025.09.15",
+      "hashtags": [
+        "쭈잉껌",
+        "이안",
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/HHNE26Ng89E?si=Tz4VYtw5crhG_-Sg",
       "poster": "https://i.ytimg.com/vi/HHNE26Ng89E/hqdefault.jpg",
       "title": "IIII EEEE",
