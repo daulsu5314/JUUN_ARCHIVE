@@ -57,6 +57,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/thIPZZq9mkg?si=E-TUxCmWbwo2lPoD",
+      "poster": "https://i.ytimg.com/vi/thIPZZq9mkg/hqdefault.jpg",
+      "title": "dc. ella & gelo",
+      "url": "https://youtube.com/shorts/thIPZZq9mkg?si=E-TUxCmWbwo2lPoD",
+      "source": "유튜브",
+      "date": "2026.03.07",
+      "hashtags": [
+        "춤",
+        "우주즈",
+        "지우",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/QiOQZtYFy5U?si=jtFfAlplavtZPfvu",
       "poster": "https://i.ytimg.com/vi/QiOQZtYFy5U/hqdefault.jpg",
       "title": "따라해!",
