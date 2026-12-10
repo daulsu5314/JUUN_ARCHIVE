@@ -61,6 +61,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/F0_J7lqVGV4?si=houtSr6OFr7E7_9e",
+      "poster": "https://i.ytimg.com/vi/F0_J7lqVGV4/hqdefault.jpg",
+      "title": "BEYOND YOUR EXPECTATIONS",
+      "url": "https://youtube.com/shorts/F0_J7lqVGV4?si=houtSr6OFr7E7_9e",
+      "source": "유튜브",
+      "date": "2026.11.08",
+      "hashtags": [
+        "단체",
+        "얼굴"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/KLUCXIGvx0c?si=6QWbGo0nkcnMxhgB",
       "poster": "https://i.ytimg.com/vi/KLUCXIGvx0c/hqdefault.jpg",
       "title": "summer daydream ♾️",
