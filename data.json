@@ -61,6 +61,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/KLUCXIGvx0c?si=6QWbGo0nkcnMxhgB",
+      "poster": "https://i.ytimg.com/vi/KLUCXIGvx0c/hqdefault.jpg",
+      "title": "summer daydream ♾️",
+      "url": "https://youtube.com/shorts/KLUCXIGvx0c?si=6QWbGo0nkcnMxhgB",
+      "source": "유튜브",
+      "date": "2026.11.03",
+      "hashtags": [
+        "IconicHeart",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/TTT-eWm5SRs?si=sAm0TWzB5SmAJfyx",
       "poster": "https://i.ytimg.com/vi/TTT-eWm5SRs/hqdefault.jpg",
       "title": "gotta serve the face first",
