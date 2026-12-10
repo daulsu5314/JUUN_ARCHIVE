@@ -58,6 +58,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/tV2lf-c5S0E?si=aLQwPSWA4VMEGm6Q",
+      "poster": "https://i.ytimg.com/vi/tV2lf-c5S0E/hqdefault.jpg",
+      "title": "눈빛만 봐도",
+      "url": "https://youtube.com/shorts/tV2lf-c5S0E?si=aLQwPSWA4VMEGm6Q",
+      "source": "유튜브",
+      "date": "2026.06.19",
+      "hashtags": [
+        "쭈잉껌",
+        "이안",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/ee5eU8C-c94?si=NUWRcPHrN_Ep3IL1",
       "poster": "https://i.ytimg.com/vi/ee5eU8C-c94/hqdefault.jpg",
       "title": "Paris got us like",
