@@ -57,6 +57,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/a0_SLGSxgFM?si=uXhjU2E8s397vIK8",
+      "poster": "https://i.ytimg.com/vi/a0_SLGSxgFM/hqdefault.jpg",
+      "title": "어휴 착한 내 딸아",
+      "url": "https://youtube.com/shorts/a0_SLGSxgFM?si=uXhjU2E8s397vIK8",
+      "source": "유튜브",
+      "date": "2026.05.05",
+      "hashtags": [
+        "햄빵즈",
+        "예온",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/npOKVE3QIj0?si=xcPyo_uTBTpykf-K",
       "poster": "https://i.ytimg.com/vi/npOKVE3QIj0/hqdefault.jpg",
       "title": "meet the fam 💓",
