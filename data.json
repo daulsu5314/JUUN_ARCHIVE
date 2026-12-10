@@ -56,6 +56,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/eEUnp6zhv5c?si=BOrWP36lB9wVwcEU",
+      "poster": "https://i.ytimg.com/vi/eEUnp6zhv5c/hqdefault.jpg",
+      "title": "2 diff codes",
+      "url": "https://youtube.com/shorts/eEUnp6zhv5c?si=BOrWP36lB9wVwcEU",
+      "source": "유튜브",
+      "date": "2025.12.30",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/FKnYQkpxWI8?si=vBGSEvrOV3u_TNlP",
       "poster": "https://i.ytimg.com/vi/FKnYQkpxWI8/hqdefault.jpg",
       "title": "miau miau  🐾",
