@@ -60,6 +60,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/s9xwVUBFTbc?si=RYeq70ZK8MQ7bRCR",
+      "poster": "https://i.ytimg.com/vi/s9xwVUBFTbc/hqdefault.jpg",
+      "title": "somebody explain this",
+      "url": "https://youtube.com/shorts/s9xwVUBFTbc?si=RYeq70ZK8MQ7bRCR",
+      "source": "유튜브",
+      "date": "2026.09.18",
+      "hashtags": [
+        "IconicHeart",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/igOhmeE857E?si=q1bUp9Mlt0j8XlRz",
       "poster": "https://i.ytimg.com/vi/igOhmeE857E/hqdefault.jpg",
       "title": "tokyo-log",
