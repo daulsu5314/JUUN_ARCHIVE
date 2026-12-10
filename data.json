@@ -58,6 +58,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/RWIhFEZxIGI?si=zn0InYmF5-Cs4Ssk",
+      "poster": "https://i.ytimg.com/vi/RWIhFEZxIGI/hqdefault.jpg",
+      "title": "summer can’t be better",
+      "url": "https://youtube.com/shorts/RWIhFEZxIGI?si=zn0InYmF5-Cs4Ssk",
+      "source": "유튜브",
+      "date": "2026.06.24",
+      "hashtags": [
+        "LemonTang",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/n2rpKpdDvgM?si=BGyyFEliL8Ra18FL",
       "poster": "https://i.ytimg.com/vi/n2rpKpdDvgM/hqdefault.jpg",
       "title": "꽁꽁꽁",
