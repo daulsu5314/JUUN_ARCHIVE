@@ -55,6 +55,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/G5D0-QbU0gM?si=HkE2vA0KBrfmLdUK",
+      "poster": "https://i.ytimg.com/vi/G5D0-QbU0gM/hqdefault.jpg",
+      "title": "a secret invitation to you 🌃",
+      "url": "https://youtube.com/shorts/G5D0-QbU0gM?si=HkE2vA0KBrfmLdUK",
+      "source": "유튜브",
+      "date": "2025.09.29",
+      "hashtags": [
+        "단체",
+        "PrettyPlease"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/MlHQntVCWV0?si=QdBClYBMjloRKMNK",
       "poster": "https://i.ytimg.com/vi/MlHQntVCWV0/hqdefault.jpg",
       "title": "⚡08⚡",
