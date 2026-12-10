@@ -56,6 +56,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/eUzGpWCZKBU?si=bSBNdxBm7wdtv0cD",
+      "poster": "https://i.ytimg.com/vi/eUzGpWCZKBU/hqdefault.jpg",
+      "title": "love you like i do 🫶",
+      "url": "https://youtube.com/shorts/eUzGpWCZKBU?si=bSBNdxBm7wdtv0cD",
+      "source": "유튜브",
+      "date": "2026.02.07",
+      "hashtags": [
+        "춤",
+        "쭈잉껌",
+        "이안"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/E-Py_qPb9hk?si=H6DoziLgJm5qQqgT",
       "poster": "https://i.ytimg.com/vi/E-Py_qPb9hk/hqdefault.jpg",
       "title": "tell me you like it",
