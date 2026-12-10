@@ -61,6 +61,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/u-0J0GgFQTA?si=CLbtqvyJreHDkMc8",
+      "poster": "https://i.ytimg.com/vi/u-0J0GgFQTA/hqdefault.jpg",
+      "title": "누가 제일 멋져?ㅋ",
+      "url": "https://youtube.com/shorts/u-0J0GgFQTA?si=CLbtqvyJreHDkMc8",
+      "source": "유튜브",
+      "date": "2026.11.16",
+      "hashtags": [
+        "에이나",
+        "스텔라",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/Te14NdT14i8?si=SGx-nLmjIuSxTXSX",
       "poster": "https://i.ytimg.com/vi/Te14NdT14i8/hqdefault.jpg",
       "title": "私は☆",
