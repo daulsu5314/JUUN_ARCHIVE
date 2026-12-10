@@ -41,6 +41,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/2itNdtKn238?si=P8kCbxO2hrYi1gCm",
+      "poster": "https://i.ytimg.com/vi/2itNdtKn238/hqdefault.jpg",
+      "title": "내 반쪽💔",
+      "url": "https://youtube.com/shorts/2itNdtKn238?si=P8kCbxO2hrYi1gCm",
+      "source": "유튜브",
+      "date": "2025.03.05",
+      "hashtags": [
+        "우주즈",
+        "TheChase"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/cd4Lud_Vis4?si=wjTpPUxNDRegPjSG",
       "poster": "https://i.ytimg.com/vi/cd4Lud_Vis4/hqdefault.jpg",
       "title": "주은 언니랑😊",
