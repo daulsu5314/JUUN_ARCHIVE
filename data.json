@@ -54,6 +54,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/jyKqcql6mFc?si=n5XZE98SYDWMhhBF",
+      "poster": "https://i.ytimg.com/vi/jyKqcql6mFc/hqdefault.jpg",
+      "title": "늑대가 나타났다",
+      "url": "https://youtube.com/shorts/jyKqcql6mFc?si=n5XZE98SYDWMhhBF",
+      "source": "유튜브",
+      "date": "2025.07.20",
+      "hashtags": [
+        "쭈잉껌",
+        "이안",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/mHJhBqgQTAM?si=Pcia_ahpHEOrQ-ta",
       "poster": "https://i.ytimg.com/vi/mHJhBqgQTAM/hqdefault.jpg",
       "title": "barabambarabambarabambarabam",
