@@ -57,6 +57,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/XfDnkhSXOSM?si=U_NhlA8jFXJ2BcXM",
+      "poster": "https://i.ytimg.com/vi/XfDnkhSXOSM/hqdefault.jpg",
+      "title": "the house full of love",
+      "url": "https://youtube.com/shorts/XfDnkhSXOSM?si=U_NhlA8jFXJ2BcXM",
+      "source": "유튜브",
+      "date": "2026.03.28",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/POIkyNw6y6g?si=Nw0EPHcZCcOWjxsF",
       "poster": "https://i.ytimg.com/vi/POIkyNw6y6g/hqdefault.jpg",
       "title": "I can beat 🍋 for you",
