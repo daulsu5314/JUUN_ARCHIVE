@@ -61,6 +61,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/pUEQtxxPcHU?si=v3FHfOpwJb7JMSUG",
+      "poster": "https://i.ytimg.com/vi/pUEQtxxPcHU/hqdefault.jpg",
+      "title": "you dont want it, you need it",
+      "url": "https://youtube.com/shorts/pUEQtxxPcHU?si=v3FHfOpwJb7JMSUG",
+      "source": "유튜브",
+      "date": "2026.10.23",
+      "hashtags": [
+        "춤",
+        "얼굴",
+        "주인장픽"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/pbu1sTejWuE?si=p6hQFjYzJcD14IRR",
       "poster": "https://i.ytimg.com/vi/pbu1sTejWuE/hqdefault.jpg",
       "title": "couldnt be more iconic",
