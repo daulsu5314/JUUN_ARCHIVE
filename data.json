@@ -55,6 +55,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/MlHQntVCWV0?si=QdBClYBMjloRKMNK",
+      "poster": "https://i.ytimg.com/vi/MlHQntVCWV0/hqdefault.jpg",
+      "title": "⚡08⚡",
+      "url": "https://youtube.com/shorts/MlHQntVCWV0?si=QdBClYBMjloRKMNK",
+      "source": "유튜브",
+      "date": "2025.09.28",
+      "hashtags": [
+        "춤",
+        "팥빵즈",
+        "에이나",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/xae4xOI_evg?si=4M-TFhzJ0Byhy_UD",
       "poster": "https://i.ytimg.com/vi/xae4xOI_evg/hqdefault.jpg",
       "title": "✨이대로 완벽해 with #Pikachu ✨",
