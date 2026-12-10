@@ -57,6 +57,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/tY45IPVgVXA?si=TFpXdkIk87o0f7sb",
+      "poster": "https://i.ytimg.com/vi/tY45IPVgVXA/hqdefault.jpg",
+      "title": "앞으로도 오래보자˚.ᐟ",
+      "url": "https://youtube.com/shorts/tY45IPVgVXA?si=TFpXdkIk87o0f7sb",
+      "source": "유튜브",
+      "date": "2026.02.22",
+      "hashtags": [
+        "RUDE!",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/IhAhkdjFLkg?si=GOXjNooYtuTzHtue",
       "poster": "https://i.ytimg.com/vi/IhAhkdjFLkg/hqdefault.jpg",
       "title": "따라해",
