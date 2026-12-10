@@ -57,6 +57,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/51xCJIObp5w?si=ghXNE6GEFflwFMTs",
+      "poster": "https://i.ytimg.com/vi/51xCJIObp5w/hqdefault.jpg",
+      "title": "Don’t call me darling, I’m too rude!",
+      "url": "https://youtube.com/shorts/51xCJIObp5w?si=ghXNE6GEFflwFMTs",
+      "source": "유튜브",
+      "date": "2026.02.26",
+      "hashtags": [
+        "RUDE!",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/ZFeXkaRoLSQ?si=UbMNZ8-Z2ei1NJvL",
       "poster": "https://i.ytimg.com/vi/ZFeXkaRoLSQ/hqdefault.jpg",
       "title": "𝙍𝙐𝘿𝙀!",
