@@ -58,6 +58,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/ee5eU8C-c94?si=NUWRcPHrN_Ep3IL1",
+      "poster": "https://i.ytimg.com/vi/ee5eU8C-c94/hqdefault.jpg",
+      "title": "Paris got us like",
+      "url": "https://youtube.com/shorts/ee5eU8C-c94?si=NUWRcPHrN_Ep3IL1",
+      "source": "유튜브",
+      "date": "2026.06.19",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/bp-iF3zg94s?si=3sjEcE5-Fu86mFS1",
       "poster": "https://i.ytimg.com/vi/bp-iF3zg94s/hqdefault.jpg",
       "title": "𝒷ℴ𝓃𝒿ℴ𝓊𝓇",
