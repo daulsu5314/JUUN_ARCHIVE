@@ -54,6 +54,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/6gcU0gSq0EU?si=w1uwuUfGAQRSU0rq",
+      "poster": "https://i.ytimg.com/vi/6gcU0gSq0EU/hqdefault.jpg",
+      "title": "after school",
+      "url": "https://youtube.com/shorts/6gcU0gSq0EU?si=w1uwuUfGAQRSU0rq",
+      "source": "유튜브",
+      "date": "2025.06.19",
+      "hashtags": [
+        "쭈잉껌",
+        "이안",
+        "STYLE"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/JR-mauQtHrk?si=NNxBup7yvpVsqbNI",
       "poster": "https://i.ytimg.com/vi/JR-mauQtHrk/hqdefault.jpg",
       "title": "학교 끝나고",
