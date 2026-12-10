@@ -59,6 +59,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/qBIQ-n2zdSw?si=SDkQcXxTa3YUqbH0",
+      "poster": "https://i.ytimg.com/vi/qBIQ-n2zdSw/hqdefault.jpg",
+      "title": "친구 태그 ㄱㄱ",
+      "url": "https://youtube.com/shorts/qBIQ-n2zdSw?si=SDkQcXxTa3YUqbH0",
+      "source": "유튜브",
+      "date": "2026.08.22",
+      "hashtags": [
+        "단체",
+        "얼굴"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/KnJ71hFpb_M?si=MhXHNe3HRXUi99GM",
       "poster": "https://i.ytimg.com/vi/KnJ71hFpb_M/hqdefault.jpg",
       "title": "내 #08 친구랑",
