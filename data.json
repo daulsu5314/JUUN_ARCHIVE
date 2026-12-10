@@ -54,6 +54,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/kB4VPdNAcN8?si=HHotNbEF2zahqXgi",
+      "poster": "https://i.ytimg.com/vi/kB4VPdNAcN8/hqdefault.jpg",
+      "title": "meanwhile in seoul",
+      "url": "https://youtube.com/shorts/kB4VPdNAcN8?si=HHotNbEF2zahqXgi",
+      "source": "유튜브",
+      "date": "2025.06.20",
+      "hashtags": [
+        "STYLE",
+        "단체",
+        "춤"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/6gcU0gSq0EU?si=w1uwuUfGAQRSU0rq",
       "poster": "https://i.ytimg.com/vi/6gcU0gSq0EU/hqdefault.jpg",
       "title": "after school",
