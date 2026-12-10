@@ -53,6 +53,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/ax3E6mj-oMA?si=nNnnv0fO6gWjKL1s",
+      "poster": "https://i.ytimg.com/vi/ax3E6mj-oMA/hqdefault.jpg",
+      "title": "you guys were awesome WangoTango!",
+      "url": "https://youtube.com/shorts/ax3E6mj-oMA?si=nNnnv0fO6gWjKL1s",
+      "source": "유튜브",
+      "date": "2025.05.11",
+      "hashtags": [
+        "단체",
+        "TheChase"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/nBdix2yGkTQ?si=EuDZQpLX19DASh3_",
       "poster": "https://i.ytimg.com/vi/nBdix2yGkTQ/hqdefault.jpg",
       "title": "Blick Blick",
