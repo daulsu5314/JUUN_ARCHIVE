@@ -54,6 +54,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/1MVApU8LYkU?si=yqrRzLlAS5WDukoL",
+      "poster": "https://i.ytimg.com/vi/1MVApU8LYkU/hqdefault.jpg",
+      "title": "Choreography by our precious",
+      "url": "https://youtube.com/shorts/1MVApU8LYkU?si=yqrRzLlAS5WDukoL",
+      "source": "유튜브",
+      "date": "2025.07.04",
+      "hashtags": [
+        "춤",
+        "우주즈",
+        "지우"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/6yv1Z_875S8?si=UP3sb_mzuvxrDgSW",
       "poster": "https://i.ytimg.com/vi/6yv1Z_875S8/hqdefault.jpg",
       "title": "Dirty Work🖤",
