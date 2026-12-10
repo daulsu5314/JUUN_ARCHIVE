@@ -56,6 +56,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/exYDWMB_lVA?si=9vQ2AiaqyBU30vsq",
+      "poster": "https://i.ytimg.com/vi/exYDWMB_lVA/hqdefault.jpg",
+      "title": "heyy you better focus on ME!",
+      "url": "https://youtube.com/shorts/exYDWMB_lVA?si=9vQ2AiaqyBU30vsq",
+      "source": "유튜브",
+      "date": "2025.10.28",
+      "hashtags": [
+        "FOCUS",
+        "칼국쭈",
+        "얼굴",
+        "카르멘"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/q7rUTLCbz_U?si=tTg-HNvAuEX-PODy",
       "poster": "https://i.ytimg.com/vi/q7rUTLCbz_U/hqdefault.jpg",
       "title": "iwantyou",
