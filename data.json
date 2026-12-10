@@ -53,6 +53,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/RmNCa_FVvpw?si=UyxsmzPzys2BCBZi",
+      "poster": "https://i.ytimg.com/vi/RmNCa_FVvpw/hqdefault.jpg",
+      "title": "Let's see how their styles roll out.",
+      "url": "https://youtube.com/shorts/RmNCa_FVvpw?si=UyxsmzPzys2BCBZi",
+      "source": "유튜브",
+      "date": "2025.06.11",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/wAKrBBg64J0?si=G0IyhyqFqjFagc75",
       "poster": "https://i.ytimg.com/vi/wAKrBBg64J0/hqdefault.jpg",
       "title": "💢이라이라💢",
