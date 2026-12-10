@@ -56,6 +56,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/mm2Qp4hMWVo?si=7VxJCIJzAm7v5YLi",
+      "poster": "https://i.ytimg.com/vi/mm2Qp4hMWVo/hqdefault.jpg",
+      "title": "EAT or PASS apple pie edition 🥧",
+      "url": "https://youtube.com/shorts/mm2Qp4hMWVo?si=7VxJCIJzAm7v5YLi",
+      "source": "유튜브",
+      "date": "2026.01.07",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/pkpzzE87l7M?si=WFaML8HzVR4kfKmn",
       "poster": "https://i.ytimg.com/vi/pkpzzE87l7M/hqdefault.jpg",
       "title": "oppa³",
