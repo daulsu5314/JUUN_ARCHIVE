@@ -61,6 +61,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/E5anaolkL3w?si=PPB0fDQ1CBkhbMXf",
+      "poster": "https://i.ytimg.com/vi/E5anaolkL3w/hqdefault.jpg",
+      "title": "Tap into the world 🕹️",
+      "url": "https://youtube.com/shorts/E5anaolkL3w?si=PPB0fDQ1CBkhbMXf",
+      "source": "유튜브",
+      "date": "2026.10.16",
+      "hashtags": [
+        "카르멘",
+        "에이나",
+        "스텔라",
+        "춤"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/zYj1u_rYLTY?si=FcM-jtkUS_kdAWuM",
       "poster": "https://i.ytimg.com/vi/zYj1u_rYLTY/hqdefault.jpg",
       "title": "the iconic intro",
