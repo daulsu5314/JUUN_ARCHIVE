@@ -58,6 +58,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/5NVTh60DHsg?si=0wmoypkHpEpXqsOQ",
+      "poster": "https://i.ytimg.com/vi/5NVTh60DHsg/hqdefault.jpg",
+      "title": "超イメチェン🤍",
+      "url": "https://youtube.com/shorts/5NVTh60DHsg?si=0wmoypkHpEpXqsOQ",
+      "source": "",
+      "date": "2026.05.24",
+      "hashtags": [
+        "얼굴",
+        "우주즈",
+        "지우"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/BZJJS-Eo6h4?si=pHQ5rO9a10Tog49F",
       "poster": "https://i.ytimg.com/vi/BZJJS-Eo6h4/hqdefault.jpg",
       "title": "여름 딱 기다려",
