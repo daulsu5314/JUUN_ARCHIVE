@@ -58,6 +58,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/0xZbJcqBHVg?si=28DHNTHU_p_1hiVl",
+      "poster": "https://i.ytimg.com/vi/0xZbJcqBHVg/hqdefault.jpg",
+      "title": "not bad?",
+      "url": "https://youtube.com/shorts/0xZbJcqBHVg?si=28DHNTHU_p_1hiVl",
+      "source": "유튜브",
+      "date": "2026.07.03",
+      "hashtags": [
+        "얼굴",
+        "LemonTang"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/_WnmSxs20r8?si=e6MOTLYAZozwuxYh",
       "poster": "https://i.ytimg.com/vi/_WnmSxs20r8/hqdefault.jpg",
       "title": "they said do your dance so i did",
