@@ -44,7 +44,8 @@
     "RUDE!",
     "LemonTang",
     "IconicHeart",
-    "15LOVE"
+    "15LOVE",
+    "주인장픽"
   ],
   "srcList": [
     "위버스",
@@ -57,6 +58,24 @@
     "팬 촬영"
   ],
   "items": [
+    {
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/ms_QLPLeM58?si=0t9sIAUQgttYE7gY",
+      "poster": "https://i.ytimg.com/vi/ms_QLPLeM58/hqdefault.jpg",
+      "title": "오오 잘노네 ጿ ኈ ቼ ጿ",
+      "url": "https://youtube.com/shorts/ms_QLPLeM58?si=0t9sIAUQgttYE7gY",
+      "source": "유튜브",
+      "date": "2026.10.03",
+      "hashtags": [
+        "IconicHeart",
+        "단체",
+        "주인장픽"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
     {
       "type": "video",
       "kind": "youtube",
