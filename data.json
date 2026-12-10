@@ -57,6 +57,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/XXMWEXPC64s?si=H_iPlTmDskz2vD17",
+      "poster": "https://i.ytimg.com/vi/XXMWEXPC64s/hqdefault.jpg",
+      "title": "had to film this",
+      "url": "https://youtube.com/shorts/XXMWEXPC64s?si=cBnsc3lfT_JvG3cs",
+      "source": "유튜브",
+      "date": "2026.03.25",
+      "hashtags": [
+        "스텔라",
+        "유하",
+        "카르멘"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/iI8VYqflWHU?si=4Zb3ZhxbGldzFir3",
       "poster": "https://i.ytimg.com/vi/iI8VYqflWHU/hqdefault.jpg",
       "title": "at The Wiltern🩵",
