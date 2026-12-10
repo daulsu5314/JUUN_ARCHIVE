@@ -61,6 +61,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/zYj1u_rYLTY?si=FcM-jtkUS_kdAWuM",
+      "poster": "https://i.ytimg.com/vi/zYj1u_rYLTY/hqdefault.jpg",
+      "title": "the iconic intro",
+      "url": "https://youtube.com/shorts/zYj1u_rYLTY?si=FcM-jtkUS_kdAWuM",
+      "source": "유튜브",
+      "date": "2026.10.15",
+      "hashtags": [
+        "IconicHeart",
+        "우주즈",
+        "지우",
+        "주인장픽"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/r5-EXCbGGuA?si=DOgUXnhnYzsMvrR7",
       "poster": "https://i.ytimg.com/vi/r5-EXCbGGuA/hqdefault.jpg",
       "title": "not this song but",
