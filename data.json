@@ -57,6 +57,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/lzVSneHt0w8?si=Ie20txsetAjO5xOg",
+      "poster": "https://i.ytimg.com/vi/lzVSneHt0w8/hqdefault.jpg",
+      "title": "you're welcome",
+      "url": "https://youtube.com/shorts/lzVSneHt0w8?si=Ie20txsetAjO5xOg",
+      "source": "유튜브",
+      "date": "2026.05.01",
+      "hashtags": [
+        "이안",
+        "예온",
+        "지우"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/arrIyTbK_sY?si=g5Z6qvVPrkdRgcGo",
       "poster": "https://i.ytimg.com/vi/arrIyTbK_sY/hqdefault.jpg",
       "title": "yum😋",
