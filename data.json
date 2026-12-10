@@ -43,7 +43,8 @@
     "FOCUS",
     "RUDE!",
     "LemonTang",
-    "IconicHeart"
+    "IconicHeart",
+    "15LOVE"
   ],
   "srcList": [
     "위버스",
@@ -56,6 +57,23 @@
     "팬 촬영"
   ],
   "items": [
+    {
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/8GOTiyUsElE?si=X00JShJc2ZwflPXY",
+      "poster": "https://i.ytimg.com/vi/8GOTiyUsElE/hqdefault.jpg",
+      "title": "선배님 ㅠㅠ!",
+      "url": "https://youtube.com/shorts/8GOTiyUsElE?si=X00JShJc2ZwflPXY",
+      "source": "유튜브",
+      "date": "2026.08.26",
+      "hashtags": [
+        "춤",
+        "15LOVE"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
     {
       "type": "video",
       "kind": "youtube",
