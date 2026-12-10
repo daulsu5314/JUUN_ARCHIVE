@@ -55,6 +55,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/xae4xOI_evg?si=4M-TFhzJ0Byhy_UD",
+      "poster": "https://i.ytimg.com/vi/xae4xOI_evg/hqdefault.jpg",
+      "title": "✨이대로 완벽해 with #Pikachu ✨",
+      "url": "https://youtube.com/shorts/xae4xOI_evg?si=4M-TFhzJ0Byhy_UD",
+      "source": "유튜브",
+      "date": "2025.09.27",
+      "hashtags": [
+        "단체",
+        "PrettyPlease"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/Iu5Qn4aeLjI?si=jBPDv1fvaLkH1C6T",
       "poster": "https://i.ytimg.com/vi/Iu5Qn4aeLjI/hqdefault.jpg",
       "title": "힙합전사 나가신다",
