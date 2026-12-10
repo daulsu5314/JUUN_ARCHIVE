@@ -54,6 +54,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/KHkay9bBNB0?si=o4bx9nkP9mCZs2DO",
+      "poster": "https://i.ytimg.com/vi/KHkay9bBNB0/hqdefault.jpg",
+      "title": "everyday I'm shufflin'",
+      "url": "https://youtube.com/shorts/KHkay9bBNB0?si=o4bx9nkP9mCZs2DO",
+      "source": "유튜브",
+      "date": "2025.06.19",
+      "hashtags": [
+        "STYLE",
+        "단체",
+        "햄빵즈"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/Nd6BWifAogY?si=isQ7_Y27IGE0TFfP",
       "poster": "https://i.ytimg.com/vi/Nd6BWifAogY/hqdefault.jpg",
       "title": "you will love the STYLE",
