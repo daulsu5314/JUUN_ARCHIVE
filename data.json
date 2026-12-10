@@ -54,6 +54,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/aBOpAi_pOak?si=w4B8zICdK_hpyjSW",
+      "poster": "https://i.ytimg.com/vi/aBOpAi_pOak/hqdefault.jpg",
+      "title": "whats wrong with you",
+      "url": "https://youtube.com/shorts/aBOpAi_pOak?si=w4B8zICdK_hpyjSW",
+      "source": "유튜브",
+      "date": "2025.07.08",
+      "hashtags": [
+        "카르멘",
+        "칼국쭈",
+        "STYLE"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/cbXUr2AIuyY?si=INlqCCS12RuLpbOW",
       "poster": "https://i.ytimg.com/vi/cbXUr2AIuyY/hqdefault.jpg",
       "title": "literally everyday",
