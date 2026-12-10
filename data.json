@@ -53,6 +53,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/wAKrBBg64J0?si=G0IyhyqFqjFagc75",
+      "poster": "https://i.ytimg.com/vi/wAKrBBg64J0/hqdefault.jpg",
+      "title": "💢이라이라💢",
+      "url": "https://youtube.com/shorts/wAKrBBg64J0?si=G0IyhyqFqjFagc75",
+      "source": "유튜브",
+      "date": "2025.06.10",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/KEp0dHmDyXU?si=VF_CfIUUuRUrVE8m",
       "poster": "https://i.ytimg.com/vi/KEp0dHmDyXU/hqdefault.jpg",
       "title": "Sorry, not a spoiler but this might spoil you😏",
