@@ -56,6 +56,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/5SAhAYlrI5Y?si=lV0Farw12x_P0aVb",
+      "poster": "https://i.ytimg.com/vi/5SAhAYlrI5Y/hqdefault.jpg",
+      "title": "야 나와",
+      "url": "https://youtube.com/shorts/5SAhAYlrI5Y?si=lV0Farw12x_P0aVb",
+      "source": "유튜브",
+      "date": "2025.11.06",
+      "hashtags": [
+        "우주즈",
+        "지우",
+        "FOCUS",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/M6dgDqLNiLU?si=rmIrR_3e_r13z0kq",
       "poster": "https://i.ytimg.com/vi/M6dgDqLNiLU/hqdefault.jpg",
       "title": "듀 듀 듀 듀 듀",
