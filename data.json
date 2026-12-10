@@ -57,6 +57,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/wHJ9e1tW1LQ?si=Mtq5sNWs-4Z3X6TL",
+      "poster": "https://i.ytimg.com/vi/wHJ9e1tW1LQ/hqdefault.jpg",
+      "title": "제노재민선배님 아껴주시고 성원해주시고 (중략) 음악방송에서 챙겨주시고 매번 맛난 음식도 사주셔서 감사합니다",
+      "url": "https://youtube.com/shorts/wHJ9e1tW1LQ?si=Mtq5sNWs-4Z3X6TL",
+      "source": "유튜브",
+      "date": "2026.03.08",
+      "hashtags": [
+        "춤",
+        "하멍쭈멍",
+        "유하",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/thIPZZq9mkg?si=E-TUxCmWbwo2lPoD",
       "poster": "https://i.ytimg.com/vi/thIPZZq9mkg/hqdefault.jpg",
       "title": "dc. ella & gelo",
