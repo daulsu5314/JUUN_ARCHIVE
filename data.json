@@ -61,6 +61,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/eCoFnUeAo_8?si=RfW8AMfJNzvqtWyp",
+      "poster": "https://i.ytimg.com/vi/eCoFnUeAo_8/hqdefault.jpg",
+      "title": "고마워요 하츄",
+      "url": "https://youtube.com/shorts/eCoFnUeAo_8?si=RfW8AMfJNzvqtWyp",
+      "source": "유튜브",
+      "date": "2026.12.06",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/5mekJMacf1w?si=QyxoX1lJ1QiB9lfz",
       "poster": "https://i.ytimg.com/vi/5mekJMacf1w/hqdefault.jpg",
       "title": "아ㅋㅋ 되고 싶다고",
