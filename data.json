@@ -61,6 +61,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/5mekJMacf1w?si=QyxoX1lJ1QiB9lfz",
+      "poster": "https://i.ytimg.com/vi/5mekJMacf1w/hqdefault.jpg",
+      "title": "아ㅋㅋ 되고 싶다고",
+      "url": "https://youtube.com/shorts/5mekJMacf1w?si=QyxoX1lJ1QiB9lfz",
+      "source": "유튜브",
+      "date": "2026.12.02",
+      "hashtags": [
+        "에이나",
+        "이안",
+        "오빠즈",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/K__nUt-0LRo?si=8pfG6NGeMUbyT3-l",
       "poster": "https://i.ytimg.com/vi/K__nUt-0LRo/hqdefault.jpg",
       "title": "오래도록 이 순간에",
