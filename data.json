@@ -59,6 +59,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/w3_duAs2ONs?si=reK2FkZQbMdqIs0m",
+      "poster": "https://i.ytimg.com/vi/w3_duAs2ONs/hqdefault.jpg",
+      "title": "this part",
+      "url": "https://youtube.com/shorts/w3_duAs2ONs?si=reK2FkZQbMdqIs0m",
+      "source": "유튜브",
+      "date": "2026.07.25",
+      "hashtags": [
+        "LemonTang",
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/FUKZ_hkdUBc?si=0tDhhUiSIsaJ0PwY",
       "poster": "https://i.ytimg.com/vi/FUKZ_hkdUBc/hqdefault.jpg",
       "title": "wow she's so iconic",
