@@ -56,6 +56,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/GV-2MOnhLEQ?si=m134Ywmch378c-H9",
+      "poster": "https://i.ytimg.com/vi/GV-2MOnhLEQ/hqdefault.jpg",
+      "title": "every single day h2h be like:",
+      "url": "https://youtube.com/shorts/GV-2MOnhLEQ?si=m134Ywmch378c-H9",
+      "source": "유튜브",
+      "date": "2026.01.19",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/mCqQH6ikWps?si=ySvAZtxUFJnPjsdM",
       "poster": "https://i.ytimg.com/vi/mCqQH6ikWps/hqdefault.jpg",
       "title": "WYA",
