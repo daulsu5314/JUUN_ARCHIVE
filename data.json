@@ -42,6 +42,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/r3vpuEry07Q?si=ccvmfdSLnK0QpXNl",
+      "poster": "https://i.ytimg.com/vi/r3vpuEry07Q/hqdefault.jpg",
+      "title": "bts of The Chase",
+      "url": "https://youtube.com/shorts/r3vpuEry07Q?si=ccvmfdSLnK0QpXNl",
+      "source": "유튜브",
+      "date": "2025.02.28",
+      "hashtags": [
+        "TheChase"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/q5KzjNekNo8?si=qacdtO5GYa6X65g9",
       "poster": "https://i.ytimg.com/vi/q5KzjNekNo8/hqdefault.jpg",
       "title": "2 + 2 + 2 + 2 = ♡ ♡",
