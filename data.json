@@ -58,6 +58,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/7NxR0sGA8vU?si=Zi1GprvwwuxGwpiS",
+      "poster": "https://i.ytimg.com/vi/7NxR0sGA8vU/hqdefault.jpg",
+      "title": "우리끼리",
+      "url": "https://youtube.com/shorts/7NxR0sGA8vU?si=Zi1GprvwwuxGwpiS",
+      "source": "유튜브",
+      "date": "2026.07.09",
+      "hashtags": [
+        "LemonTang",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/xuldK6AFxmI?si=tVadhZB6xjCOIWE1",
       "poster": "https://i.ytimg.com/vi/xuldK6AFxmI/hqdefault.jpg",
       "title": "꿍싯꿍싯",
