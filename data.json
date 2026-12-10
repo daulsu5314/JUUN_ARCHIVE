@@ -57,6 +57,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/sTKvHZADeWI?si=DF1bs8G-07I6bE9k",
+      "poster": "https://i.ytimg.com/vi/sTKvHZADeWI/hqdefault.jpg",
+      "title": "씰룩쌜룩",
+      "url": "https://youtube.com/shorts/sTKvHZADeWI?si=DF1bs8G-07I6bE9k",
+      "source": "유튜브",
+      "date": "2026.02.18",
+      "hashtags": [
+        "쭈텔라",
+        "스텔라",
+        "RUDE!",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/3E1NXQJ1tbE?si=3SPKDaPNzQfVbWbp",
       "poster": "https://i.ytimg.com/vi/3E1NXQJ1tbE/hqdefault.jpg",
       "title": "breakfast dance 🥣",
