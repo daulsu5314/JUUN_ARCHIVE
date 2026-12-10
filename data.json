@@ -54,6 +54,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/G9jC5tcAOnk?si=Aj3dCjao-_F7T8q-",
+      "poster": "https://i.ytimg.com/vi/G9jC5tcAOnk/hqdefault.jpg",
+      "title": "연습실",
+      "url": "https://youtube.com/shorts/G9jC5tcAOnk?si=Aj3dCjao-_F7T8q-",
+      "source": "유튜브",
+      "date": "2025.06.21",
+      "hashtags": [
+        "춤",
+        "STYLE",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/tnykDxgYwKg?si=aZrt3eLQejfw6GbL",
       "poster": "https://i.ytimg.com/vi/tnykDxgYwKg/hqdefault.jpg",
       "title": "tips for 𝑺𝑻𝒀𝑳𝑬 🎀",
