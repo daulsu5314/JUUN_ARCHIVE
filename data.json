@@ -54,6 +54,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/O2eu-z8KbHQ?si=hQOV4wbmygGTzxJX",
+      "poster": "https://i.ytimg.com/vi/O2eu-z8KbHQ/hqdefault.jpg",
+      "title": "draft from feb 2025",
+      "url": "https://youtube.com/shorts/O2eu-z8KbHQ?si=hQOV4wbmygGTzxJX",
+      "source": "유튜브",
+      "date": "2025.09.10",
+      "hashtags": [
+        "쭈텔라",
+        "스텔라"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/ypGjlQk5cDg?si=1JVIZldK-aCwlLFx",
       "poster": "https://i.ytimg.com/vi/ypGjlQk5cDg/hqdefault.jpg",
       "title": "your personality is outfit dependent",
