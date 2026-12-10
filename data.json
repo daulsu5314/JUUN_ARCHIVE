@@ -61,6 +61,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/QhmHBEChurk?si=dKVKr3FnoW5x3I_C",
+      "poster": "https://i.ytimg.com/vi/QhmHBEChurk/hqdefault.jpg",
+      "title": "사랑의 화살을 받아랏",
+      "url": "https://youtube.com/shorts/QhmHBEChurk?si=dKVKr3FnoW5x3I_C",
+      "source": "유튜브",
+      "date": "2026.10.12",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/-0MvvjwPnaU?si=-DhxhGEjmMdRJXNp",
       "poster": "https://i.ytimg.com/vi/-0MvvjwPnaU/hqdefault.jpg",
       "title": "it’s too ICONIC",
