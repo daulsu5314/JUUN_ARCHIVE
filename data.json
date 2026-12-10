@@ -54,6 +54,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/5LaWDB4qex0?si=5EwWb0lKXhVPZzOV",
+      "poster": "https://i.ytimg.com/vi/5LaWDB4qex0/hqdefault.jpg",
+      "title": "in TOKYO",
+      "url": "https://youtube.com/shorts/5LaWDB4qex0?si=5EwWb0lKXhVPZzOV",
+      "source": "유튜브",
+      "date": "2025.07.09",
+      "hashtags": [
+        "단체",
+        "STYLE"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/aBOpAi_pOak?si=w4B8zICdK_hpyjSW",
       "poster": "https://i.ytimg.com/vi/aBOpAi_pOak/hqdefault.jpg",
       "title": "whats wrong with you",
