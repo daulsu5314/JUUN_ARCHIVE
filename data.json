@@ -54,6 +54,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/xip4Wmp8pv0?si=Zs8-9IYeIXNaEBhv",
+      "poster": "https://i.ytimg.com/vi/xip4Wmp8pv0/hqdefault.jpg",
+      "title": "내향인의 삶...",
+      "url": "https://youtube.com/shorts/xip4Wmp8pv0?si=Zs8-9IYeIXNaEBhv",
+      "source": "",
+      "date": "2025.09.20",
+      "hashtags": [
+        "지우",
+        "유하",
+        "예온"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/ovt30t45F_o?si=6BV6H85NVZUr5Ipm",
       "poster": "https://i.ytimg.com/vi/ovt30t45F_o/hqdefault.jpg",
       "title": "now serving",
