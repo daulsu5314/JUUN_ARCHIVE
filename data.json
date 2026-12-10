@@ -61,6 +61,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/2fxmRgdzekQ?si=fPfnqtnVhviBBqw0",
+      "poster": "https://i.ytimg.com/vi/2fxmRgdzekQ/hqdefault.jpg",
+      "title": "heard you like it",
+      "url": "https://youtube.com/shorts/2fxmRgdzekQ?si=fPfnqtnVhviBBqw0",
+      "source": "유튜브",
+      "date": "2026.10.26",
+      "hashtags": [
+        "얼굴",
+        "춤",
+        "주인장픽"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/gMKjXgU01fc?si=DzYEsRor1ABWl2gK",
       "poster": "https://i.ytimg.com/vi/gMKjXgU01fc/hqdefault.jpg",
       "title": "울지 말아요, 장미의 아가씨",
