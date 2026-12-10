@@ -54,6 +54,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/66UU5N0nKZY?si=7XqBGoJiA82BOH7I",
+      "poster": "https://i.ytimg.com/vi/66UU5N0nKZY/hqdefault.jpg",
+      "title": "아 이래버리면 웃참 우뜨카라고",
+      "url": "https://youtube.com/shorts/66UU5N0nKZY?si=7XqBGoJiA82BOH7I",
+      "source": "유튜브",
+      "date": "2025.08.04",
+      "hashtags": [
+        "단체",
+        "이안"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/qYu2zDK07JM?si=xPoVPGa7N9s6Lb77",
       "poster": "https://i.ytimg.com/vi/qYu2zDK07JM/hqdefault.jpg",
       "title": "(바)이(보)안",
