@@ -58,6 +58,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/QUgJ3vAVIC8?si=tflWtT4ffj_Jy_U8",
+      "poster": "https://i.ytimg.com/vi/QUgJ3vAVIC8/hqdefault.jpg",
+      "title": "vacay vibe",
+      "url": "https://youtube.com/shorts/QUgJ3vAVIC8?si=tflWtT4ffj_Jy_U8",
+      "source": "유튜브",
+      "date": "2026.07.01",
+      "hashtags": [
+        "예온",
+        "이안",
+        "지우",
+        "LemonTang"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/an-JnYQy_uw?si=TgtR7Umgbhd6CtdO",
       "poster": "https://i.ytimg.com/vi/an-JnYQy_uw/hqdefault.jpg",
       "title": "i've been practicing the move",
