@@ -24,7 +24,8 @@
     "광고",
     "일상",
     "팥빵",
-    "TheChase"
+    "TheChase",
+    "춤"
   ],
   "srcList": [
     "위버스",
@@ -37,6 +38,22 @@
     "팬 촬영"
   ],
   "items": [
+    {
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/EzCsakRTSVM?si=VUMjTJn5Svi5KUuC",
+      "poster": "https://i.ytimg.com/vi/EzCsakRTSVM/hqdefault.jpg",
+      "title": "c' mon 🪽",
+      "url": "https://youtube.com/shorts/EzCsakRTSVM?si=VUMjTJn5Svi5KUuC",
+      "source": "유튜브",
+      "date": "2025.02.28",
+      "hashtags": [
+        "춤"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
     {
       "type": "video",
       "kind": "youtube",
