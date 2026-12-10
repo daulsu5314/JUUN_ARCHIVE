@@ -57,6 +57,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/wgEa4c67fHU?si=uBsLNt9ZuhHteA-p",
+      "poster": "https://i.ytimg.com/vi/wgEa4c67fHU/hqdefault.jpg",
+      "title": "RUDE in the 212",
+      "url": "https://youtube.com/shorts/wgEa4c67fHU?si=uBsLNt9ZuhHteA-p",
+      "source": "유튜브",
+      "date": "2026.03.19",
+      "hashtags": [
+        "단체",
+        "RUDE!"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/hoMqCpri-Nc?si=ojvUSVsi62U-9GGX",
       "poster": "https://i.ytimg.com/vi/hoMqCpri-Nc/hqdefault.jpg",
       "title": "rude attitude check",
