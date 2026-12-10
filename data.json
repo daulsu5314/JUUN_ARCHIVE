@@ -58,6 +58,26 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/9FwqW3pS3i4?si=bQbchJz9_v3tTMEE",
+      "poster": "https://i.ytimg.com/vi/9FwqW3pS3i4/hqdefault.jpg",
+      "title": "why why˘꒷꒦",
+      "url": "https://youtube.com/shorts/9FwqW3pS3i4?si=bQbchJz9_v3tTMEE",
+      "source": "유튜브",
+      "date": "2026.07.15",
+      "hashtags": [
+        "오빠즈",
+        "이안",
+        "에이나",
+        "LemonTang",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/EVyG3HSBWlY?si=sts_Iemsc7Ng5_e4",
       "poster": "https://i.ytimg.com/vi/EVyG3HSBWlY/hqdefault.jpg",
       "title": "🍋 Lemon Tang with #MILK",
