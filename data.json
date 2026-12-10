@@ -56,6 +56,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/o_d4Euvd2VA?si=2AjaCIKvWdxpQxzX",
+      "poster": "https://i.ytimg.com/vi/o_d4Euvd2VA/hqdefault.jpg",
+      "title": "thisishowwedo",
+      "url": "https://youtube.com/shorts/o_d4Euvd2VA?si=2AjaCIKvWdxpQxzX",
+      "source": "유튜브",
+      "date": "2025.12.09",
+      "hashtags": [
+        "하멍쭈멍",
+        "춤",
+        "유하"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/hVZzq0_3DOQ?si=Jbzw5n35kiXAPS7J",
       "poster": "https://i.ytimg.com/vi/hVZzq0_3DOQ/hqdefault.jpg",
       "title": "🥀⛓️",
