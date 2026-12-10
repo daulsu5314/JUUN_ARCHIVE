@@ -43,6 +43,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/ZAHELQQkDwU?si=RGCvRpFIWEtXZX7r",
+      "poster": "https://i.ytimg.com/vi/ZAHELQQkDwU/hqdefault.jpg",
+      "title": "like who?",
+      "url": "https://youtube.com/shorts/ZAHELQQkDwU?si=RGCvRpFIWEtXZX7r",
+      "source": "유튜브",
+      "date": "2025.03.13",
+      "hashtags": [
+        "춤"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/-CobLM4_HMQ?si=Czkyi61l37WJUmiu",
       "poster": "https://i.ytimg.com/vi/-CobLM4_HMQ/hqdefault.jpg",
       "title": "Ooo👾",
