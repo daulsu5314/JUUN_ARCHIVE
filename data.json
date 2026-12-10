@@ -56,6 +56,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/mPMTG-kKOcs?si=_W4epb-_EQkT-fQ0",
+      "poster": "https://i.ytimg.com/vi/mPMTG-kKOcs/hqdefault.jpg",
+      "title": "닮았지",
+      "url": "https://youtube.com/shorts/mPMTG-kKOcs?si=_W4epb-_EQkT-fQ0",
+      "source": "유튜브",
+      "date": "2026.02.13",
+      "hashtags": [
+        "단체",
+        "얼굴"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/0XV72PvYe0g?si=-tEUbfGr09QbAIOG",
       "poster": "https://i.ytimg.com/vi/0XV72PvYe0g/hqdefault.jpg",
       "title": "Guess the Choreo",
