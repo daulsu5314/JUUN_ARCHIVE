@@ -58,6 +58,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/bIbxo2bVpxw?si=gmRuDwHmRPksiXpF",
+      "poster": "https://i.ytimg.com/vi/bIbxo2bVpxw/hqdefault.jpg",
+      "title": "탱-탱-탱😖",
+      "url": "https://youtube.com/shorts/bIbxo2bVpxw?si=gmRuDwHmRPksiXpF",
+      "source": "유튜브",
+      "date": "2026.06.18",
+      "hashtags": [
+        "단체",
+        "LemonTang"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/NpqQWgi4r2k?si=VcWnNA8rYMy5W1kP",
       "poster": "https://i.ytimg.com/vi/NpqQWgi4r2k/hqdefault.jpg",
       "title": "레몬탕에서 한바탕",
