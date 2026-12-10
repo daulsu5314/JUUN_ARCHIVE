@@ -53,6 +53,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/F-lKvwLsGH8?si=nAfEUHPx9vTTcqbj",
+      "poster": "https://i.ytimg.com/vi/F-lKvwLsGH8/hqdefault.jpg",
+      "title": "hashtag #thechaseisnotoverparty",
+      "url": "https://youtube.com/shorts/F-lKvwLsGH8?si=nAfEUHPx9vTTcqbj",
+      "source": "유튜브",
+      "date": "2025.03.17",
+      "hashtags": [
+        "단체",
+        "TheChase"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/zmWLuovZfvM?si=cvJCt6Q7X6FdKTip",
       "poster": "https://i.ytimg.com/vi/zmWLuovZfvM/hqdefault.jpg",
       "title": "love this remix dc: @jah.cuzzy",
