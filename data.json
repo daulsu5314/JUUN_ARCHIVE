@@ -61,6 +61,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/K__nUt-0LRo?si=8pfG6NGeMUbyT3-l",
+      "poster": "https://i.ytimg.com/vi/K__nUt-0LRo/hqdefault.jpg",
+      "title": "오래도록 이 순간에",
+      "url": "https://youtube.com/shorts/K__nUt-0LRo?si=8pfG6NGeMUbyT3-l",
+      "source": "유튜브",
+      "date": "2026.11.30",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/RIZMBX8F07A?si=kx8kn5qWQs4Y9t9k",
       "poster": "https://i.ytimg.com/vi/RIZMBX8F07A/hqdefault.jpg",
       "title": "너랑ㅎㅎ",
