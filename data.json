@@ -57,6 +57,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/S4O5BZjzLB8?si=lwJCaVQym43y4vLW",
+      "poster": "https://i.ytimg.com/vi/S4O5BZjzLB8/hqdefault.jpg",
+      "title": "cant stop being rude😒",
+      "url": "https://youtube.com/shorts/S4O5BZjzLB8?si=lwJCaVQym43y4vLW",
+      "source": "유튜브",
+      "date": "2026.03.26",
+      "hashtags": [
+        "얼굴",
+        "RUDE!",
+        "칼국쭈",
+        "카르멘"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/R1J3v4Pw914?si=vKjVJ1MhDzsYMrXq",
       "poster": "https://i.ytimg.com/vi/R1J3v4Pw914/hqdefault.jpg",
       "title": "no caption needed",
