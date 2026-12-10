@@ -53,6 +53,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/W6i5CIgW2lM?si=a7_r2-d8Kc_W2nop",
+      "poster": "https://i.ytimg.com/vi/W6i5CIgW2lM/hqdefault.jpg",
+      "title": "#whatsinmydrafts",
+      "url": "https://youtube.com/shorts/W6i5CIgW2lM?si=a7_r2-d8Kc_W2nop",
+      "source": "유튜브",
+      "date": "2025.03.24",
+      "hashtags": [
+        "하멍쭈멍",
+        "유하"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/WfXXlGgJorU?si=up8TRBpZFRUyUmMu",
       "poster": "https://i.ytimg.com/vi/WfXXlGgJorU/hqdefault.jpg",
       "title": "in the school 🤝",
