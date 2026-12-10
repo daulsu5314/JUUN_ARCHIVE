@@ -56,6 +56,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/CMVF-uZ4hm8?si=-o855JRnHMjsulQ-",
+      "poster": "https://i.ytimg.com/vi/CMVF-uZ4hm8/hqdefault.jpg",
+      "title": "what are you focusing on?",
+      "url": "https://youtube.com/shorts/CMVF-uZ4hm8?si=-o855JRnHMjsulQ-",
+      "source": "유튜브",
+      "date": "2025.10.24",
+      "hashtags": [
+        "단체",
+        "FOCUS"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/vPrw9_k9xkw?si=phzBjQWkSlm0OrUm",
       "poster": "https://i.ytimg.com/vi/vPrw9_k9xkw/hqdefault.jpg",
       "title": "couldnt miss the view 🎆",
