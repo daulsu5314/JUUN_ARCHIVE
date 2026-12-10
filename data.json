@@ -42,6 +42,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/tAuygxVbuPA?si=SpnGOxjMFA2gx1dq",
+      "poster": "https://i.ytimg.com/vi/tAuygxVbuPA/hqdefault.jpg",
+      "title": "찍어뒀지롱",
+      "url": "https://youtube.com/shorts/tAuygxVbuPA?si=SpnGOxjMFA2gx1dq",
+      "source": "유튜브",
+      "date": "2025.03.01",
+      "hashtags": [
+        "춤"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/wjiL0-FmnNY?si=7si6REOQOzsHHnje",
       "poster": "https://i.ytimg.com/vi/wjiL0-FmnNY/hqdefault.jpg",
       "title": "it POPS like candy",
