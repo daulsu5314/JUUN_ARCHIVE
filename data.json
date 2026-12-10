@@ -61,6 +61,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/fYsmgcLhZxY?si=4SWcQLmI618ua3Ie",
+      "poster": "https://i.ytimg.com/vi/fYsmgcLhZxY/hqdefault.jpg",
+      "title": "rate our fit",
+      "url": "https://youtube.com/shorts/fYsmgcLhZxY?si=4SWcQLmI618ua3Ie",
+      "source": "유튜브",
+      "date": "2026.10.28",
+      "hashtags": [
+        "얼굴",
+        "예온",
+        "햄빵즈"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/odaFGmi69bA?si=kV--KL2mBHd8RHBw",
       "poster": "https://i.ytimg.com/vi/odaFGmi69bA/hqdefault.jpg",
       "title": "always.",
