@@ -54,6 +54,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/aPgIUT43mE0?si=1QPC2pjNDA-tTJuA",
+      "poster": "https://i.ytimg.com/vi/aPgIUT43mE0/hqdefault.jpg",
+      "title": "내향인의 급정색",
+      "url": "https://youtube.com/shorts/aPgIUT43mE0?si=1QPC2pjNDA-tTJuA",
+      "source": "유튜브",
+      "date": "2025.07.22",
+      "hashtags": [
+        "카르멘",
+        "에이나",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/jyKqcql6mFc?si=n5XZE98SYDWMhhBF",
       "poster": "https://i.ytimg.com/vi/jyKqcql6mFc/hqdefault.jpg",
       "title": "늑대가 나타났다",
