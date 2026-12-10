@@ -57,6 +57,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/TtsLufCVNSk?si=sgZVN3pdLChSUGaR",
+      "poster": "https://i.ytimg.com/vi/TtsLufCVNSk/hqdefault.jpg",
+      "title": "twooo",
+      "url": "https://youtube.com/shorts/TtsLufCVNSk?si=sgZVN3pdLChSUGaR",
+      "source": "유튜브",
+      "date": "2026.03.11",
+      "hashtags": [
+        "춤"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/UbbmCZEF8xw?si=CKqlo0rvaEeiZuPc",
       "poster": "https://i.ytimg.com/vi/UbbmCZEF8xw/hqdefault.jpg",
       "title": "rude!!!",
