@@ -54,6 +54,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/NCBIUZUqJ9g?si=Ks2PG5Jk2iwrqQoP",
+      "poster": "https://i.ytimg.com/vi/NCBIUZUqJ9g/hqdefault.jpg",
+      "title": "1 sec before the flash 📸",
+      "url": "https://youtube.com/shorts/NCBIUZUqJ9g?si=Ks2PG5Jk2iwrqQoP",
+      "source": "유튜브",
+      "date": "2025.06.23",
+      "hashtags": [
+        "STYLE",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/G9jC5tcAOnk?si=Aj3dCjao-_F7T8q-",
       "poster": "https://i.ytimg.com/vi/G9jC5tcAOnk/hqdefault.jpg",
       "title": "연습실",
