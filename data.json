@@ -59,6 +59,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/8Zs9HdzR8Y4?si=3V0dUXRNU86xOnyR",
+      "poster": "https://i.ytimg.com/vi/8Zs9HdzR8Y4/hqdefault.jpg",
+      "title": "레쭈고",
+      "url": "https://youtube.com/shorts/8Zs9HdzR8Y4?si=3V0dUXRNU86xOnyR",
+      "source": "유튜브",
+      "date": "2026.07.28",
+      "hashtags": [
+        "카르멘",
+        "에이나",
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/1yu3QEe2geY?si=H9q-Ymd1sCf-e5c5",
       "poster": "https://i.ytimg.com/vi/1yu3QEe2geY/hqdefault.jpg",
       "title": "도쿄 일상",
