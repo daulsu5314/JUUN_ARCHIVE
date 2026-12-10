@@ -61,6 +61,26 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/QbQgDJI0l8c?si=EteYTMLjkHxl8YPU",
+      "poster": "https://i.ytimg.com/vi/QbQgDJI0l8c/hqdefault.jpg",
+      "title": "so you coming back or what",
+      "url": "https://youtube.com/shorts/QbQgDJI0l8c?si=EteYTMLjkHxl8YPU",
+      "source": "유튜브",
+      "date": "2026.10.07",
+      "hashtags": [
+        "쭈잉껌",
+        "춤",
+        "이안",
+        "얼굴",
+        "주인장픽"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/LeOL4sv2zFU?si=caj6ZrcSzELxOiaT",
       "poster": "https://i.ytimg.com/vi/LeOL4sv2zFU/hqdefault.jpg",
       "title": "even the wind loves us here!",
