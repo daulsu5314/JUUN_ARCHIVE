@@ -55,6 +55,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/ZBeiUT4YqMI?si=Gt2pVsYfGnYgyWhF",
+      "poster": "https://i.ytimg.com/vi/ZBeiUT4YqMI/hqdefault.jpg",
+      "title": "can't believe it",
+      "url": "https://youtube.com/shorts/ZBeiUT4YqMI?si=Gt2pVsYfGnYgyWhF",
+      "source": "유튜브",
+      "date": "2025.10.04",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/g6KUcxxyRRU?si=GFxsm_utf2ajC48J",
       "poster": "https://i.ytimg.com/vi/g6KUcxxyRRU/hqdefault.jpg",
       "title": "sit back and watch",
