@@ -53,6 +53,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/zNULQgXZwFg?si=47tZxts7pnJ-nS_7",
+      "poster": "https://i.ytimg.com/vi/zNULQgXZwFg/hqdefault.jpg",
+      "title": "if I had butterfly wings¿",
+      "url": "https://youtube.com/shorts/zNULQgXZwFg?si=47tZxts7pnJ-nS_7",
+      "source": "유튜브",
+      "date": "2025.03.18",
+      "hashtags": [
+        "단체",
+        "TheChase"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/F-lKvwLsGH8?si=nAfEUHPx9vTTcqbj",
       "poster": "https://i.ytimg.com/vi/F-lKvwLsGH8/hqdefault.jpg",
       "title": "hashtag #thechaseisnotoverparty",
