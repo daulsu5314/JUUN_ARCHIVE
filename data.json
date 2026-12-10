@@ -56,6 +56,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/Slj68SwS8eg?si=czL6tfQ1uIPhd-E7",
+      "poster": "https://i.ytimg.com/vi/Slj68SwS8eg/hqdefault.jpg",
+      "title": "thisiswhatiwasborntodo",
+      "url": "https://youtube.com/shorts/Slj68SwS8eg?si=czL6tfQ1uIPhd-E7",
+      "source": "유튜브",
+      "date": "2026.01.15",
+      "hashtags": [
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/JntdhFKD0qA?si=DhumpOXGKMBJkhie",
       "poster": "https://i.ytimg.com/vi/JntdhFKD0qA/hqdefault.jpg",
       "title": "every step i take is  . . . ♡",
