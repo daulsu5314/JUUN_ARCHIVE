@@ -58,6 +58,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/3eR3vkZoEJk?si=qLh83C3DO682YmyF",
+      "poster": "https://i.ytimg.com/vi/3eR3vkZoEJk/hqdefault.jpg",
+      "title": "나도 다이죠부이데쇼~♡",
+      "url": "https://youtube.com/shorts/3eR3vkZoEJk?si=qLh83C3DO682YmyF",
+      "source": "유튜브",
+      "date": "2026.06.27",
+      "hashtags": [
+        "얼굴"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/vNymBPD-ef0?si=qKVREC18GpcAMmfn",
       "poster": "https://i.ytimg.com/vi/vNymBPD-ef0/hqdefault.jpg",
       "title": "10 count",
