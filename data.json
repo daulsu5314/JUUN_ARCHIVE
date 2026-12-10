@@ -56,6 +56,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/J_mvUSRT4L0?si=qc56Jh6GoLxRzcTG",
+      "poster": "https://i.ytimg.com/vi/J_mvUSRT4L0/hqdefault.jpg",
+      "title": "let the party begin",
+      "url": "https://youtube.com/shorts/J_mvUSRT4L0?si=qc56Jh6GoLxRzcTG",
+      "source": "유튜브",
+      "date": "2026.02.15",
+      "hashtags": [
+        "쭈텔라",
+        "스텔라",
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/mPMTG-kKOcs?si=_W4epb-_EQkT-fQ0",
       "poster": "https://i.ytimg.com/vi/mPMTG-kKOcs/hqdefault.jpg",
       "title": "닮았지",
