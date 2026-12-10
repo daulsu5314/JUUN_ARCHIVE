@@ -58,6 +58,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/7y9pgY_dZj0?si=ei8MTWzu-OIXU9jw",
+      "poster": "https://i.ytimg.com/vi/7y9pgY_dZj0/hqdefault.jpg",
+      "title": "It’s all about the balance ♡",
+      "url": "https://youtube.com/shorts/7y9pgY_dZj0?si=ei8MTWzu-OIXU9jw",
+      "source": "유튜브",
+      "date": "2026.07.02",
+      "hashtags": [
+        "단체",
+        "LemonTang"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/QUgJ3vAVIC8?si=tflWtT4ffj_Jy_U8",
       "poster": "https://i.ytimg.com/vi/QUgJ3vAVIC8/hqdefault.jpg",
       "title": "vacay vibe",
