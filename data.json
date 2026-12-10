@@ -60,6 +60,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/pzzx12QTEOQ?si=Nh2dd5js5d4ISBMd",
+      "poster": "https://i.ytimg.com/vi/pzzx12QTEOQ/hqdefault.jpg",
+      "title": "예고 없이 멋있게😎",
+      "url": "https://youtube.com/shorts/pzzx12QTEOQ?si=Nh2dd5js5d4ISBMd",
+      "source": "유튜브",
+      "date": "2026.08.29",
+      "hashtags": [
+        "춤",
+        "15LOVE"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/Fb4ZuFhtPy0?si=BerszYvXxZwY9zE2",
       "poster": "https://i.ytimg.com/vi/Fb4ZuFhtPy0/hqdefault.jpg",
       "title": "it was fun, but actually we dont get it",
