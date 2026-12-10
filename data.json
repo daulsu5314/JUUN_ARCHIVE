@@ -58,6 +58,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/AcBfJugJxF0?si=xvUxVKEyRCCPlFuh",
+      "poster": "https://i.ytimg.com/vi/AcBfJugJxF0/hqdefault.jpg",
+      "title": "@@이렇게 밤샐 친구들 태그탱ㄱㄱ",
+      "url": "https://youtube.com/shorts/AcBfJugJxF0?si=xvUxVKEyRCCPlFuh",
+      "source": "유튜브",
+      "date": "2026.06.24",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/_lXhfHCrSmY?si=8hw9Qfv_XdOCR2_O",
       "poster": "https://i.ytimg.com/vi/_lXhfHCrSmY/hqdefault.jpg",
       "title": "beauty(우리ㅋ) and a beat",
