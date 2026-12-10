@@ -57,6 +57,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/IhAhkdjFLkg?si=GOXjNooYtuTzHtue",
+      "poster": "https://i.ytimg.com/vi/IhAhkdjFLkg/hqdefault.jpg",
+      "title": "따라해",
+      "url": "https://youtube.com/shorts/IhAhkdjFLkg?si=GOXjNooYtuTzHtue",
+      "source": "유튜브",
+      "date": "2026.02.22",
+      "hashtags": [
+        "RUDE!",
+        "얼굴",
+        "쭈텔라",
+        "스텔라"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/jju9u8SC6HA?si=mDR1b1vwfNFRDlPC",
       "poster": "https://i.ytimg.com/vi/jju9u8SC6HA/hqdefault.jpg",
       "title": "when i annoy my friend like it's my full time job",
