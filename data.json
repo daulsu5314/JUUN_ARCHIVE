@@ -58,6 +58,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/jF2qRHyVDmA?si=fYuXogrgUtevaxcr",
+      "poster": "https://i.ytimg.com/vi/jF2qRHyVDmA/hqdefault.jpg",
+      "title": "Ooh la la tang",
+      "url": "https://youtube.com/shorts/jF2qRHyVDmA?si=fYuXogrgUtevaxcr",
+      "source": "유튜브",
+      "date": "2026.06.21",
+      "hashtags": [
+        "단체",
+        "LemonTang"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/aFTFYV1-QWA?si=FGLDkwM3-YDeDC2Q",
       "poster": "https://i.ytimg.com/vi/aFTFYV1-QWA/hqdefault.jpg",
       "title": "고맙탱",
