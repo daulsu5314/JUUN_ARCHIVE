@@ -57,6 +57,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/bAhxqRcY_fs?si=75169MAm8Jso-wIJ",
+      "poster": "https://i.ytimg.com/vi/bAhxqRcY_fs/hqdefault.jpg",
+      "title": "already in summer mode☀️",
+      "url": "https://youtube.com/shorts/bAhxqRcY_fs?si=75169MAm8Jso-wIJ",
+      "source": "유튜브",
+      "date": "2026.04.21",
+      "hashtags": [
+        "우주즈",
+        "지우",
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/LC0pIk63qcI?si=qH_YnPJ8buZKqz7R",
       "poster": "https://i.ytimg.com/vi/LC0pIk63qcI/hqdefault.jpg",
       "title": "도전! #slickback",
