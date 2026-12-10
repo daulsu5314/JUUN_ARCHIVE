@@ -61,6 +61,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/63ghDobqnw8?si=egwSdYkwWqicv3xA",
+      "poster": "https://i.ytimg.com/vi/63ghDobqnw8/hqdefault.jpg",
+      "title": "it's us again?",
+      "url": "https://youtube.com/shorts/63ghDobqnw8?si=egwSdYkwWqicv3xA",
+      "source": "유튜브",
+      "date": "2026.10.10",
+      "hashtags": [
+        "팥빵즈",
+        "에이나",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/XVqIN-xEnkE?si=2RzxJyL4BmVWpdlU",
       "poster": "https://i.ytimg.com/vi/XVqIN-xEnkE/hqdefault.jpg",
       "title": "keep that in mind",
