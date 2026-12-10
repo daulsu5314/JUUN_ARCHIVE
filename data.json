@@ -61,6 +61,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/DGVd3zMnBwo?si=PCL7TcNGwZJPTbsj",
+      "poster": "https://i.ytimg.com/vi/DGVd3zMnBwo/hqdefault.jpg",
+      "title": "2027 Hearts2Hearts SEASON’S GREETINGS TRAILER",
+      "url": "https://youtube.com/shorts/DGVd3zMnBwo?si=PCL7TcNGwZJPTbsj",
+      "source": "유튜브",
+      "date": "2026.10.11",
+      "hashtags": [
+        "단체",
+        "얼굴"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/63ghDobqnw8?si=egwSdYkwWqicv3xA",
       "poster": "https://i.ytimg.com/vi/63ghDobqnw8/hqdefault.jpg",
       "title": "it's us again?",
