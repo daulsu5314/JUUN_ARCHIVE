@@ -61,6 +61,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/wZQ1TlU2YT4?si=rFgFm59IKEi3ukHI",
+      "poster": "https://i.ytimg.com/vi/wZQ1TlU2YT4/hqdefault.jpg",
+      "title": "tooooooo good to be RUDE!",
+      "url": "https://youtube.com/shorts/wZQ1TlU2YT4?si=rFgFm59IKEi3ukHI",
+      "source": "유튜브",
+      "date": "2026.11.22",
+      "hashtags": [
+        "단체",
+        "RUDE!"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/8L63OqeO_M8?si=fwjO7LRsY_5l_3rm",
       "poster": "https://i.ytimg.com/vi/8L63OqeO_M8/hqdefault.jpg",
       "title": "잘 놀았다",
