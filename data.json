@@ -56,6 +56,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/5LC0FuzdYr0?si=YJBbILyU666Hq8hH",
+      "poster": "https://i.ytimg.com/vi/5LC0FuzdYr0/hqdefault.jpg",
+      "title": "멋지게 엔딩",
+      "url": "https://youtube.com/shorts/5LC0FuzdYr0?si=YJBbILyU666Hq8hH",
+      "source": "유튜브",
+      "date": "2025.11.16",
+      "hashtags": [
+        "얼굴",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/cpzRTcG_vmI?si=DbghMz05y9Sqw-LC",
       "poster": "https://i.ytimg.com/vi/cpzRTcG_vmI/hqdefault.jpg",
       "title": "freeze and rizz ㅋ",
