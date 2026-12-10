@@ -37,7 +37,8 @@
     "예온",
     "장기연생즈",
     "온우주",
-    "단체"
+    "단체",
+    "STYLE"
   ],
   "srcList": [
     "위버스",
@@ -50,6 +51,23 @@
     "팬 촬영"
   ],
   "items": [
+    {
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/GqRkcX25TPM?si=uyomSuQFRRKU3h0B",
+      "poster": "https://i.ytimg.com/vi/GqRkcX25TPM/hqdefault.jpg",
+      "title": "˚₊‧꒰ა H2H STYLISH PHOTO BOOTH ໒꒱ ‧₊˚",
+      "url": "https://youtube.com/shorts/GqRkcX25TPM?si=uyomSuQFRRKU3h0B",
+      "source": "",
+      "date": "2025.06.13",
+      "hashtags": [
+        "STYLE",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
     {
       "type": "video",
       "kind": "youtube",
