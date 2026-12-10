@@ -57,6 +57,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/P_NbnbmwFXo?si=4wOVLACzhmWFvtuj",
+      "poster": "https://i.ytimg.com/vi/P_NbnbmwFXo/hqdefault.jpg",
+      "title": "watch out when its dark",
+      "url": "https://youtube.com/shorts/P_NbnbmwFXo?si=4wOVLACzhmWFvtuj",
+      "source": "유튜브",
+      "date": "2026.03.29",
+      "hashtags": [
+        "칼국쭈",
+        "카르멘",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/77OlHzlODj8?si=17AispgrfwO5llSG",
       "poster": "https://i.ytimg.com/vi/77OlHzlODj8/hqdefault.jpg",
       "title": "ykwhstm? w/ ‪@shadirafirdausii",
