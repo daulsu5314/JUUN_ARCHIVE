@@ -42,7 +42,8 @@
     "PrettyPlease",
     "FOCUS",
     "RUDE!",
-    "LemonTang"
+    "LemonTang",
+    "IconicHeart"
   ],
   "srcList": [
     "위버스",
@@ -55,6 +56,24 @@
     "팬 촬영"
   ],
   "items": [
+    {
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/8vjxKrsry3g?si=bvIl7B8DCjtHl-uk",
+      "poster": "https://i.ytimg.com/vi/8vjxKrsry3g/hqdefault.jpg",
+      "title": "𝗜𝗖𝗢𝗡𝗜𝗖 𝗛𝗘𝗔𝗥𝗧",
+      "url": "https://youtube.com/shorts/8vjxKrsry3g?si=bvIl7B8DCjtHl-uk",
+      "source": "유튜브",
+      "date": "2026.07.21",
+      "hashtags": [
+        "IconicHeart",
+        "단체",
+        "얼굴"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
     {
       "type": "video",
       "kind": "youtube",
