@@ -56,6 +56,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/jFLvmnb-qTk?si=FIxbVycKBOllB-MZ",
+      "poster": "https://i.ytimg.com/vi/jFLvmnb-qTk/hqdefault.jpg",
+      "title": "무술동아리에 대한 문의는 댓글로 남겨주세요.",
+      "url": "https://youtube.com/shorts/jFLvmnb-qTk?si=FIxbVycKBOllB-MZ",
+      "source": "유튜브",
+      "date": "2025.10.22",
+      "hashtags": [
+        "춤",
+        "우주즈",
+        "지우"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/GDcdefVER4A?si=bJsT5PRPsDb14ChW",
       "poster": "https://i.ytimg.com/vi/GDcdefVER4A/hqdefault.jpg",
       "title": "focus on us",
