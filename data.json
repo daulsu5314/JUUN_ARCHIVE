@@ -54,6 +54,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/HHNE26Ng89E?si=Tz4VYtw5crhG_-Sg",
+      "poster": "https://i.ytimg.com/vi/HHNE26Ng89E/hqdefault.jpg",
+      "title": "IIII EEEE",
+      "url": "https://youtube.com/shorts/HHNE26Ng89E?si=Tz4VYtw5crhG_-Sg",
+      "source": "유튜브",
+      "date": "2025.09.13",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/O2eu-z8KbHQ?si=hQOV4wbmygGTzxJX",
       "poster": "https://i.ytimg.com/vi/O2eu-z8KbHQ/hqdefault.jpg",
       "title": "draft from feb 2025",
