@@ -54,6 +54,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/YTjTYIUbVs4?si=Rsl-XMKA3W01rKyo",
+      "poster": "https://i.ytimg.com/vi/YTjTYIUbVs4/hqdefault.jpg",
+      "title": "Girls! You ready?",
+      "url": "https://youtube.com/shorts/YTjTYIUbVs4?si=Rsl-XMKA3W01rKyo",
+      "source": "유튜브",
+      "date": "2025.09.20",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/xip4Wmp8pv0?si=Zs8-9IYeIXNaEBhv",
       "poster": "https://i.ytimg.com/vi/xip4Wmp8pv0/hqdefault.jpg",
       "title": "내향인의 삶...",
