@@ -58,6 +58,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/YaVEprNNVIw?si=8FG-ME4IgNRicBlC",
+      "poster": "https://i.ytimg.com/vi/YaVEprNNVIw/hqdefault.jpg",
+      "title": "🍋빙글빙글탱 with #RYEOWOOK 선배님",
+      "url": "https://youtube.com/shorts/YaVEprNNVIw?si=8FG-ME4IgNRicBlC",
+      "source": "유튜브",
+      "date": "2026.06.29",
+      "hashtags": [
+        "클릭즈",
+        "스텔라",
+        "이안",
+        "LemonTang"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/Aw8-IHMJW0E?si=APKUt5GgIpZWkRpX",
       "poster": "https://i.ytimg.com/vi/Aw8-IHMJW0E/hqdefault.jpg",
       "title": "드근드시드그시탱",
