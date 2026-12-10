@@ -56,6 +56,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/sfugjoXEFYw?si=rDbDGJTfPnT2VHxV",
+      "poster": "https://i.ytimg.com/vi/sfugjoXEFYw/hqdefault.jpg",
+      "title": "nonchalant level too high",
+      "url": "https://youtube.com/shorts/sfugjoXEFYw?si=rDbDGJTfPnT2VHxV",
+      "source": "유튜브",
+      "date": "2025.10.24",
+      "hashtags": [
+        "에이나",
+        "카르멘",
+        "이안"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/CMVF-uZ4hm8?si=-o855JRnHMjsulQ-",
       "poster": "https://i.ytimg.com/vi/CMVF-uZ4hm8/hqdefault.jpg",
       "title": "what are you focusing on?",
