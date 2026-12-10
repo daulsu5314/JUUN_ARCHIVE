@@ -22,7 +22,8 @@
     "비하인드",
     "라이브",
     "광고",
-    "일상"
+    "일상",
+    "팥빵"
   ],
   "srcList": [
     "위버스",
@@ -35,6 +36,22 @@
     "팬 촬영"
   ],
   "items": [
+    {
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/XkJDVIWQB_U?si=-zsTIu-QCAsAkuf-",
+      "poster": "https://i.ytimg.com/vi/XkJDVIWQB_U/hqdefault.jpg",
+      "title": "‽",
+      "url": "https://youtube.com/shorts/XkJDVIWQB_U?si=m8Kpv8O-pEmU-Kor",
+      "source": "유튜브",
+      "date": "2025.02.07",
+      "hashtags": [
+        "팥빵"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
     {
       "type": "photo",
       "src": "img/photo-01.jpg",
