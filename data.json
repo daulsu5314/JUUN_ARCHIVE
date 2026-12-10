@@ -56,6 +56,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/mFfjkiP8UXM?si=QSw5dymuB4ozPqOI",
+      "poster": "https://i.ytimg.com/vi/mFfjkiP8UXM/hqdefault.jpg",
+      "title": "big guy 🤓🟨👖",
+      "url": "https://youtube.com/shorts/mFfjkiP8UXM?si=QSw5dymuB4ozPqOI",
+      "source": "유튜브",
+      "date": "2026.01.22",
+      "hashtags": [
+        "쭈잉껌",
+        "이안",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/f0ceqVmBfeA?si=iLE8uF0Zk47Fo23Y",
       "poster": "https://i.ytimg.com/vi/f0ceqVmBfeA/hqdefault.jpg",
       "title": "이런게 아마 romance...?",
