@@ -60,6 +60,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/8jXxBgkFjC0?si=sV83o9py8j7BDA96",
+      "poster": "https://i.ytimg.com/vi/8jXxBgkFjC0/hqdefault.jpg",
+      "title": "컴백 준비완료ㅋ",
+      "url": "https://youtube.com/shorts/8jXxBgkFjC0?si=sV83o9py8j7BDA96",
+      "source": "유튜브",
+      "date": "2026.08.26",
+      "hashtags": [
+        "단체",
+        "얼굴"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/8GOTiyUsElE?si=X00JShJc2ZwflPXY",
       "poster": "https://i.ytimg.com/vi/8GOTiyUsElE/hqdefault.jpg",
       "title": "선배님 ㅠㅠ!",
