@@ -20,7 +20,8 @@
     "춤",
     "하멍쭈멍",
     "칼국쭈",
-    "오빠즈"
+    "오빠즈",
+    "클릭즈"
   ],
   "srcList": [
     "위버스",
@@ -33,6 +34,20 @@
     "팬 촬영"
   ],
   "items": [
+    {
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/tLahpembuxk?si=VFw8NApCWRTL8Qum",
+      "poster": "https://i.ytimg.com/vi/tLahpembuxk/hqdefault.jpg",
+      "title": "👾😊🌴",
+      "url": "https://youtube.com/shorts/tLahpembuxk?si=VFw8NApCWRTL8Qum",
+      "source": "유튜브",
+      "date": "2025.03.03",
+      "hashtags": [],
+      "tags": [
+        "unit"
+      ]
+    },
     {
       "type": "video",
       "kind": "youtube",
