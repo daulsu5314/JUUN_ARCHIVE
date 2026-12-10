@@ -54,6 +54,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/rtSLeeESpDU?si=YmJfqLLQxHexALYO",
+      "poster": "https://i.ytimg.com/vi/rtSLeeESpDU/hqdefault.jpg",
+      "title": "r u waiting for...",
+      "url": "https://youtube.com/shorts/rtSLeeESpDU?si=YmJfqLLQxHexALYO",
+      "source": "유튜브",
+      "date": "2025.07.25",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/aPgIUT43mE0?si=1QPC2pjNDA-tTJuA",
       "poster": "https://i.ytimg.com/vi/aPgIUT43mE0/hqdefault.jpg",
       "title": "내향인의 급정색",
