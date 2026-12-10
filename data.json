@@ -58,6 +58,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/bFSUUS2XkbE?si=tzKds66PvIrPZZ3Q",
+      "poster": "https://i.ytimg.com/vi/bFSUUS2XkbE/hqdefault.jpg",
+      "title": "LEMONADE with ♡",
+      "url": "https://youtube.com/shorts/bFSUUS2XkbE?si=tzKds66PvIrPZZ3Q",
+      "source": "유튜브",
+      "date": "2026.05.29",
+      "hashtags": [
+        "쭈잉껌",
+        "춤",
+        "이안"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/5NVTh60DHsg?si=0wmoypkHpEpXqsOQ",
       "poster": "https://i.ytimg.com/vi/5NVTh60DHsg/hqdefault.jpg",
       "title": "超イメチェン🤍",
