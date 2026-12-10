@@ -59,6 +59,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/2GTmj7KKSVs?si=KYKz9bx7UH1GO8nR",
+      "poster": "https://i.ytimg.com/vi/2GTmj7KKSVs/hqdefault.jpg",
+      "title": "imtalkingtoyou",
+      "url": "https://youtube.com/shorts/2GTmj7KKSVs?si=KYKz9bx7UH1GO8nR",
+      "source": "유튜브",
+      "date": "2026.08.23",
+      "hashtags": [
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/oYBKoK9czr8?si=Kcqh091TYwFLC3K_",
       "poster": "https://i.ytimg.com/vi/oYBKoK9czr8/hqdefault.jpg",
       "title": "출격 하투하",
