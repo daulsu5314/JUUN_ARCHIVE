@@ -53,6 +53,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/CSwDUorFg6E?si=mmDwVC3MsZlKk_EH",
+      "poster": "https://i.ytimg.com/vi/CSwDUorFg6E/hqdefault.jpg",
+      "title": "어지러워 난",
+      "url": "https://youtube.com/shorts/CSwDUorFg6E?si=mmDwVC3MsZlKk_EH",
+      "source": "유튜브",
+      "date": "2025.03.19",
+      "hashtags": [
+        "춤",
+        "TheChase",
+        "지우",
+        "이안"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/KHMyuqSEPRI?si=mrt8Rcb0zw4jSuxC",
       "poster": "https://i.ytimg.com/vi/KHMyuqSEPRI/hqdefault.jpg",
       "title": "show me your version of butterfly",
