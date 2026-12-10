@@ -25,7 +25,8 @@
     "라이브",
     "광고",
     "일상",
-    "팥빵"
+    "팥빵",
+    "TheChase"
   ],
   "srcList": [
     "위버스",
@@ -38,6 +39,22 @@
     "팬 촬영"
   ],
   "items": [
+    {
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/n1E5IZxE7-g?si=UGG6yEKy6hSjtS7i",
+      "poster": "https://i.ytimg.com/vi/n1E5IZxE7-g/hqdefault.jpg",
+      "title": "🕺🕺",
+      "url": "https://youtube.com/shorts/n1E5IZxE7-g?si=UGG6yEKy6hSjtS7i",
+      "source": "유튜브",
+      "date": "2025.02.11",
+      "hashtags": [
+        "TheChase"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
     {
       "type": "video",
       "kind": "youtube",
