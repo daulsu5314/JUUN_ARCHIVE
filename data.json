@@ -61,6 +61,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/r5-EXCbGGuA?si=DOgUXnhnYzsMvrR7",
+      "poster": "https://i.ytimg.com/vi/r5-EXCbGGuA/hqdefault.jpg",
+      "title": "not this song but",
+      "url": "https://youtube.com/shorts/r5-EXCbGGuA?si=DOgUXnhnYzsMvrR7",
+      "source": "유튜브",
+      "date": "2026.10.15",
+      "hashtags": [
+        "이안",
+        "스텔라",
+        "지우"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/QhmHBEChurk?si=dKVKr3FnoW5x3I_C",
       "poster": "https://i.ytimg.com/vi/QhmHBEChurk/hqdefault.jpg",
       "title": "사랑의 화살을 받아랏",
