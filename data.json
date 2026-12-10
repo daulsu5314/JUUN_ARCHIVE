@@ -54,6 +54,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/7PKBbJkKzlA?si=gTBhej6PuB4VCVsh",
+      "poster": "https://i.ytimg.com/vi/7PKBbJkKzlA/hqdefault.jpg",
+      "title": "너도 내 방식을 좋아해",
+      "url": "https://youtube.com/shorts/7PKBbJkKzlA?si=gTBhej6PuB4VCVsh",
+      "source": "유튜브",
+      "date": "2025.06.25",
+      "hashtags": [
+        "춤",
+        "STYLE",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/6s-7W82IzsQ?si=QOHD83dKmHjsOyFp",
       "poster": "https://i.ytimg.com/vi/6s-7W82IzsQ/hqdefault.jpg",
       "title": "안녕하세요 하츠투하츠입니다~ 선배님 스타일이 너무 좋으십니다~",
