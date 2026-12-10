@@ -59,6 +59,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/HSJF-Wwalvw?si=1z0muVj2mikxHhnl",
+      "poster": "https://i.ytimg.com/vi/HSJF-Wwalvw/hqdefault.jpg",
+      "title": "simjuun",
+      "url": "https://youtube.com/shorts/HSJF-Wwalvw?si=1z0muVj2mikxHhnl",
+      "source": "유튜브",
+      "date": "2026.08.08",
+      "hashtags": [
+        "얼굴"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/BspAQTJmkKs?si=tXNL49kqLBTUt70V",
       "poster": "https://i.ytimg.com/vi/BspAQTJmkKs/hqdefault.jpg",
       "title": "🩵 受け取って",
