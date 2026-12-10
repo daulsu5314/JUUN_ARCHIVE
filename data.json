@@ -57,6 +57,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/iI8VYqflWHU?si=4Zb3ZhxbGldzFir3",
+      "poster": "https://i.ytimg.com/vi/iI8VYqflWHU/hqdefault.jpg",
+      "title": "at The Wiltern🩵",
+      "url": "https://youtube.com/shorts/iI8VYqflWHU?si=4Zb3ZhxbGldzFir3",
+      "source": "유튜브",
+      "date": "2026.03.24",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/ofivjczbdmU?si=0aAw3WZpKOpyaTYe",
       "poster": "https://i.ytimg.com/vi/ofivjczbdmU/hqdefault.jpg",
       "title": "OK VOLUME 100%",
