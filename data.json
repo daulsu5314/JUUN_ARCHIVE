@@ -56,6 +56,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/btTO4Zmo4Ec?si=ESHZFAwRkDaSXOhd",
+      "poster": "https://i.ytimg.com/vi/btTO4Zmo4Ec/hqdefault.jpg",
+      "title": "#SHOTARO 선배님과 FOCUS 🔍",
+      "url": "https://youtube.com/shorts/btTO4Zmo4Ec?si=ESHZFAwRkDaSXOhd",
+      "source": "유튜브",
+      "date": "2025.11.24",
+      "hashtags": [
+        "춤",
+        "FOCUS"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/vpxo8kNCJgo?si=iaBE2L5AnWcqWfAZ",
       "poster": "https://i.ytimg.com/vi/vpxo8kNCJgo/hqdefault.jpg",
       "title": "we out here",
