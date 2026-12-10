@@ -56,6 +56,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/6QYOqXWitVQ?si=wLIhFVEhKoDmYuZb",
+      "poster": "https://i.ytimg.com/vi/6QYOqXWitVQ/hqdefault.jpg",
+      "title": "they are serving FOCUS",
+      "url": "https://youtube.com/shorts/6QYOqXWitVQ?si=wLIhFVEhKoDmYuZb",
+      "source": "유튜브",
+      "date": "2025.10.20",
+      "hashtags": [
+        "단체",
+        "FOCUS"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/qtQ9fhlJ5Cs?si=zWHgmvhSg1l3hKwN",
       "poster": "https://i.ytimg.com/vi/qtQ9fhlJ5Cs/hqdefault.jpg",
       "title": "FOCUS",
