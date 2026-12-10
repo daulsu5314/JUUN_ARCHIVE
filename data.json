@@ -59,6 +59,26 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/23vwfHmt20Y?si=HnVv0XeJts5avbGp",
+      "poster": "https://i.ytimg.com/vi/23vwfHmt20Y/hqdefault.jpg",
+      "title": "Can you follow me? Yes, ah-ha!",
+      "url": "https://youtube.com/shorts/23vwfHmt20Y?si=HnVv0XeJts5avbGp",
+      "source": "유튜브",
+      "date": "2026.08.10",
+      "hashtags": [
+        "유하",
+        "지우",
+        "카르멘",
+        "에이나",
+        "예온"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/auyd5htjaDc?si=MU7nZf2r7bS760ZB",
       "poster": "https://i.ytimg.com/vi/auyd5htjaDc/hqdefault.jpg",
       "title": "그녀를 지켜라",
