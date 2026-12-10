@@ -60,6 +60,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/hxj0x9cc72Q?si=fFzNjb1zuENJb6tH",
+      "poster": "https://i.ytimg.com/vi/hxj0x9cc72Q/hqdefault.jpg",
+      "title": "that one hotpot night..",
+      "url": "https://youtube.com/shorts/hxj0x9cc72Q?si=fFzNjb1zuENJb6tH",
+      "source": "유튜브",
+      "date": "2026.09.29",
+      "hashtags": [
+        "춤",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/EX5ZgEiDPRc?si=AmdNgqkH9IgZcLVI",
       "poster": "https://i.ytimg.com/vi/EX5ZgEiDPRc/hqdefault.jpg",
       "title": "빨리 빨리 피해 right",
