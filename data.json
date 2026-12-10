@@ -60,6 +60,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/egNAQCGmJDY?si=2we8dSeWWUmWXJ57",
+      "poster": "https://i.ytimg.com/vi/egNAQCGmJDY/hqdefault.jpg",
+      "title": "sorry we are that generation",
+      "url": "https://youtube.com/shorts/egNAQCGmJDY?si=2we8dSeWWUmWXJ57",
+      "source": "유튜브",
+      "date": "2026.09.26",
+      "hashtags": [
+        "클릭즈",
+        "스텔라",
+        "이안"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/Izp8KQeEzDc?si=o--NHL9-4aLncJtk",
       "poster": "https://i.ytimg.com/vi/Izp8KQeEzDc/hqdefault.jpg",
       "title": "다 모여",
