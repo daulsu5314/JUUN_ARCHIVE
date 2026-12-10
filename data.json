@@ -56,6 +56,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/FKnYQkpxWI8?si=vBGSEvrOV3u_TNlP",
+      "poster": "https://i.ytimg.com/vi/FKnYQkpxWI8/hqdefault.jpg",
+      "title": "miau miau  🐾",
+      "url": "https://youtube.com/shorts/FKnYQkpxWI8?si=vBGSEvrOV3u_TNlP",
+      "source": "유튜브",
+      "date": "2025.12.29",
+      "hashtags": [
+        "얼굴",
+        "스텔라",
+        "에이나"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/7hUdDI-N45U?si=uZoAu8ft7kXicQoz",
       "poster": "https://i.ytimg.com/vi/7hUdDI-N45U/hqdefault.jpg",
       "title": "all i want for xmas is…YOUUUU🫵⭐",
