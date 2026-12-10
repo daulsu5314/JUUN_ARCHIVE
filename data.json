@@ -54,6 +54,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/t7IuNJ2Pl00?si=yWiE-2DkvCAu2X1i",
+      "poster": "https://i.ytimg.com/vi/t7IuNJ2Pl00/hqdefault.jpg",
+      "title": "같이 걷자🫵",
+      "url": "https://youtube.com/shorts/t7IuNJ2Pl00?si=yWiE-2DkvCAu2X1i",
+      "source": "유튜브",
+      "date": "2025.07.03",
+      "hashtags": [
+        "단체",
+        "STYLE",
+        "춤"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/Sef-r_xtP18?si=gnp5vi0ekqiEsIfo",
       "poster": "https://i.ytimg.com/vi/Sef-r_xtP18/hqdefault.jpg",
       "title": "If that was really a mirror, you'd see a perfect smile",
