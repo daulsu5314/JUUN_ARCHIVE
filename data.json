@@ -61,6 +61,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/XVqIN-xEnkE?si=2RzxJyL4BmVWpdlU",
+      "poster": "https://i.ytimg.com/vi/XVqIN-xEnkE/hqdefault.jpg",
+      "title": "keep that in mind",
+      "url": "https://youtube.com/shorts/XVqIN-xEnkE?si=2RzxJyL4BmVWpdlU",
+      "source": "유튜브",
+      "date": "2026.10.10",
+      "hashtags": [
+        "주인장픽",
+        "칼국쭈",
+        "얼굴",
+        "카르멘"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/clIGsw-4qW0?si=GeLAOeeBlgwe7xtE",
       "poster": "https://i.ytimg.com/vi/clIGsw-4qW0/hqdefault.jpg",
       "title": "attempt: do not let her know",
