@@ -58,6 +58,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/sHQMY5lcEDc?si=lWY_uCrkuWMW6Rhr",
+      "poster": "https://i.ytimg.com/vi/sHQMY5lcEDc/hqdefault.jpg",
+      "title": "say Dai Dai",
+      "url": "https://youtube.com/shorts/sHQMY5lcEDc?si=lWY_uCrkuWMW6Rhr",
+      "source": "유튜브",
+      "date": "2026.06.18",
+      "hashtags": [
+        "춤"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/bIbxo2bVpxw?si=gmRuDwHmRPksiXpF",
       "poster": "https://i.ytimg.com/vi/bIbxo2bVpxw/hqdefault.jpg",
       "title": "탱-탱-탱😖",
