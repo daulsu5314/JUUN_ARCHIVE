@@ -59,6 +59,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/V1JCEyHKTOI?si=7zhyxCT9SESpU89A",
+      "poster": "https://i.ytimg.com/vi/V1JCEyHKTOI/hqdefault.jpg",
+      "title": "예온아 뭐해",
+      "url": "https://youtube.com/shorts/V1JCEyHKTOI?si=7zhyxCT9SESpU89A",
+      "source": "유튜브",
+      "date": "2026.08.12",
+      "hashtags": [
+        "지우",
+        "이안",
+        "예온",
+        "IconicHeart"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/a2DAmlJCOQI?si=FAKHpuvj-2nwpgcf",
       "poster": "https://i.ytimg.com/vi/a2DAmlJCOQI/hqdefault.jpg",
       "title": "星の下で S2Uとね",
