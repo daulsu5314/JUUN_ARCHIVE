@@ -57,6 +57,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/JJi63_Vnqdo?si=6yt05B5lRem4-uaU",
+      "poster": "https://i.ytimg.com/vi/JJi63_Vnqdo/hqdefault.jpg",
+      "title": "who would you team up with?",
+      "url": "https://youtube.com/shorts/JJi63_Vnqdo?si=6yt05B5lRem4-uaU",
+      "source": "유튜브",
+      "date": "2026.04.07",
+      "hashtags": [
+        "단체",
+        "얼굴"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/jrFUYT-Wg_A?si=Nme_ovgseogmpb3P",
       "poster": "https://i.ytimg.com/vi/jrFUYT-Wg_A/hqdefault.jpg",
       "title": "싹 막차타기",
