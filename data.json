@@ -53,6 +53,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/H6EEw7EG31c?si=vLe9c4gwApq4rI8x",
+      "poster": "https://i.ytimg.com/vi/H6EEw7EG31c/hqdefault.jpg",
+      "title": "BEEP BEEP 🚨",
+      "url": "https://youtube.com/shorts/H6EEw7EG31c?si=vLe9c4gwApq4rI8x",
+      "source": "유튜브",
+      "date": "2025.05.13",
+      "hashtags": [
+        "춤"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/ax3E6mj-oMA?si=nNnnv0fO6gWjKL1s",
       "poster": "https://i.ytimg.com/vi/ax3E6mj-oMA/hqdefault.jpg",
       "title": "you guys were awesome WangoTango!",
