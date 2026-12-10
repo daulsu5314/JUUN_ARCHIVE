@@ -57,6 +57,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/L4a3hMmZ4NI?si=7aHQga5qtAcqFFxW",
+      "poster": "https://i.ytimg.com/vi/L4a3hMmZ4NI/hqdefault.jpg",
+      "title": "just landed in LA with my girls",
+      "url": "https://youtube.com/shorts/L4a3hMmZ4NI?si=7aHQga5qtAcqFFxW",
+      "source": "유튜브",
+      "date": "2026.03.22",
+      "hashtags": [
+        "얼굴",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/8FE3GRzNYzI?si=EPVjZ7c5H6TppynM",
       "poster": "https://i.ytimg.com/vi/8FE3GRzNYzI/hqdefault.jpg",
       "title": "#ad chiforest at Brooklyn Paramount🩵",
