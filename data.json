@@ -25,7 +25,8 @@
     "쭈텔라",
     "팥빵즈",
     "쭈잉껌",
-    "햄빵즈"
+    "햄빵즈",
+    "애니모션즈"
   ],
   "srcList": [
     "위버스",
@@ -38,6 +39,24 @@
     "팬 촬영"
   ],
   "items": [
+    {
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/Dm2iu-TCd_g?si=iiqsuVqDUtC2g5HX",
+      "poster": "https://i.ytimg.com/vi/Dm2iu-TCd_g/hqdefault.jpg",
+      "title": "ㅜㅜ께끼 ​⁠​⁠‪@feellikefeel‬",
+      "url": "https://youtube.com/shorts/Dm2iu-TCd_g?si=iiqsuVqDUtC2g5HX",
+      "source": "유튜브",
+      "date": "2025.03.07",
+      "hashtags": [
+        "애니모션즈",
+        "춤",
+        "TheChase"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
     {
       "type": "video",
       "kind": "youtube",
