@@ -60,6 +60,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/kkJxSQb80x0?si=9sJqHvpNV78n9s3b",
+      "poster": "https://i.ytimg.com/vi/kkJxSQb80x0/hqdefault.jpg",
+      "title": "헥헥💨",
+      "url": "https://youtube.com/shorts/kkJxSQb80x0?si=9sJqHvpNV78n9s3b",
+      "source": "유튜브",
+      "date": "2026.09.03",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/yU-X3BDXRT4?si=blillFrJVQcxgyhI",
       "poster": "https://i.ytimg.com/vi/yU-X3BDXRT4/hqdefault.jpg",
       "title": "별걸 다 라이브로 하는..",
