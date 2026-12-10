@@ -55,6 +55,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/tFXUJYmBLBo?si=qEKof-YOpOVu-GkM",
+      "poster": "https://i.ytimg.com/vi/tFXUJYmBLBo/hqdefault.jpg",
+      "title": "everybody sing it ˗ˋˏ PRETTY PLEASE ˎˊ˗",
+      "url": "https://youtube.com/shorts/tFXUJYmBLBo?si=qEKof-YOpOVu-GkM",
+      "source": "유튜브",
+      "date": "2025.09.25",
+      "hashtags": [
+        "PrettyPlease",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/Btb53m6HmKU?si=nfykbWy7BsmNl_DM",
       "poster": "https://i.ytimg.com/vi/Btb53m6HmKU/hqdefault.jpg",
       "title": "pretty please on me",
