@@ -55,6 +55,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/Iu5Qn4aeLjI?si=jBPDv1fvaLkH1C6T",
+      "poster": "https://i.ytimg.com/vi/Iu5Qn4aeLjI/hqdefault.jpg",
+      "title": "힙합전사 나가신다",
+      "url": "https://youtube.com/shorts/Iu5Qn4aeLjI?si=jBPDv1fvaLkH1C6T",
+      "source": "유튜브",
+      "date": "2025.09.26",
+      "hashtags": [
+        "PrettyPlease",
+        "춤",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/V6xHJDAbtuM?si=toZBar3tJIe6hjdk",
       "poster": "https://i.ytimg.com/vi/V6xHJDAbtuM/hqdefault.jpg",
       "title": "walk 𝑷𝑹𝑬𝑻𝑻𝒀 with my girls",
