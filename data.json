@@ -58,6 +58,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/QfafbHEaCp8?si=UT-iIaTtnZqj8jlh",
+      "poster": "https://i.ytimg.com/vi/QfafbHEaCp8/hqdefault.jpg",
+      "title": "Did you miss us?",
+      "url": "https://youtube.com/shorts/QfafbHEaCp8?si=UT-iIaTtnZqj8jlh",
+      "source": "유튜브",
+      "date": "2026.06.25",
+      "hashtags": [
+        "단체",
+        "LemonTang"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/JINorNvVm6A?si=ylsTxDGY-HAfF8yJ",
       "poster": "https://i.ytimg.com/vi/JINorNvVm6A/hqdefault.jpg",
       "title": "레몬레몬레몬싸워",
