@@ -61,6 +61,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/8L63OqeO_M8?si=fwjO7LRsY_5l_3rm",
+      "poster": "https://i.ytimg.com/vi/8L63OqeO_M8/hqdefault.jpg",
+      "title": "잘 놀았다",
+      "url": "https://youtube.com/shorts/8L63OqeO_M8?si=fwjO7LRsY_5l_3rm",
+      "source": "유튜브",
+      "date": "2026.11.21",
+      "hashtags": [
+        "얼굴",
+        "주인장픽"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/sjWBG844WGU?si=f2lfXLvdxW1usLaC",
       "poster": "https://i.ytimg.com/vi/sjWBG844WGU/hqdefault.jpg",
       "title": "not exactly but..",
