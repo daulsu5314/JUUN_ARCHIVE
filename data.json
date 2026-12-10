@@ -61,6 +61,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/JCngqkL_3ZA?si=jxEqN-_xCVgK82Jb",
+      "poster": "https://i.ytimg.com/vi/JCngqkL_3ZA/hqdefault.jpg",
+      "title": "party in THE central park",
+      "url": "https://youtube.com/shorts/JCngqkL_3ZA?si=jxEqN-_xCVgK82Jb",
+      "source": "유튜브",
+      "date": "2026.10.08",
+      "hashtags": [
+        "스텔라",
+        "유하",
+        "지우",
+        "에이나"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/QbQgDJI0l8c?si=EteYTMLjkHxl8YPU",
       "poster": "https://i.ytimg.com/vi/QbQgDJI0l8c/hqdefault.jpg",
       "title": "so you coming back or what",
