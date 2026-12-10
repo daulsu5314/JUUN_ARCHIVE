@@ -54,6 +54,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/r-aRJ8OH_YQ?si=bnLjP-1OMy74WiB_",
+      "poster": "https://i.ytimg.com/vi/r-aRJ8OH_YQ/hqdefault.jpg",
+      "title": "I can't forget u",
+      "url": "https://youtube.com/shorts/r-aRJ8OH_YQ?si=bnLjP-1OMy74WiB_",
+      "source": "유튜브",
+      "date": "2025.08.10",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/17JGnwm9BJY?si=Ko6qGeTKh3rzTy_6",
       "poster": "https://i.ytimg.com/vi/17JGnwm9BJY/hqdefault.jpg",
       "title": "whats up Tokyo Dome",
