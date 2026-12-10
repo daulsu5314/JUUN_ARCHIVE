@@ -56,6 +56,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/pkpzzE87l7M?si=WFaML8HzVR4kfKmn",
+      "poster": "https://i.ytimg.com/vi/pkpzzE87l7M/hqdefault.jpg",
+      "title": "oppa³",
+      "url": "https://youtube.com/shorts/pkpzzE87l7M?si=WFaML8HzVR4kfKmn",
+      "source": "유튜브",
+      "date": "2026.01.05",
+      "hashtags": [
+        "오빠즈",
+        "이안",
+        "에이나",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/40oU3WDG-eo?si=KDX1rPVcZ_2MAJjF",
       "poster": "https://i.ytimg.com/vi/40oU3WDG-eo/hqdefault.jpg",
       "title": "🥊",
