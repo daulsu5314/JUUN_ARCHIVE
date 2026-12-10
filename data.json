@@ -53,6 +53,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/9UG0g8CDJC0?si=n2ggPEhNcVmh0bmm",
+      "poster": "https://i.ytimg.com/vi/9UG0g8CDJC0/hqdefault.jpg",
+      "title": "turn and hold",
+      "url": "https://youtube.com/shorts/9UG0g8CDJC0?si=n2ggPEhNcVmh0bmm",
+      "source": "유튜브",
+      "date": "2025.03.18",
+      "hashtags": [
+        "우주즈",
+        "TheChase",
+        "지우"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/zNULQgXZwFg?si=47tZxts7pnJ-nS_7",
       "poster": "https://i.ytimg.com/vi/zNULQgXZwFg/hqdefault.jpg",
       "title": "if I had butterfly wings¿",
