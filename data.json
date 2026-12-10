@@ -73,17 +73,6 @@
         "solo"
       ],
       "sample": true
-    },
-    {
-      "type": "photo",
-      "src": "img/photo-03.jpg",
-      "title": "PHOTO — 03",
-      "date": "",
-      "note": "샘플 사진",
-      "tags": [
-        "solo"
-      ],
-      "sample": true
     }
   ]
 }
