@@ -58,6 +58,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/jIZa2Px7q8c?si=xF0LV1g_NvF2icjI",
+      "poster": "https://i.ytimg.com/vi/jIZa2Px7q8c/hqdefault.jpg",
+      "title": "지금부터 (몰래) 레몬탱추기",
+      "url": "https://youtube.com/shorts/jIZa2Px7q8c?si=xF0LV1g_NvF2icjI",
+      "source": "유튜브",
+      "date": "2026.07.12",
+      "hashtags": [
+        "LemonTang",
+        "팥빵즈",
+        "단체",
+        "얼굴"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/230s6-Dm-hw?si=HStlvwki7Qm835Fa",
       "poster": "https://i.ytimg.com/vi/230s6-Dm-hw/hqdefault.jpg",
       "title": "친구들한테 브라질댄스 알려줬어요",
