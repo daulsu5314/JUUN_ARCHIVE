@@ -56,6 +56,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/HWqkj-2adBE?si=DmZd9XWUs6UqwbJN",
+      "poster": "https://i.ytimg.com/vi/HWqkj-2adBE/hqdefault.jpg",
+      "title": "반장 쟤들 앉혀라",
+      "url": "https://youtube.com/shorts/HWqkj-2adBE?si=DmZd9XWUs6UqwbJN",
+      "source": "유튜브",
+      "date": "2025.10.23",
+      "hashtags": [
+        "단체",
+        "FOCUS"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/jFLvmnb-qTk?si=FIxbVycKBOllB-MZ",
       "poster": "https://i.ytimg.com/vi/jFLvmnb-qTk/hqdefault.jpg",
       "title": "무술동아리에 대한 문의는 댓글로 남겨주세요.",
