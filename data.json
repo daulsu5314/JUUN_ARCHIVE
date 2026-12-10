@@ -53,6 +53,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/vG88OjXm0h0?si=-rNOweiV4zIMaoZI",
+      "poster": "https://i.ytimg.com/vi/vG88OjXm0h0/hqdefault.jpg",
+      "title": "🐈🐈🐈 ⋆.˚⋆🐾°",
+      "url": "https://youtube.com/shorts/vG88OjXm0h0?si=-rNOweiV4zIMaoZI",
+      "source": "유튜브",
+      "date": "2025.04.03",
+      "hashtags": [
+        "스텔라",
+        "유하"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/PNRIS1NYz6U?si=4UuiqP_mclIUkSQA",
       "poster": "https://i.ytimg.com/vi/PNRIS1NYz6U/hqdefault.jpg",
       "title": "umm the sound",
