@@ -55,6 +55,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/4G0yUzlofJc?si=l17-Zvxum3K1H-m6",
+      "poster": "https://i.ytimg.com/vi/4G0yUzlofJc/hqdefault.jpg",
+      "title": "육교에서 만나",
+      "url": "https://youtube.com/shorts/4G0yUzlofJc?si=l17-Zvxum3K1H-m6",
+      "source": "유튜브",
+      "date": "2025.10.01",
+      "hashtags": [
+        "단체",
+        "PrettyPlease"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/Iiena4OS84Q?si=XpOuA7XYrf7Lm40i",
       "poster": "https://i.ytimg.com/vi/Iiena4OS84Q/hqdefault.jpg",
       "title": "에블바디 씽잇 프리티 플리즈!",
