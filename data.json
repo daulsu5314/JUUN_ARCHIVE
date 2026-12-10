@@ -36,7 +36,8 @@
     "이안",
     "예온",
     "장기연생즈",
-    "온우주"
+    "온우주",
+    "단체"
   ],
   "srcList": [
     "위버스",
@@ -468,7 +469,9 @@
       "url": "https://youtube.com/shorts/W-47-y36nPU?si=st2KAcpMYEXmKTX3",
       "source": "유튜브",
       "date": "2025.02.07",
-      "hashtags": [],
+      "hashtags": [
+        "단체"
+      ],
       "tags": [
         "group"
       ]
