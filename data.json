@@ -60,6 +60,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/e-2_XFA7t6U?si=woZs1CmX9diuiSw0",
+      "poster": "https://i.ytimg.com/vi/e-2_XFA7t6U/hqdefault.jpg",
+      "title": "we clicked in a while",
+      "url": "https://youtube.com/shorts/e-2_XFA7t6U?si=woZs1CmX9diuiSw0",
+      "source": "유튜브",
+      "date": "2026.08.28",
+      "hashtags": [
+        "클릭즈",
+        "이안",
+        "스텔라"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/wLA09L4tbDg?si=7fhOqZkLqqjquGKT",
       "poster": "https://i.ytimg.com/vi/wLA09L4tbDg/hqdefault.jpg",
       "title": "In tennis, the word \"LOVE\" means a score of zero",
