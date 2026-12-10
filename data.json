@@ -57,6 +57,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/_7JBdOJIu7Q?si=u2zjDKM2YTqFAbAU",
+      "poster": "https://i.ytimg.com/vi/_7JBdOJIu7Q/hqdefault.jpg",
+      "title": "ハチュー!! 💓",
+      "url": "https://youtube.com/shorts/_7JBdOJIu7Q?si=u2zjDKM2YTqFAbAU",
+      "source": "유튜브",
+      "date": "2026.05.09",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/a0_SLGSxgFM?si=uXhjU2E8s397vIK8",
       "poster": "https://i.ytimg.com/vi/a0_SLGSxgFM/hqdefault.jpg",
       "title": "어휴 착한 내 딸아",
