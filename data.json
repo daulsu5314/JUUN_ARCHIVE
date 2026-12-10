@@ -57,6 +57,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/1fLHKUNf5gM?si=N6SWJ_u8zpRpk-9X",
+      "poster": "https://i.ytimg.com/vi/1fLHKUNf5gM/hqdefault.jpg",
+      "title": "루드 활동 시시시작",
+      "url": "https://youtube.com/shorts/1fLHKUNf5gM?si=N6SWJ_u8zpRpk-9X",
+      "source": "유튜브",
+      "date": "2026.02.26",
+      "hashtags": [
+        "RUDE!",
+        "단체",
+        "얼굴"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/NfWcL3KXJLo?si=CujEEFP2WAhDfHpm",
       "poster": "https://i.ytimg.com/vi/NfWcL3KXJLo/hqdefault.jpg",
       "title": "when ur friend is nodding to everything you say instead of a",
