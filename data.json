@@ -56,6 +56,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/APT62wwZQWY?si=QToPnZStCNb6QQYi",
+      "poster": "https://i.ytimg.com/vi/APT62wwZQWY/hqdefault.jpg",
+      "title": "FOCUS TO NOT MISS",
+      "url": "https://youtube.com/shorts/APT62wwZQWY?si=QToPnZStCNb6QQYi",
+      "source": "유튜브",
+      "date": "2025.10.11",
+      "hashtags": [
+        "FOCUS",
+        "단체",
+        "우주즈"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/iheMiOx3flg?si=57IsVQikvwBhV9Rt",
       "poster": "https://i.ytimg.com/vi/iheMiOx3flg/hqdefault.jpg",
       "title": "FOCUS",
