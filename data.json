@@ -56,6 +56,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/YHhHXx8-Sas?si=yWqkS5h-PUplhMOQ",
+      "poster": "https://i.ytimg.com/vi/YHhHXx8-Sas/hqdefault.jpg",
+      "title": "fOcUs",
+      "url": "https://youtube.com/shorts/YHhHXx8-Sas?si=yWqkS5h-PUplhMOQ",
+      "source": "유튜브",
+      "date": "2025.11.14",
+      "hashtags": [
+        "쭈텔라",
+        "스텔라",
+        "FOCUS"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/whRLXGbz24U?si=M2EY9NieMAugVYCU",
       "poster": "https://i.ytimg.com/vi/whRLXGbz24U/hqdefault.jpg",
       "title": "watch me 👾",
