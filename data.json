@@ -54,6 +54,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/17JGnwm9BJY?si=Ko6qGeTKh3rzTy_6",
+      "poster": "https://i.ytimg.com/vi/17JGnwm9BJY/hqdefault.jpg",
+      "title": "whats up Tokyo Dome",
+      "url": "https://youtube.com/shorts/17JGnwm9BJY?si=Ko6qGeTKh3rzTy_6",
+      "source": "유튜브",
+      "date": "2025.08.10",
+      "hashtags": [
+        "얼굴",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/66UU5N0nKZY?si=7XqBGoJiA82BOH7I",
       "poster": "https://i.ytimg.com/vi/66UU5N0nKZY/hqdefault.jpg",
       "title": "아 이래버리면 웃참 우뜨카라고",
