@@ -61,6 +61,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/0cX7fffXook?si=KXtkyXxnH_WzfGH7",
+      "poster": "https://i.ytimg.com/vi/0cX7fffXook/hqdefault.jpg",
+      "title": "\"Rise and shine upper east siders its officially fall”",
+      "url": "https://youtube.com/shorts/0cX7fffXook?si=KXtkyXxnH_WzfGH7",
+      "source": "유튜브",
+      "date": "2026.10.27",
+      "hashtags": [
+        "단체",
+        "얼굴"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/2fxmRgdzekQ?si=fPfnqtnVhviBBqw0",
       "poster": "https://i.ytimg.com/vi/2fxmRgdzekQ/hqdefault.jpg",
       "title": "heard you like it",
