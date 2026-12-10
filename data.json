@@ -55,6 +55,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/47qq023GMmk?si=VK4oYko9_sB13F3x",
+      "poster": "https://i.ytimg.com/vi/47qq023GMmk/hqdefault.jpg",
+      "title": "우리의 정체를 물으신다면 .ᐟ",
+      "url": "https://youtube.com/shorts/47qq023GMmk?si=VK4oYko9_sB13F3x",
+      "source": "유튜브",
+      "date": "2025.10.01",
+      "hashtags": [
+        "얼굴",
+        "스텔라",
+        "이안",
+        "에이나"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/4G0yUzlofJc?si=l17-Zvxum3K1H-m6",
       "poster": "https://i.ytimg.com/vi/4G0yUzlofJc/hqdefault.jpg",
       "title": "육교에서 만나",
