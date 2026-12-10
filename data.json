@@ -53,6 +53,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/shA6RFpbcEY?si=ZBFz1feKpy_4dOvp",
+      "poster": "https://i.ytimg.com/vi/shA6RFpbcEY/hqdefault.jpg",
+      "title": "The Chase with #마크 선배님🐆",
+      "url": "https://youtube.com/shorts/shA6RFpbcEY?si=ZBFz1feKpy_4dOvp",
+      "source": "유튜브",
+      "date": "2025.05.10",
+      "hashtags": [
+        "춤",
+        "TheChase",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/nCIxfAIogBE?si=tiIud1bQp8MGIldG",
       "poster": "https://i.ytimg.com/vi/nCIxfAIogBE/hqdefault.jpg",
       "title": "NEEDS the chase 🟩",
