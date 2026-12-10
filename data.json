@@ -61,6 +61,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/odaFGmi69bA?si=kV--KL2mBHd8RHBw",
+      "poster": "https://i.ytimg.com/vi/odaFGmi69bA/hqdefault.jpg",
+      "title": "always.",
+      "url": "https://youtube.com/shorts/odaFGmi69bA?si=kV--KL2mBHd8RHBw",
+      "source": "유튜브",
+      "date": "2026.10.28",
+      "hashtags": [
+        "단체",
+        "얼굴"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/Tw-bhPwwTxk?si=q5XaCHNc4-Wqs3Pv",
       "poster": "https://i.ytimg.com/vi/Tw-bhPwwTxk/hqdefault.jpg",
       "title": "are you ready?",
