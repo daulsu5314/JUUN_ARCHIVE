@@ -59,6 +59,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/KnJ71hFpb_M?si=MhXHNe3HRXUi99GM",
+      "poster": "https://i.ytimg.com/vi/KnJ71hFpb_M/hqdefault.jpg",
+      "title": "내 #08 친구랑",
+      "url": "https://youtube.com/shorts/KnJ71hFpb_M?si=MhXHNe3HRXUi99GM",
+      "source": "유튜브",
+      "date": "2026.08.22",
+      "hashtags": [
+        "팥빵즈",
+        "에이나",
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/u7UZkkFYVuE?si=Lxi6sUsxqoTKgVxq",
       "poster": "https://i.ytimg.com/vi/u7UZkkFYVuE/hqdefault.jpg",
       "title": "야 떴다",
