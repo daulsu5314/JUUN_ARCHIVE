@@ -59,6 +59,26 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/LbbcHn45CcI?si=JpD9uuhcqO2jvZxO",
+      "poster": "https://i.ytimg.com/vi/LbbcHn45CcI/hqdefault.jpg",
+      "title": "우리 따라해봥ㅋ",
+      "url": "https://youtube.com/shorts/LbbcHn45CcI?si=JpD9uuhcqO2jvZxO",
+      "source": "유튜브",
+      "date": "2026.08.10",
+      "hashtags": [
+        "지우",
+        "카르멘",
+        "예온",
+        "IconicHeart",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/23vwfHmt20Y?si=HnVv0XeJts5avbGp",
       "poster": "https://i.ytimg.com/vi/23vwfHmt20Y/hqdefault.jpg",
       "title": "Can you follow me? Yes, ah-ha!",
