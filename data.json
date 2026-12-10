@@ -38,7 +38,8 @@
     "장기연생즈",
     "온우주",
     "단체",
-    "STYLE"
+    "STYLE",
+    "PrettyPlease"
   ],
   "srcList": [
     "위버스",
@@ -51,6 +52,25 @@
     "팬 촬영"
   ],
   "items": [
+    {
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/Btb53m6HmKU?si=nfykbWy7BsmNl_DM",
+      "poster": "https://i.ytimg.com/vi/Btb53m6HmKU/hqdefault.jpg",
+      "title": "pretty please on me",
+      "url": "https://youtube.com/shorts/Btb53m6HmKU?si=nfykbWy7BsmNl_DM",
+      "source": "유튜브",
+      "date": "2025.09.24",
+      "hashtags": [
+        "햄빵즈",
+        "예온",
+        "춤",
+        "PrettyPlease"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
     {
       "type": "video",
       "kind": "youtube",
