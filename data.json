@@ -55,6 +55,26 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/BKkeLQxk6_A?si=xg2Iy0LW7WynbHVP",
+      "poster": "https://i.ytimg.com/vi/BKkeLQxk6_A/hqdefault.jpg",
+      "title": "같이 걷자",
+      "url": "https://youtube.com/shorts/BKkeLQxk6_A?si=xg2Iy0LW7WynbHVP",
+      "source": "유튜브",
+      "date": "2025.10.08",
+      "hashtags": [
+        "에이나",
+        "카르멘",
+        "유하",
+        "이안",
+        "PrettyPlease"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/IvuEd31DmWU?si=F7lufFdjRAv1tueI",
       "poster": "https://i.ytimg.com/vi/IvuEd31DmWU/hqdefault.jpg",
       "title": "dont mess w my girls",
