@@ -56,6 +56,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/whRLXGbz24U?si=M2EY9NieMAugVYCU",
+      "poster": "https://i.ytimg.com/vi/whRLXGbz24U/hqdefault.jpg",
+      "title": "watch me 👾",
+      "url": "https://youtube.com/shorts/whRLXGbz24U?si=M2EY9NieMAugVYCU",
+      "source": "유튜브",
+      "date": "2025.11.13",
+      "hashtags": [
+        "얼굴",
+        "FOCUS"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/Ezre39FD3O8?si=sAV42LXpB4mpSPbQ",
       "poster": "https://i.ytimg.com/vi/Ezre39FD3O8/hqdefault.jpg",
       "title": "미.는.중",
