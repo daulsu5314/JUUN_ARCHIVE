@@ -56,6 +56,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/E-Py_qPb9hk?si=H6DoziLgJm5qQqgT",
+      "poster": "https://i.ytimg.com/vi/E-Py_qPb9hk/hqdefault.jpg",
+      "title": "tell me you like it",
+      "url": "https://youtube.com/shorts/E-Py_qPb9hk?si=H6DoziLgJm5qQqgT",
+      "source": "유튜브",
+      "date": "2026.02.02",
+      "hashtags": [
+        "얼굴",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/W-Jy8YT629w?si=MTHbatJhy2SmffRR",
       "poster": "https://i.ytimg.com/vi/W-Jy8YT629w/hqdefault.jpg",
       "title": "선배님👉👈",
