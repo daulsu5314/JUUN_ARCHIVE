@@ -56,6 +56,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/6d-BbttT58E?si=JdR2aLoVE0XwfDV6",
+      "poster": "https://i.ytimg.com/vi/6d-BbttT58E/hqdefault.jpg",
+      "title": "다같이 첫눈 .ᐟ ͙ᐟ ❄️",
+      "url": "https://youtube.com/shorts/6d-BbttT58E?si=JdR2aLoVE0XwfDV6",
+      "source": "유튜브",
+      "date": "2026.01.12",
+      "hashtags": [
+        "단체",
+        "춤"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/mm2Qp4hMWVo?si=7VxJCIJzAm7v5YLi",
       "poster": "https://i.ytimg.com/vi/mm2Qp4hMWVo/hqdefault.jpg",
       "title": "EAT or PASS apple pie edition 🥧",
