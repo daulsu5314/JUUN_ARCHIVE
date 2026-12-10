@@ -59,6 +59,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/89WJDitSqOg?si=geJbpf7BGzHU6969",
+      "poster": "https://i.ytimg.com/vi/89WJDitSqOg/hqdefault.jpg",
+      "title": "basic english",
+      "url": "https://youtube.com/shorts/89WJDitSqOg?si=geJbpf7BGzHU6969",
+      "source": "유튜브",
+      "date": "2026.08.02",
+      "hashtags": [
+        "얼굴",
+        "하멍쭈멍",
+        "유하"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/sSsu-VGEUzk?si=6jYtDMIjTVmMNJFm",
       "poster": "https://i.ytimg.com/vi/sSsu-VGEUzk/hqdefault.jpg",
       "title": "레몬탱 스포하려고 찍었던 거ㅋ",
