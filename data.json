@@ -56,6 +56,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/mCqQH6ikWps?si=ySvAZtxUFJnPjsdM",
+      "poster": "https://i.ytimg.com/vi/mCqQH6ikWps/hqdefault.jpg",
+      "title": "WYA",
+      "url": "https://youtube.com/shorts/mCqQH6ikWps?si=ySvAZtxUFJnPjsdM",
+      "source": "유튜브",
+      "date": "2026.01.18",
+      "hashtags": [
+        "춤",
+        "얼굴",
+        "지우",
+        "우주즈"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/Slj68SwS8eg?si=czL6tfQ1uIPhd-E7",
       "poster": "https://i.ytimg.com/vi/Slj68SwS8eg/hqdefault.jpg",
       "title": "thisiswhatiwasborntodo",
