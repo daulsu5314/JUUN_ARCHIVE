@@ -61,6 +61,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/gMKjXgU01fc?si=DzYEsRor1ABWl2gK",
+      "poster": "https://i.ytimg.com/vi/gMKjXgU01fc/hqdefault.jpg",
+      "title": "울지 말아요, 장미의 아가씨",
+      "url": "https://youtube.com/shorts/gMKjXgU01fc?si=DzYEsRor1ABWl2gK",
+      "source": "유튜브",
+      "date": "2026.10.25",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/pUEQtxxPcHU?si=v3FHfOpwJb7JMSUG",
       "poster": "https://i.ytimg.com/vi/pUEQtxxPcHU/hqdefault.jpg",
       "title": "you dont want it, you need it",
