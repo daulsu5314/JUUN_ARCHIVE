@@ -61,6 +61,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/nLcpfm-dp5E?si=WzArhnsBvWL8Ig5F",
+      "poster": "https://i.ytimg.com/vi/nLcpfm-dp5E/hqdefault.jpg",
+      "title": "which one is your favorite?",
+      "url": "https://youtube.com/shorts/nLcpfm-dp5E?si=WzArhnsBvWL8Ig5F",
+      "source": "유튜브",
+      "date": "2026.10.22",
+      "hashtags": [
+        "IconicHeart",
+        "단체",
+        "얼굴",
+        "주인장픽"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/OzEJsMfGI5s?si=TwS5CxhqI4SGKKON",
       "poster": "https://i.ytimg.com/vi/OzEJsMfGI5s/hqdefault.jpg",
       "title": "gotcha",
