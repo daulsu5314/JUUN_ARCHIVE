@@ -54,6 +54,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/SW1L0aA-hkU?si=QMA6BIyep9csCH5Z",
+      "poster": "https://i.ytimg.com/vi/SW1L0aA-hkU/hqdefault.jpg",
+      "title": "dududu dududu",
+      "url": "https://youtube.com/shorts/SW1L0aA-hkU?si=QMA6BIyep9csCH5Z",
+      "source": "",
+      "date": "2025.06.19",
+      "hashtags": [
+        "단체",
+        "STYLE"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/KHkay9bBNB0?si=o4bx9nkP9mCZs2DO",
       "poster": "https://i.ytimg.com/vi/KHkay9bBNB0/hqdefault.jpg",
       "title": "everyday I'm shufflin'",
