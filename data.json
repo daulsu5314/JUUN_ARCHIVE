@@ -58,6 +58,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/OnqJUmY31Z4?si=ufZESehq01HBSPNl",
+      "poster": "https://i.ytimg.com/vi/OnqJUmY31Z4/hqdefault.jpg",
+      "title": "Don't try us",
+      "url": "https://youtube.com/shorts/OnqJUmY31Z4?si=ufZESehq01HBSPNl",
+      "source": "유튜브",
+      "date": "2026.06.12",
+      "hashtags": [
+        "LemonTang",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/G2KPD8kU-YI?si=V6-Czb2ODtz56cx5",
       "poster": "https://i.ytimg.com/vi/G2KPD8kU-YI/hqdefault.jpg",
       "title": "레몬탱 훈련 중.",
