@@ -54,6 +54,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/nLyZAA6TDEk?si=DfknOU6mFM0nVTE2",
+      "poster": "https://i.ytimg.com/vi/nLyZAA6TDEk/hqdefault.jpg",
+      "title": "unofficial rehearsal at SMTOWN LIVE LA",
+      "url": "https://youtube.com/shorts/nLyZAA6TDEk?si=DfknOU6mFM0nVTE2",
+      "source": "유튜브",
+      "date": "2025.06.19",
+      "hashtags": [
+        "춤",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/SW1L0aA-hkU?si=QMA6BIyep9csCH5Z",
       "poster": "https://i.ytimg.com/vi/SW1L0aA-hkU/hqdefault.jpg",
       "title": "dududu dududu",
