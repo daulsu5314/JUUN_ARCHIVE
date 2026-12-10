@@ -56,6 +56,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/f0ceqVmBfeA?si=iLE8uF0Zk47Fo23Y",
+      "poster": "https://i.ytimg.com/vi/f0ceqVmBfeA/hqdefault.jpg",
+      "title": "이런게 아마 romance...?",
+      "url": "https://youtube.com/shorts/f0ceqVmBfeA?si=iLE8uF0Zk47Fo23Y",
+      "source": "유튜브",
+      "date": "2026.01.20",
+      "hashtags": [
+        "오빠즈",
+        "에이나",
+        "이안",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/GV-2MOnhLEQ?si=m134Ywmch378c-H9",
       "poster": "https://i.ytimg.com/vi/GV-2MOnhLEQ/hqdefault.jpg",
       "title": "every single day h2h be like:",
