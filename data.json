@@ -60,6 +60,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/Fb4ZuFhtPy0?si=BerszYvXxZwY9zE2",
+      "poster": "https://i.ytimg.com/vi/Fb4ZuFhtPy0/hqdefault.jpg",
+      "title": "it was fun, but actually we dont get it",
+      "url": "https://youtube.com/shorts/Fb4ZuFhtPy0?si=BerszYvXxZwY9zE2",
+      "source": "유튜브",
+      "date": "2026.08.29",
+      "hashtags": [
+        "얼굴",
+        "예온",
+        "햄빵즈"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/eT8uiCVM3vQ?si=2mqBsTIx6gBk0tXa",
       "poster": "https://i.ytimg.com/vi/eT8uiCVM3vQ/hqdefault.jpg",
       "title": "외계 통신의 베리 소다를 마셔볼까?",
