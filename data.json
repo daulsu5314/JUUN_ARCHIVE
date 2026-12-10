@@ -58,6 +58,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/l5NeGI9G1-A?si=9NNRQB_gCsJHJyJA",
+      "poster": "https://i.ytimg.com/vi/l5NeGI9G1-A/hqdefault.jpg",
+      "title": "🍋스파이크탱🏐 with #김연경 님",
+      "url": "https://youtube.com/shorts/l5NeGI9G1-A?si=9NNRQB_gCsJHJyJA",
+      "source": "유튜브",
+      "date": "2026.06.26",
+      "hashtags": [
+        "애니모션즈",
+        "LemonTang"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/QfafbHEaCp8?si=UT-iIaTtnZqj8jlh",
       "poster": "https://i.ytimg.com/vi/QfafbHEaCp8/hqdefault.jpg",
       "title": "Did you miss us?",
