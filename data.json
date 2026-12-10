@@ -56,6 +56,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/2YdtXfJd6aU?si=n_5lt5wH6lN8g0Bd",
+      "poster": "https://i.ytimg.com/vi/2YdtXfJd6aU/hqdefault.jpg",
+      "title": "쪼로록",
+      "url": "https://youtube.com/shorts/2YdtXfJd6aU?si=n_5lt5wH6lN8g0Bd",
+      "source": "유튜브",
+      "date": "2025.11.08",
+      "hashtags": [
+        "단체",
+        "FOCUS"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/eBVcir3DNYU?si=HqZXDLjArfjrJ8Sc",
       "poster": "https://i.ytimg.com/vi/eBVcir3DNYU/hqdefault.jpg",
       "title": "now you cant unhear it",
