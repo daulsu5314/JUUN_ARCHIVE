@@ -55,6 +55,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/g6KUcxxyRRU?si=GFxsm_utf2ajC48J",
+      "poster": "https://i.ytimg.com/vi/g6KUcxxyRRU/hqdefault.jpg",
+      "title": "sit back and watch",
+      "url": "https://youtube.com/shorts/g6KUcxxyRRU?si=GFxsm_utf2ajC48J",
+      "source": "유튜브",
+      "date": "2025.10.02",
+      "hashtags": [
+        "춤"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/F_-N4TBTjBU?si=6kppQKRmK3boRE26",
       "poster": "https://i.ytimg.com/vi/F_-N4TBTjBU/hqdefault.jpg",
       "title": "으쌰으쌰",
