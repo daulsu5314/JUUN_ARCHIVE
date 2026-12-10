@@ -58,6 +58,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/EVyG3HSBWlY?si=sts_Iemsc7Ng5_e4",
+      "poster": "https://i.ytimg.com/vi/EVyG3HSBWlY/hqdefault.jpg",
+      "title": "🍋 Lemon Tang with #MILK",
+      "url": "https://youtube.com/shorts/EVyG3HSBWlY?si=sts_Iemsc7Ng5_e4",
+      "source": "유튜브",
+      "date": "2026.07.14",
+      "hashtags": [
+        "LemonTang",
+        "칼국쭈",
+        "카르멘"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/FjMm2SUeIi0?si=e2xwYONDnz1xr3hF",
       "poster": "https://i.ytimg.com/vi/FjMm2SUeIi0/hqdefault.jpg",
       "title": "EAT or PASS Lemon Edition",
