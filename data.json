@@ -59,6 +59,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/jfj3u-xRy7M?si=hykPKBxq-VzxTFpb",
+      "poster": "https://i.ytimg.com/vi/jfj3u-xRy7M/hqdefault.jpg",
+      "title": "으이구 귀욤아",
+      "url": "https://youtube.com/shorts/jfj3u-xRy7M?si=hykPKBxq-VzxTFpb",
+      "source": "유튜브",
+      "date": "2026.08.18",
+      "hashtags": [
+        "IconicHeart",
+        "예온",
+        "햄빵즈",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/Uv_V56SCK-k?si=IQG1Upy2cxC1_sud",
       "poster": "https://i.ytimg.com/vi/Uv_V56SCK-k/hqdefault.jpg",
       "title": "魔法少女、出撃🪄🩵",
