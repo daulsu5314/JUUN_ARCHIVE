@@ -57,6 +57,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/Y0NrJBEuWJM?si=kCa-K3sxgnCjIVw4",
+      "poster": "https://i.ytimg.com/vi/Y0NrJBEuWJM/hqdefault.jpg",
+      "title": "queen⁸ of velocity",
+      "url": "https://youtube.com/shorts/Y0NrJBEuWJM?si=kCa-K3sxgnCjIVw4",
+      "source": "유튜브",
+      "date": "2026.03.29",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/XfDnkhSXOSM?si=U_NhlA8jFXJ2BcXM",
       "poster": "https://i.ytimg.com/vi/XfDnkhSXOSM/hqdefault.jpg",
       "title": "the house full of love",
