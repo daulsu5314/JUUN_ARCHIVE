@@ -58,6 +58,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/HBS6ukFIaV4?si=_yU3815ZPM_GYue1",
+      "poster": "https://i.ytimg.com/vi/HBS6ukFIaV4/hqdefault.jpg",
+      "title": "레몬탕 시원허다♨️",
+      "url": "https://youtube.com/shorts/HBS6ukFIaV4?si=_yU3815ZPM_GYue1",
+      "source": "유튜브",
+      "date": "2026.06.18",
+      "hashtags": [
+        "단체",
+        "LemonTang"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/gBXgnRn_1NA?si=WQFMvnLw923bCFRN",
       "poster": "https://i.ytimg.com/vi/gBXgnRn_1NA/hqdefault.jpg",
       "title": "TRACKLIST REVEAL!",
