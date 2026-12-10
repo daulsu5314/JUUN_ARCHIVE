@@ -57,6 +57,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/twWTHkgF7T8?si=jqjj34swgGZFr2lj",
+      "poster": "https://i.ytimg.com/vi/twWTHkgF7T8/hqdefault.jpg",
+      "title": "real footage of us since day one",
+      "url": "https://youtube.com/shorts/twWTHkgF7T8?si=jqjj34swgGZFr2lj",
+      "source": "유튜브",
+      "date": "2026.02.24",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/tY45IPVgVXA?si=TFpXdkIk87o0f7sb",
       "poster": "https://i.ytimg.com/vi/tY45IPVgVXA/hqdefault.jpg",
       "title": "앞으로도 오래보자˚.ᐟ",
