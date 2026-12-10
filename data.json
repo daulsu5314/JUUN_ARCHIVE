@@ -56,6 +56,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/M6dgDqLNiLU?si=rmIrR_3e_r13z0kq",
+      "poster": "https://i.ytimg.com/vi/M6dgDqLNiLU/hqdefault.jpg",
+      "title": "듀 듀 듀 듀 듀",
+      "url": "https://youtube.com/shorts/M6dgDqLNiLU?si=rmIrR_3e_r13z0kq",
+      "source": "유튜브",
+      "date": "2025.11.06",
+      "hashtags": [
+        "단체",
+        "FOCUS"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/3OLauLB232Q?si=5ufGWbycSQq9_sK6",
       "poster": "https://i.ytimg.com/vi/3OLauLB232Q/hqdefault.jpg",
       "title": "bestie problems",
