@@ -58,6 +58,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/id9-o4HPXyY?si=p5LEYmgMZfP-bDLM",
+      "poster": "https://i.ytimg.com/vi/id9-o4HPXyY/hqdefault.jpg",
+      "title": "mwah😘",
+      "url": "https://youtube.com/shorts/id9-o4HPXyY?si=p5LEYmgMZfP-bDLM",
+      "source": "유튜브",
+      "date": "2026.06.24",
+      "hashtags": [
+        "팥빵즈",
+        "에이나",
+        "LemonTang",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/RWIhFEZxIGI?si=zn0InYmF5-Cs4Ssk",
       "poster": "https://i.ytimg.com/vi/RWIhFEZxIGI/hqdefault.jpg",
       "title": "summer can’t be better",
