@@ -54,6 +54,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/lvU3AWJyhPY?si=7DFnoncXJt9w2HTY",
+      "poster": "https://i.ytimg.com/vi/lvU3AWJyhPY/hqdefault.jpg",
+      "title": "Back to the shuffle style!",
+      "url": "https://youtube.com/shorts/lvU3AWJyhPY?si=7DFnoncXJt9w2HTY",
+      "source": "유튜브",
+      "date": "2025.06.29",
+      "hashtags": [
+        "춤",
+        "STYLE"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/yJYLaEoSesQ?si=l7G6nAz-G3ZgpdOg",
       "poster": "https://i.ytimg.com/vi/yJYLaEoSesQ/hqdefault.jpg",
       "title": "SHUFFLE TUTORIAL",
