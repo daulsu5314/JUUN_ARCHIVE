@@ -56,6 +56,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/q7rUTLCbz_U?si=tTg-HNvAuEX-PODy",
+      "poster": "https://i.ytimg.com/vi/q7rUTLCbz_U/hqdefault.jpg",
+      "title": "iwantyou",
+      "url": "https://youtube.com/shorts/q7rUTLCbz_U?si=tTg-HNvAuEX-PODy",
+      "source": "유튜브",
+      "date": "2025.10.27",
+      "hashtags": [
+        "얼굴",
+        "춤",
+        "하멍쭈멍",
+        "유하"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/IAXTd9Iv_FQ?si=qpvXhjYuKqG_d0Hj",
       "poster": "https://i.ytimg.com/vi/IAXTd9Iv_FQ/hqdefault.jpg",
       "title": "드근드시",
