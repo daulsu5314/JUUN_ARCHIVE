@@ -61,6 +61,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/NTawS5k4Wzg?si=QxAq1bOJPTPFz6jg",
+      "poster": "https://i.ytimg.com/vi/NTawS5k4Wzg/hqdefault.jpg",
+      "title": "for MMA",
+      "url": "https://youtube.com/shorts/NTawS5k4Wzg?si=QxAq1bOJPTPFz6jg",
+      "source": "유튜브",
+      "date": "2026.11.14",
+      "hashtags": [
+        "춤",
+        "단체",
+        "장기연생즈"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/FqpYYVcTRWY?si=BadnfI5-Vn0Kg3Py",
       "poster": "https://i.ytimg.com/vi/FqpYYVcTRWY/hqdefault.jpg",
       "title": "we been alright",
