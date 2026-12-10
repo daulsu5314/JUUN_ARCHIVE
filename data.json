@@ -54,6 +54,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/_nL0MheKDZg?si=SjLONnRmGvY5xn3Y",
+      "poster": "https://i.ytimg.com/vi/_nL0MheKDZg/hqdefault.jpg",
+      "title": "my first 💞 story",
+      "url": "https://youtube.com/shorts/_nL0MheKDZg?si=SjLONnRmGvY5xn3Y",
+      "source": "유튜브",
+      "date": "2025.07.26",
+      "hashtags": [
+        "단체",
+        "춤"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/Czhp8R5l7Vs?si=SccwWB_lgs7m27qr",
       "poster": "https://i.ytimg.com/vi/Czhp8R5l7Vs/hqdefault.jpg",
       "title": "반짝반짝 눈이부신 #효연 선배님",
