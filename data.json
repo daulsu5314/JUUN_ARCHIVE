@@ -58,6 +58,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/eafAo8FRomQ?si=EIM1azUgxloe_kHR",
+      "poster": "https://i.ytimg.com/vi/eafAo8FRomQ/hqdefault.jpg",
+      "title": "Tang…Tang…Tang…",
+      "url": "https://youtube.com/shorts/eafAo8FRomQ?si=EIM1azUgxloe_kHR",
+      "source": "유튜브",
+      "date": "2026.06.08",
+      "hashtags": [
+        "LemonTang",
+        "단체"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/AnfqQ3sd1GA?si=Owp0TVFlBdkJfJjx",
       "poster": "https://i.ytimg.com/vi/AnfqQ3sd1GA/hqdefault.jpg",
       "title": "응 우리왔어",
