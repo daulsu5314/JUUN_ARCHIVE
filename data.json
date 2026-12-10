@@ -56,6 +56,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/H-oEUiBX9Lo?si=xDDIBAPF9GVyCTcj",
+      "poster": "https://i.ytimg.com/vi/H-oEUiBX9Lo/hqdefault.jpg",
+      "title": "🌊이걸 마셔",
+      "url": "https://youtube.com/shorts/H-oEUiBX9Lo?si=xDDIBAPF9GVyCTcj",
+      "source": "유튜브",
+      "date": "2026.02.08",
+      "hashtags": [
+        "얼굴"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/eUzGpWCZKBU?si=bSBNdxBm7wdtv0cD",
       "poster": "https://i.ytimg.com/vi/eUzGpWCZKBU/hqdefault.jpg",
       "title": "love you like i do 🫶",
