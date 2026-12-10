@@ -39,7 +39,8 @@
     "온우주",
     "단체",
     "STYLE",
-    "PrettyPlease"
+    "PrettyPlease",
+    "FOCUS"
   ],
   "srcList": [
     "위버스",
@@ -52,6 +53,23 @@
     "팬 촬영"
   ],
   "items": [
+    {
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/iheMiOx3flg?si=57IsVQikvwBhV9Rt",
+      "poster": "https://i.ytimg.com/vi/iheMiOx3flg/hqdefault.jpg",
+      "title": "FOCUS",
+      "url": "https://youtube.com/shorts/iheMiOx3flg?si=57IsVQikvwBhV9Rt",
+      "source": "유튜브",
+      "date": "2025.10.10",
+      "hashtags": [
+        "FOCUS",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
     {
       "type": "video",
       "kind": "youtube",
