@@ -58,6 +58,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/6TA9x3aYwng?si=enF4G6Yiw0kWRGDK",
+      "poster": "https://i.ytimg.com/vi/6TA9x3aYwng/hqdefault.jpg",
+      "title": "레몬탱 어탱?",
+      "url": "https://youtube.com/shorts/6TA9x3aYwng?si=enF4G6Yiw0kWRGDK",
+      "source": "유튜브",
+      "date": "2026.06.22",
+      "hashtags": [
+        "LemonTang",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/roUHuD3edJk?si=Z4U-IomHifJ38zyT",
       "poster": "https://i.ytimg.com/vi/roUHuD3edJk/hqdefault.jpg",
       "title": "마레몬땡",
