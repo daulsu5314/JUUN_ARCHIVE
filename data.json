@@ -60,6 +60,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/R_oOSbbKS7E?si=juA82nvaBjKvf74N",
+      "poster": "https://i.ytimg.com/vi/R_oOSbbKS7E/hqdefault.jpg",
+      "title": "얘 나 좋아하나;",
+      "url": "https://youtube.com/shorts/R_oOSbbKS7E?si=juA82nvaBjKvf74N",
+      "source": "유튜브",
+      "date": "2026.09.10",
+      "hashtags": [
+        "얼굴",
+        "에이나",
+        "팥빵즈"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/ZFHi5awCZfQ?si=EBebU_ZA49o-n8ua",
       "poster": "https://i.ytimg.com/vi/ZFHi5awCZfQ/hqdefault.jpg",
       "title": "자리 비었으니까 타든지ㅋ",
