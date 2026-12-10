@@ -56,6 +56,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/DzutnSW9LRQ?si=4BODRCZbj2GDjd4X",
+      "poster": "https://i.ytimg.com/vi/DzutnSW9LRQ/hqdefault.jpg",
+      "title": "😎",
+      "url": "https://youtube.com/shorts/DzutnSW9LRQ?si=4BODRCZbj2GDjd4X",
+      "source": "유튜브",
+      "date": "2026.01.28",
+      "hashtags": [
+        "춤",
+        "얼굴"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/DugwIam5888?si=lSGJVafGz8QLQnZC",
       "poster": "https://i.ytimg.com/vi/DugwIam5888/hqdefault.jpg",
       "title": "say the words on beat",
