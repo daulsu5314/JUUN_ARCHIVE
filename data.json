@@ -61,6 +61,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/sjWBG844WGU?si=f2lfXLvdxW1usLaC",
+      "poster": "https://i.ytimg.com/vi/sjWBG844WGU/hqdefault.jpg",
+      "title": "not exactly but..",
+      "url": "https://youtube.com/shorts/sjWBG844WGU?si=f2lfXLvdxW1usLaC",
+      "source": "유튜브",
+      "date": "2026.11.21",
+      "hashtags": [
+        "주인장픽",
+        "하멍쭈멍",
+        "유하"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/rzFp-zIzSAw?si=3XfiNvQi7J2k9Vm5",
       "poster": "https://i.ytimg.com/vi/rzFp-zIzSAw/hqdefault.jpg",
       "title": "print(\"thank you S2U🏆\")",
