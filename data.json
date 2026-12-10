@@ -56,6 +56,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/NtwjI2iM0Ms?si=rXVikPJD8PwiGQEG",
+      "poster": "https://i.ytimg.com/vi/NtwjI2iM0Ms/hqdefault.jpg",
+      "title": "so what are your hoilday plans?",
+      "url": "https://youtube.com/shorts/NtwjI2iM0Ms?si=rXVikPJD8PwiGQEG",
+      "source": "유튜브",
+      "date": "2025.12.23",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/XLf6ZiHMFL4?si=2NnJo3xKJl11oS0m",
       "poster": "https://i.ytimg.com/vi/XLf6ZiHMFL4/hqdefault.jpg",
       "title": "earned it .",
