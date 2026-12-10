@@ -61,6 +61,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/TTT-eWm5SRs?si=sAm0TWzB5SmAJfyx",
+      "poster": "https://i.ytimg.com/vi/TTT-eWm5SRs/hqdefault.jpg",
+      "title": "gotta serve the face first",
+      "url": "https://youtube.com/shorts/TTT-eWm5SRs?si=sAm0TWzB5SmAJfyx",
+      "source": "유튜브",
+      "date": "2026.10.30",
+      "hashtags": [
+        "단체",
+        "얼굴"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/fYsmgcLhZxY?si=4SWcQLmI618ua3Ie",
       "poster": "https://i.ytimg.com/vi/fYsmgcLhZxY/hqdefault.jpg",
       "title": "rate our fit",
