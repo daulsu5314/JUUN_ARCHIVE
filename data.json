@@ -58,6 +58,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/Aw8-IHMJW0E?si=APKUt5GgIpZWkRpX",
+      "poster": "https://i.ytimg.com/vi/Aw8-IHMJW0E/hqdefault.jpg",
+      "title": "드근드시드그시탱",
+      "url": "https://youtube.com/shorts/Aw8-IHMJW0E?si=APKUt5GgIpZWkRpX",
+      "source": "유튜브",
+      "date": "2026.06.28",
+      "hashtags": [
+        "단체",
+        "LemonTang"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/3eR3vkZoEJk?si=qLh83C3DO682YmyF",
       "poster": "https://i.ytimg.com/vi/3eR3vkZoEJk/hqdefault.jpg",
       "title": "나도 다이죠부이데쇼~♡",
