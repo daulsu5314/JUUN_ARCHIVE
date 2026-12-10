@@ -54,6 +54,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/HISGjIJ0XYU?si=-aJ-zlBcQdJztwcT",
+      "poster": "https://i.ytimg.com/vi/HISGjIJ0XYU/hqdefault.jpg",
+      "title": "❤️",
+      "url": "https://youtube.com/shorts/HISGjIJ0XYU?si=-aJ-zlBcQdJztwcT",
+      "source": "유튜브",
+      "date": "2025.09.21",
+      "hashtags": [
+        "춤",
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/YTjTYIUbVs4?si=Rsl-XMKA3W01rKyo",
       "poster": "https://i.ytimg.com/vi/YTjTYIUbVs4/hqdefault.jpg",
       "title": "Girls! You ready?",
