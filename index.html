@@ -246,6 +246,11 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .pedit textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:110px;width:100%;resize:vertical}
 .pedit .ppv{display:flex;align-items:center;gap:14px;margin-bottom:14px}
 .pedit .ppv img{width:84px;height:105px;object-fit:cover;border-radius:10px;background:var(--card)}
+.aqnav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.aqnav button{font-size:14px;font-weight:700;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:10px 16px;min-height:42px}
+.aqnav button:hover{background:var(--card)}
+.pedbtn{display:inline-flex;align-items:center;gap:6px;margin-top:18px;font-size:14px;font-weight:700;color:var(--bg);background:var(--ink);border-radius:99px;padding:11px 18px;min-height:42px}
+#profBox>summary{font-size:17px}
 .pedit .sub2{font-size:14px;font-weight:700;margin:18px 0 8px}
 </style>
 <section id="prof" aria-label="프로필">
@@ -418,6 +423,7 @@ details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
 
     <div id="admPanel" hidden>
       <p class="hint">올린 사진은 깃허브 저장소에 바로 저장되고, 1~2분 뒤 사이트에 반영돼요. <button class="adm-open" id="logout">나가기</button></p>
+      <div class="aqnav" aria-label="바로가기"><button type="button" data-go="upF">새로 올리기</button><button type="button" data-go="profBox">프로필 수정</button><button type="button" data-go="lTools">올라간 목록</button></div>
 
       <details class="set box" id="ghSet">
         <summary>깃허브 연결 설정</summary>
@@ -851,11 +857,24 @@ function renderProf(){
         ${P.bio.trim() ? `<p class="pbio">${esc(P.bio.trim())}</p>` : ''}
         ${links.length ? `<div class="plinks">${links.map(l => `<a href="${esc(l.u)}" target="_blank" rel="noopener">${esc(l.k)} ↗</a>`).join('')}</div>` : ''}
         ${!rows.length && !P.bio.trim() ? '<p class="pempty">프로필을 준비하고 있어요.</p>' : ''}
+        ${isAdm() ? '<button type="button" class="pedbtn" id="pedBtn">✎ 프로필 수정 (관리자)</button>' : ''}
       </div>
     </div>
     ${profRecent.length ? `<div class="precent"><div class="rh"><h3>RECENT PHOTOS</h3><a href="#photo">전체 보기 →</a></div>
       <div class="prow">${profRecent.map((it, i) => `<button class="tile" data-i="${i}" aria-label="${esc(it.title)} 크게 보기"><img src="${esc(thumbOf(it))}" alt="" loading="lazy">${badgeOf(it)}</button>`).join('')}</div></div>` : ''}`;
 }
+function isAdm(){ try { return !!sessionStorage.getItem('juun-admin'); } catch(_) { return false; } }
+let goProf = false;
+function goAdm(id){
+  $('#adm').classList.add('on');
+  if ($('#admPanel').hidden) { goProf = id === 'profBox'; $('#adm').scrollIntoView({behavior:'smooth'}); setTimeout(() => $('#pw').focus({preventScroll:true}), 400); return; }
+  const el = $('#' + id); if (el.tagName === 'DETAILS') el.open = true;
+  el.scrollIntoView({behavior:'smooth', block:'start'});
+}
+document.addEventListener('click', e => {
+  if (e.target.closest('#pedBtn')) return goAdm('profBox');
+  const q = e.target.closest('.aqnav [data-go]'); if (q) goAdm(q.dataset.go);
+});
 $('#profBody').addEventListener('click', e => { const c = e.target.closest('.tile'); if (c) open(+c.dataset.i, profRecent); });
 route();
 $('#lbX').addEventListener('click', close);
@@ -889,12 +908,13 @@ $('#loginF').addEventListener('submit', async e => {
   e.preventDefault();
   if (await hash($('#pw').value) === DATA.admin) {
     try { sessionStorage.setItem('juun-admin', '1'); } catch(_) {}
-    $('#pw').value = ''; say('#loginMsg', ''); enter();
+    $('#pw').value = ''; say('#loginMsg', ''); enter(); renderProf();
+    if (goProf) { goProf = false; setTimeout(() => goAdm('profBox'), 50); }
   } else say('#loginMsg', '비밀번호가 맞지 않아요.', 'err');
 });
 $('#logout').addEventListener('click', () => {
   try { sessionStorage.removeItem('juun-admin'); } catch(_) {}
-  $('#admPanel').hidden = true; $('#admLogin').hidden = false;
+  $('#admPanel').hidden = true; $('#admLogin').hidden = false; renderProf();
 });
 function enter(){
   $('#admLogin').hidden = true; $('#admPanel').hidden = false;
