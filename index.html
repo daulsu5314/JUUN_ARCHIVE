@@ -204,7 +204,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       </div>
     </div>
     <div class="agrid" id="agrid"></div>
-    <div class="more" id="arcMore"></div>
+    <nav class="apager" id="arcPager" aria-label="페이지"></nav>
   </div>
 </section>
 
@@ -306,6 +306,14 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .more a,.more button{font:700 15px/1 "Inter Tight",Pretendard,sans-serif;color:var(--ink);border:1.5px solid var(--ink);border-radius:99px;padding:14px 26px}
 .more a:hover,.more button:hover{background:var(--ink);color:var(--bg)}
 .more:empty{display:none}
+.apager{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:6px;margin-top:36px}
+.apager:empty{display:none}
+.apager button,.apager span{min-width:42px;height:42px;padding:0 6px;border-radius:99px;font:600 15px/42px "Inter Tight",Pretendard,sans-serif;color:var(--mute);text-align:center}
+.apager button:hover:not(:disabled){color:var(--ink);background:color-mix(in srgb,var(--ink) 8%,transparent)}
+.apager button[aria-current="page"]{background:var(--ink);color:var(--bg)}
+.apager button:disabled{opacity:.3;cursor:default}
+.apager .ar{font-size:18px}
+@media(max-width:700px){.apager button,.apager span{min-width:36px;height:36px;line-height:36px;font-size:14px}}
 .use{display:grid;gap:10px}
 .use-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
 .use-top b{font:800 22px/1 "Inter Tight",sans-serif}
@@ -677,7 +685,7 @@ applyTheme();
 /* ───────── PHOTO · VIDEO · SOLO · UNIT 페이지 ───────── */
 const PAGES = {photo:['PHOTO','사진'], video:['VIDEO','영상']};
 let sub = '';
-let arcN = 40, arcKey = '';
+const APER = 36; let arcP = 1, arcKey = '';
 function renderArc(){
   if (vw === 'home') return;
   if (sub && !DATA.cats.some(c => c.id === sub)) sub = '';
@@ -686,7 +694,9 @@ function renderArc(){
   if (q) list = list.filter(it => [it.title, it.note, it.source, it.date, catOf(it), ...(it.hashtags || []).map(h => '#' + h)].join(' ').toLowerCase().includes(q));
   if (sort === 'old') list = list.slice().reverse();
   arcShown = list;
-  const key = [vw, sub, q, sort].join('|'); if (key !== arcKey) { arcKey = key; arcN = 40; }
+  const key = [vw, sub, q, sort].join('|'); if (key !== arcKey) { arcKey = key; arcP = 1; }
+  const pages = Math.max(1, Math.ceil(list.length / APER)); if (arcP > pages) arcP = pages;
+  const start = (arcP - 1) * APER;
   $('#arcS').textContent = `${PAGES[vw][1]}${sub ? ' · ' + catName(sub) : ''} · ${list.length}개`;
   $('#subs').innerHTML = [...DATA.cats, {id:'', name:'ALL'}].map(c =>
     `<a href="#${vw}${c.id ? '-' + esc(c.id) : ''}" aria-current="${c.id === sub}">${esc(c.name)}</a>`).join('');
@@ -695,9 +705,9 @@ function renderArc(){
     a.setAttribute('aria-current', a.dataset.t === vw ? 'page' : 'false');
   });
   document.querySelectorAll('.sort button').forEach(b => b.setAttribute('aria-pressed', b.dataset.sort === sort));
-  $('#arcMore').innerHTML = list.length > arcN ? `<button type="button" id="arcMoreB">더 보기 (${list.length - arcN}개 남음)</button>` : '';
-  $('#agrid').innerHTML = list.length ? list.slice(0, arcN).map((it, i) => `
-    <button class="tile" data-i="${i}" aria-label="${esc(it.title)} 크게 보기">
+  $('#arcPager').innerHTML = pagerHTML(arcP, pages);
+  $('#agrid').innerHTML = list.length ? list.slice(start, start + APER).map((it, i) => `
+    <button class="tile" data-i="${start + i}" aria-label="${esc(it.title)} 크게 보기">
       <img src="${esc(thumbOf(it))}" alt="" loading="lazy">
       ${it.type === 'video' ? `<span class="play">${arrow}</span>` : ''}${badgeOf(it)}
       <span class="cap"><b>${esc(it.title)}</b>${meta(it)}</span>
@@ -721,10 +731,24 @@ function route(){
   else if (vw === 'home' && !$('#adm').classList.contains('on')) window.scrollTo(0, 0);
 }
 addEventListener('hashchange', route);
-function moreArc(){ if (arcShown.length > arcN) { arcN += 40; renderArc(); } }
-$('#arcMore').addEventListener('click', e => { if (e.target.closest('#arcMoreB')) moreArc(); });
-const moreObs = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting) && vw !== 'home') moreArc(); }, {rootMargin: '600px'});
-moreObs.observe($('#arcMore'));
+function pagerHTML(p, n){
+  if (n <= 1) return '';
+  const nums = [];
+  const win = innerWidth <= 700 ? 1 : 2;
+  for (let k = 1; k <= n; k++) if (k === 1 || k === n || Math.abs(k - p) <= win) nums.push(k);
+  let out = `<button type="button" class="ar" data-p="${p - 1}" ${p === 1 ? 'disabled' : ''} aria-label="이전 페이지">‹</button>`, last = 0;
+  for (const k of nums) {
+    if (k - last > 1) out += '<span aria-hidden="true">…</span>';
+    out += `<button type="button" data-p="${k}" ${k === p ? 'aria-current="page"' : ''}>${k}</button>`; last = k;
+  }
+  return out + `<button type="button" class="ar" data-p="${p + 1}" ${p === n ? 'disabled' : ''} aria-label="다음 페이지">›</button>`;
+}
+$('#arcPager').addEventListener('click', e => {
+  const b = e.target.closest('button[data-p]'); if (!b || b.disabled) return;
+  arcP = +b.dataset.p; renderArc();
+  const y = $('.atools') ? $('.atools').getBoundingClientRect().top + scrollY - 90 : 0;
+  window.scrollTo({top: Math.max(0, y), behavior: 'smooth'});
+});
 document.addEventListener('click', e => { const a = e.target.closest('.atabs a, .subs a'); if (a) setTimeout(() => a.blur(), 0); });
 $('#arcQ').addEventListener('input', renderArc);
 document.querySelectorAll('.sort button').forEach(b => b.addEventListener('click', () => { sort = b.dataset.sort; renderArc(); }));
