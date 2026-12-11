@@ -59,6 +59,21 @@
   ],
   "items": [
     {
+      "type": "photo",
+      "images": [
+        "img/20261211080353-1.jpg"
+      ],
+      "title": "25-02-25",
+      "url": "https://weverse.io/hearts2hearts/fanpost/0-156288695",
+      "source": "위버스",
+      "date": "2025.02.25",
+      "hashtags": [],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261211080353-thumb.webp"
+    },
+    {
       "type": "video",
       "kind": "youtube",
       "link": "https://youtube.com/shorts/eCoFnUeAo_8?si=RfW8AMfJNzvqtWyp",
