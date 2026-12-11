@@ -217,30 +217,36 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 <style>
 .pwrap{width:min(100% - 2*var(--pad),1120px);margin:0 auto;padding:clamp(36px,6vw,88px) 0 clamp(48px,6vw,96px)}
-.pmain{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:start}
-.pph{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:radial-gradient(closest-side at 50% 62%,var(--glow),var(--card))}
-.pph img{width:100%;height:100%;object-fit:cover;display:block}
-.pph img.cut{object-fit:contain;object-position:50% 100%;padding:8% 4% 0;filter:drop-shadow(0 18px 24px rgb(27 47 102/.18))}
-.pkick{font:700 13px/1 "Inter Tight",sans-serif;letter-spacing:.18em;color:var(--sub);margin:6px 0 14px;display:flex;align-items:center;gap:8px}
-.pkick svg{width:14px;height:14px;fill:var(--lav)}
-.pname{font:800 clamp(56px,9vw,120px)/.85 "Inter Tight",sans-serif;letter-spacing:-.06em;margin:0;color:var(--ink)}
-.pko{font-size:clamp(18px,2vw,24px);font-weight:600;color:var(--sub);margin:14px 0 0}
-.pdl{margin:clamp(26px,3.4vw,40px) 0 0;border-top:1px solid var(--line)}
-.pdl div{display:grid;grid-template-columns:minmax(84px,30%) 1fr;gap:16px;padding:15px 2px;border-bottom:1px solid var(--line)}
-.pdl dt{color:var(--mute);font-size:15px}
-.pdl dd{margin:0;color:var(--ink);font-size:16px;font-weight:600;white-space:pre-line;overflow-wrap:anywhere}
+.pmain{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6.4fr);gap:clamp(28px,4vw,56px);align-items:stretch}
+.pph{position:relative;min-height:clamp(420px,46vw,620px);border-radius:20px;overflow:hidden;background:linear-gradient(170deg,color-mix(in srgb,var(--glow) 70%,var(--bg)),var(--glow))}
+.pph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.pph img.cut{object-fit:contain;object-position:50% 100%;padding:10% 0 0;filter:drop-shadow(0 18px 24px rgb(27 47 102/.16))}
+.pinfo{display:flex;flex-direction:column;justify-content:center;padding:4px 0}
+.pkick{font:700 clamp(14px,1.3vw,18px)/1 "Inter Tight",sans-serif;letter-spacing:.24em;color:var(--sub);margin:0 0 16px;display:flex;align-items:center;gap:10px}
+.pkick svg{width:.95em;height:.95em;fill:var(--lav)}
+.pname{font:italic 900 clamp(64px,9.4vw,138px)/.86 "Inter Tight",sans-serif;letter-spacing:-.07em;margin:0 0 0 -.04em;padding-right:.08em;color:var(--ink)}
+.phead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-top:clamp(14px,1.6vw,22px);padding-bottom:clamp(18px,2.2vw,28px);border-bottom:1px solid color-mix(in srgb,var(--sub) 45%,transparent)}
+.pko{font-size:clamp(24px,2.6vw,36px);font-weight:700;color:var(--sub);margin:0;letter-spacing:-.02em}
+.pteam{font:600 clamp(11px,1vw,14px)/1.2 "Inter Tight",sans-serif;letter-spacing:.32em;color:var(--mute);text-transform:uppercase;text-align:right;padding-bottom:6px}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(20px,3vw,40px);margin-top:clamp(14px,1.6vw,22px);position:relative}
+.pgrid::before{content:"";position:absolute;left:50%;top:14px;bottom:0;width:1px;background:var(--line)}
+.pcol{display:flex;flex-direction:column;margin:0}
+.pcol div{flex:1;display:grid;grid-template-columns:minmax(118px,46%) 1fr;align-items:center;gap:10px;padding:16px 4px;border-bottom:1px solid var(--line);min-height:58px}
+.pcol dt{font:700 clamp(11px,.95vw,13px)/1.3 "Inter Tight",sans-serif;letter-spacing:.2em;white-space:nowrap;color:var(--sub);text-transform:uppercase}
+.pcol dd{margin:0;color:var(--ink);font-size:clamp(16px,1.5vw,20px);font-weight:500;white-space:pre-line;overflow-wrap:anywhere}
+.pcol dd.no{color:var(--mute)}
+.pmotto{margin-top:clamp(26px,3vw,40px);background:color-mix(in srgb,var(--glow) 75%,var(--bg));border-radius:4px;padding:clamp(20px,2.4vw,28px) clamp(22px,3vw,36px) clamp(24px,3vw,34px)}
+.pmotto b{display:block;font:700 clamp(12px,1.1vw,15px)/1 "Inter Tight",sans-serif;letter-spacing:.26em;color:var(--sub)}
+.pmotto p{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px;margin:12px 0 0;padding:0 clamp(0px,6%,90px)}
+.pmotto q{quotes:none;text-align:center;font-size:clamp(17px,1.7vw,22px);font-weight:600;color:var(--ink);line-height:1.5;white-space:pre-line}
+.pmotto q.no{color:var(--sub)}
+.pmotto i{font:italic 900 clamp(36px,3.6vw,52px)/1 Georgia,"Times New Roman",serif;color:var(--lav);font-style:normal;align-self:start}
 .pbio{margin:clamp(22px,3vw,32px) 0 0;font-size:16px;line-height:1.8;color:var(--ink);white-space:pre-line}
-.plinks{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.plinks{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .plinks a{font:700 14px/1 "Inter Tight",Pretendard,sans-serif;color:var(--ink);border:1.5px solid var(--ink);border-radius:99px;padding:12px 18px}
 .plinks a:hover{background:var(--ink);color:var(--bg)}
-.pempty{margin-top:28px;color:var(--mute);font-size:15px;border:1.5px dashed var(--line);border-radius:14px;padding:22px}
-.precent{margin-top:clamp(48px,7vw,96px)}
-.precent .rh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:18px}
-.precent h3{font:800 clamp(24px,3vw,34px)/1 "Inter Tight",sans-serif;letter-spacing:-.03em;margin:0}
-.precent .rh a{font-size:14px;color:var(--mute)}.precent .rh a:hover{color:var(--ink)}
-.prow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.2vw,16px)}
-@media(max-width:800px){.pmain{grid-template-columns:1fr}.pph{max-width:460px;width:100%;margin:0 auto}}
-@media(max-width:700px){.prow{grid-template-columns:repeat(2,minmax(0,1fr))}.pname{text-align:left}}
+@media(max-width:900px){.pmain{grid-template-columns:1fr}.pph{min-height:0;aspect-ratio:4/4.4;max-width:520px;width:100%;margin:0 auto}}
+@media(max-width:560px){.pgrid{grid-template-columns:1fr}.pgrid::before{display:none}.phead{flex-direction:column;align-items:flex-start;gap:8px}.pteam{text-align:left;padding:0}.pmotto p{padding:0}.pcol div{flex:none}}
 .pedit .prow2{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr) auto;gap:8px;margin-bottom:8px}
 .pedit .prow2 input{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
 .pedit textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:110px;width:100%;resize:vertical}
@@ -249,7 +255,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .aqnav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
 .aqnav button{font-size:14px;font-weight:700;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:10px 16px;min-height:42px}
 .aqnav button:hover{background:var(--card)}
-.pedbtn{display:inline-flex;align-items:center;gap:6px;margin-top:18px;font-size:14px;font-weight:700;color:var(--bg);background:var(--ink);border-radius:99px;padding:11px 18px;min-height:42px}
 #profBox>summary{font-size:17px}
 .pedit .sub2{font-size:14px;font-weight:700;margin:18px 0 8px}
 </style>
@@ -494,18 +499,21 @@ details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
 
       <details class="set box pedit" id="profBox">
         <summary>프로필 편집</summary>
-        <p class="hint">PROFILE 페이지에 나오는 내용이에요. 비워둔 항목은 페이지에 안 보여요.</p>
+        <p class="hint">PROFILE 페이지에 나오는 내용이에요. 정보 항목은 내용을 비우면 — 로 보이고, 항목 자체를 ✕로 빼면 페이지에서도 빠져요. 반씩 나눠 왼쪽·오른쪽 칸에 들어가요.</p>
         <div class="ppv"><img id="pfPrev" alt=""><div style="display:grid;gap:8px">
           <label class="btn ghost" style="cursor:pointer;display:inline-flex;align-items:center">프로필 사진 고르기<input type="file" id="pfFile" accept="image/*" hidden></label>
           <button type="button" class="btn ghost" id="pfReset">메인 사진으로 되돌리기</button></div></div>
         <div class="row">
           <label class="fld">영문 이름 (크게)<input id="pfEn" maxlength="24" placeholder="JUUN"></label>
-          <label class="fld">한글 이름<input id="pfKo" maxlength="40" placeholder="주은"></label>
+          <label class="fld">한글 이름<input id="pfKo" maxlength="40" placeholder="김주은"></label>
+          <label class="fld">소속 (이름 오른쪽 작은 글씨)<input id="pfTeam" maxlength="40" placeholder="HEARTS2HEARTS"></label>
         </div>
         <p class="sub2">정보 항목 <small style="font-weight:400;color:var(--mute)">(왼쪽 항목 이름 · 오른쪽 내용)</small></p>
         <div id="pfRows"></div>
         <button type="button" class="btn ghost" id="pfAddRow">+ 항목 추가</button>
-        <p class="sub2">소개</p>
+        <p class="sub2">MOTTO <small style="font-weight:400;color:var(--mute)">(따옴표 상자 안에 들어가는 한 마디)</small></p>
+        <textarea id="pfMotto" maxlength="200" style="min-height:64px" placeholder="비우면 — 로 보여요"></textarea>
+        <p class="sub2">소개 <small style="font-weight:400;color:var(--mute)">(선택 · 비우면 안 보여요)</small></p>
         <textarea id="pfBio" maxlength="1500" placeholder="자유롭게 적어주세요"></textarea>
         <p class="sub2">링크 <small style="font-weight:400;color:var(--mute)">(인스타, 위버스 등)</small></p>
         <div id="pfLinks"></div>
@@ -644,10 +652,11 @@ const store = {get(k){try{return localStorage.getItem(k)}catch(e){return null}},
 const local = {};                       // 방금 올린 파일: 사이트 반영 전까지 미리보기
 const view = p => local[p] || p;
 
-const PROF0 = {photo:'', en:'JUUN', ko:'주은', rows:['이름','생일','소속','포지션','MBTI','키'].map(k => ({k, v:''})), bio:'', links:[]};
+const PROF0 = {photo:'', en:'JUUN', ko:'김주은', team:'HEARTS2HEARTS', motto:'', bio:'', links:[],
+  rows:[['BIRTH','2008.12.03'],['FROM','대한민국'],['BLOOD TYPE',''],['MBTI',''],['ZODIAC','사수자리'],['CHARACTER','쭈일리언'],['NICKNAMES','쭈니, 백구']].map(([k, v]) => ({k, v}))};
 function normProf(p){
   p = p && typeof p === 'object' ? p : {};
-  return {photo: typeof p.photo === 'string' ? p.photo : '', en: p.en ?? PROF0.en, ko: p.ko ?? PROF0.ko,
+  return {photo: typeof p.photo === 'string' ? p.photo : '', en: p.en ?? PROF0.en, ko: p.ko ?? PROF0.ko, team: String(p.team ?? PROF0.team), motto: String(p.motto ?? ''),
     rows: Array.isArray(p.rows) ? p.rows.map(r => ({k: String(r.k || ''), v: String(r.v || '')})) : PROF0.rows.map(r => ({...r})),
     bio: String(p.bio || ''), links: Array.isArray(p.links) ? p.links.map(l => ({k: String(l.k || ''), u: String(l.u || '')})) : []};
 }
@@ -841,27 +850,25 @@ const star = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.6 7.4
 function renderProf(){
   if (vw !== 'profile') return;
   const P = DATA.profile || normProf(null);
-  const rows = P.rows.filter(r => r.k.trim() && r.v.trim());
+  const rows = P.rows.filter(r => r.k.trim());
   const links = P.links.map(l => ({k: l.k.trim() || '링크', u: okUrl(l.u.trim())})).filter(l => l.u);
-  profRecent = DATA.items.filter(it => it.type === 'photo').slice(0, 4);
   const img = P.photo ? `<img src="${esc(view(P.photo))}" alt="${esc(P.ko || P.en)} 프로필 사진">`
                       : `<img class="cut" src="img/cutout.webp" alt="${esc(P.ko || P.en)}">`;
+  const half = Math.ceil(rows.length / 2);
+  const col = list => `<dl class="pcol">${list.map(r => `<div><dt>${esc(r.k)}</dt><dd${r.v.trim() ? '' : ' class="no"'}>${r.v.trim() ? esc(r.v.trim()) : '—'}</dd></div>`).join('')}</dl>`;
   $('#profBody').innerHTML = `
     <div class="pmain">
       <div class="pph">${img}</div>
       <div class="pinfo">
         <p class="pkick">${star}PROFILE</p>
         <h2 class="pname">${esc(P.en || 'JUUN')}</h2>
-        ${P.ko ? `<p class="pko">${esc(P.ko)}</p>` : ''}
-        ${rows.length ? `<dl class="pdl">${rows.map(r => `<div><dt>${esc(r.k)}</dt><dd>${esc(r.v)}</dd></div>`).join('')}</dl>` : ''}
+        <div class="phead"><p class="pko">${esc(P.ko)}</p>${P.team ? `<span class="pteam">${esc(P.team)}</span>` : ''}</div>
+        ${rows.length ? `<div class="pgrid">${col(rows.slice(0, half))}${col(rows.slice(half))}</div>` : ''}
+        <div class="pmotto"><b>MOTTO</b><p><i aria-hidden="true">“</i><q${P.motto.trim() ? '' : ' class="no"'}>${P.motto.trim() ? esc(P.motto.trim()) : '—'}</q><i aria-hidden="true">”</i></p></div>
         ${P.bio.trim() ? `<p class="pbio">${esc(P.bio.trim())}</p>` : ''}
         ${links.length ? `<div class="plinks">${links.map(l => `<a href="${esc(l.u)}" target="_blank" rel="noopener">${esc(l.k)} ↗</a>`).join('')}</div>` : ''}
-        ${!rows.length && !P.bio.trim() ? '<p class="pempty">프로필을 준비하고 있어요.</p>' : ''}
-        ${isAdm() ? '<button type="button" class="pedbtn" id="pedBtn">✎ 프로필 수정 (관리자)</button>' : ''}
       </div>
-    </div>
-    ${profRecent.length ? `<div class="precent"><div class="rh"><h3>RECENT PHOTOS</h3><a href="#photo">전체 보기 →</a></div>
-      <div class="prow">${profRecent.map((it, i) => `<button class="tile" data-i="${i}" aria-label="${esc(it.title)} 크게 보기"><img src="${esc(thumbOf(it))}" alt="" loading="lazy">${badgeOf(it)}</button>`).join('')}</div></div>` : ''}`;
+    </div>`;
 }
 function isAdm(){ try { return !!sessionStorage.getItem('juun-admin'); } catch(_) { return false; } }
 let goProf = false;
@@ -872,10 +879,8 @@ function goAdm(id){
   el.scrollIntoView({behavior:'smooth', block:'start'});
 }
 document.addEventListener('click', e => {
-  if (e.target.closest('#pedBtn')) return goAdm('profBox');
   const q = e.target.closest('.aqnav [data-go]'); if (q) goAdm(q.dataset.go);
 });
-$('#profBody').addEventListener('click', e => { const c = e.target.closest('.tile'); if (c) open(+c.dataset.i, profRecent); });
 route();
 $('#lbX').addEventListener('click', close);
 $('#lbP').addEventListener('click', () => step(-1));
@@ -1351,7 +1356,7 @@ function pfDraw(rows, links){
 }
 function pfLoad(){
   const P = DATA.profile; pfFileBlob = null; pfPhoto = P.photo;
-  $('#pfEn').value = P.en; $('#pfKo').value = P.ko; $('#pfBio').value = P.bio;
+  $('#pfEn').value = P.en; $('#pfKo').value = P.ko; $('#pfTeam').value = P.team; $('#pfMotto').value = P.motto; $('#pfBio').value = P.bio;
   $('#pfPrev').src = P.photo ? view(P.photo) : 'img/cutout.webp';
   pfDraw(P.rows, P.links);
 }
@@ -1370,8 +1375,8 @@ $('#pfFile').addEventListener('change', async e => {
 $('#pfReset').addEventListener('click', () => { pfFileBlob = null; pfPhoto = ''; $('#pfPrev').src = 'img/cutout.webp'; say('#pfMsg', '메인 사진을 쓰도록 바꿨어요. "프로필 저장"을 눌러주세요.'); });
 $('#pfSave').addEventListener('click', async () => {
   const before = JSON.stringify(DATA.profile), old = DATA.profile.photo, c = pfRead();
-  const next = {photo: pfPhoto, en: $('#pfEn').value.trim(), ko: $('#pfKo').value.trim(), bio: $('#pfBio').value.replace(/\s+$/, ''),
-    rows: c.rows.map(r => ({k: r.k.trim(), v: r.v.trim()})).filter(r => r.k || r.v),
+  const next = {photo: pfPhoto, en: $('#pfEn').value.trim(), ko: $('#pfKo').value.trim(), team: $('#pfTeam').value.trim(), motto: $('#pfMotto').value.trim(), bio: $('#pfBio').value.replace(/\s+$/, ''),
+    rows: c.rows.map(r => ({k: r.k.trim(), v: r.v.trim()})).filter(r => r.k),
     links: c.links.map(l => ({k: l.k.trim(), u: l.u.trim()})).filter(l => l.k || l.u)};
   const bad = next.links.find(l => l.u && !okUrl(l.u)); if (bad) return say('#pfMsg', `링크 주소가 이상해요: ${bad.u} (https:// 로 시작해야 해요)`, 'err');
   next.links.forEach(l => l.u = okUrl(l.u));
