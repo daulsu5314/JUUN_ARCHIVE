@@ -232,21 +232,19 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .pgrid::before{content:"";position:absolute;left:50%;top:14px;bottom:0;width:1px;background:var(--line)}
 .pcol{display:flex;flex-direction:column;margin:0}
 .pcol div{flex:1;display:grid;grid-template-columns:minmax(118px,46%) 1fr;align-items:center;gap:10px;padding:16px 4px;border-bottom:1px solid var(--line);min-height:58px}
-.pcol dt{font:700 clamp(11px,.95vw,13px)/1.3 "Inter Tight",sans-serif;letter-spacing:.2em;white-space:nowrap;color:var(--sub);text-transform:uppercase}
+.pcol dt{font:700 clamp(12px,1vw,14px)/1.3 "Inter Tight",sans-serif;letter-spacing:.2em;white-space:nowrap;color:var(--sub);text-transform:uppercase}
 .pcol dd{margin:0;color:var(--ink);font-size:clamp(16px,1.5vw,20px);font-weight:500;white-space:pre-line;overflow-wrap:anywhere}
 .pcol dd.no{color:var(--mute)}
-.pmotto{margin-top:clamp(26px,3vw,40px);background:color-mix(in srgb,var(--glow) 75%,var(--bg));border-radius:4px;padding:clamp(20px,2.4vw,28px) clamp(22px,3vw,36px) clamp(24px,3vw,34px)}
-.pmotto b{display:block;font:700 clamp(12px,1.1vw,15px)/1 "Inter Tight",sans-serif;letter-spacing:.26em;color:var(--sub)}
-.pmotto p{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px;margin:12px 0 0;padding:0 clamp(0px,6%,90px)}
-.pmotto q{quotes:none;text-align:center;font-size:clamp(17px,1.7vw,22px);font-weight:600;color:var(--ink);line-height:1.5;white-space:pre-line}
-.pmotto q.no{color:var(--sub)}
-.pmotto i{font:italic 900 clamp(36px,3.6vw,52px)/1 Georgia,"Times New Roman",serif;color:var(--lav);font-style:normal;align-self:start}
-.pbio{margin:clamp(22px,3vw,32px) 0 0;font-size:16px;line-height:1.8;color:var(--ink);white-space:pre-line}
+.pmotto{display:grid;grid-template-columns:minmax(118px,22%) 1fr;align-items:center;gap:0;margin-top:clamp(36px,4.4vw,60px);padding:clamp(22px,2.6vw,34px) 4px;border-top:1px solid color-mix(in srgb,var(--sub) 45%,transparent);border-bottom:1px solid color-mix(in srgb,var(--sub) 45%,transparent)}
+.pmotto b{font:700 clamp(12px,1.1vw,15px)/1 "Inter Tight",sans-serif;letter-spacing:.26em;color:var(--sub)}
+.pmotto p{margin:0;padding-left:clamp(20px,3.4vw,52px);border-left:1px solid var(--line);font-size:clamp(18px,1.9vw,26px);font-weight:600;color:var(--ink);line-height:1.5;white-space:pre-line;min-height:1.6em;display:flex;align-items:center}
+.pmotto p.no{color:var(--mute)}
+.pbio{margin:clamp(26px,3.4vw,44px) 0 0;font-size:clamp(14px,1.2vw,16px);line-height:1.8;color:var(--ink);white-space:pre-line}
 .plinks{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .plinks a{font:700 14px/1 "Inter Tight",Pretendard,sans-serif;color:var(--ink);border:1.5px solid var(--ink);border-radius:99px;padding:12px 18px}
 .plinks a:hover{background:var(--ink);color:var(--bg)}
 @media(max-width:900px){.pmain{grid-template-columns:1fr}.pph{min-height:0;aspect-ratio:4/4.4;max-width:520px;width:100%;margin:0 auto}}
-@media(max-width:560px){.pgrid{grid-template-columns:1fr}.pgrid::before{display:none}.phead{flex-direction:column;align-items:flex-start;gap:8px}.pteam{text-align:left;padding:0}.pmotto p{padding:0}.pcol div{flex:none}}
+@media(max-width:560px){.pgrid{grid-template-columns:1fr}.pgrid::before{display:none}.phead{flex-direction:column;align-items:flex-start;gap:8px}.pteam{text-align:left;padding:0}.pmotto{grid-template-columns:auto 1fr;gap:0}.pmotto b{padding-right:16px}.pmotto p{padding-left:16px}.pcol div{flex:none}}
 .pedit .prow2{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr) auto;gap:8px;margin-bottom:8px}
 .pedit .prow2 input{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
 .pedit textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:110px;width:100%;resize:vertical}
@@ -505,15 +503,15 @@ details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
           <button type="button" class="btn ghost" id="pfReset">메인 사진으로 되돌리기</button></div></div>
         <div class="row">
           <label class="fld">영문 이름 (크게)<input id="pfEn" maxlength="24" placeholder="JUUN"></label>
-          <label class="fld">한글 이름<input id="pfKo" maxlength="40" placeholder="김주은"></label>
+          <label class="fld">한글 이름<input id="pfKo" maxlength="40" placeholder="주은"></label>
           <label class="fld">소속 (이름 오른쪽 작은 글씨)<input id="pfTeam" maxlength="40" placeholder="HEARTS2HEARTS"></label>
         </div>
         <p class="sub2">정보 항목 <small style="font-weight:400;color:var(--mute)">(왼쪽 항목 이름 · 오른쪽 내용)</small></p>
         <div id="pfRows"></div>
         <button type="button" class="btn ghost" id="pfAddRow">+ 항목 추가</button>
-        <p class="sub2">MOTTO <small style="font-weight:400;color:var(--mute)">(따옴표 상자 안에 들어가는 한 마디)</small></p>
+        <p class="sub2">MOTTO <small style="font-weight:400;color:var(--mute)">(MOTTO 줄에 들어가는 한 마디)</small></p>
         <textarea id="pfMotto" maxlength="200" style="min-height:64px" placeholder="비우면 — 로 보여요"></textarea>
-        <p class="sub2">소개 <small style="font-weight:400;color:var(--mute)">(선택 · 비우면 안 보여요)</small></p>
+        <p class="sub2">맨 아래 한 줄 <small style="font-weight:400;color:var(--mute)">(MOTTO 밑에 작게 · 비우면 안 보여요)</small></p>
         <textarea id="pfBio" maxlength="1500" placeholder="자유롭게 적어주세요"></textarea>
         <p class="sub2">링크 <small style="font-weight:400;color:var(--mute)">(인스타, 위버스 등)</small></p>
         <div id="pfLinks"></div>
@@ -652,10 +650,10 @@ const store = {get(k){try{return localStorage.getItem(k)}catch(e){return null}},
 const local = {};                       // 방금 올린 파일: 사이트 반영 전까지 미리보기
 const view = p => local[p] || p;
 
-const PROF0 = {photo:'', en:'JUUN', ko:'김주은', team:'HEARTS2HEARTS', motto:'', bio:'', links:[],
-  rows:[['BIRTH','2008.12.03'],['FROM','대한민국'],['BLOOD TYPE',''],['MBTI',''],['ZODIAC','사수자리'],['CHARACTER','쭈일리언'],['NICKNAMES','쭈니, 백구']].map(([k, v]) => ({k, v}))};
+const PROF0 = {photo:'', en:'JUUN', ko:'주은', team:'HEARTS2HEARTS', motto:'노력은 배신하지 않는다.', bio:'주은이 제꺼니까 넘보지마세요 (개발자)', links:[],
+  rows:[['이름','김주은 (金主恩, Kim Jueun)'],['생일','2008.12.03'],['포지션','메인댄서'],['MBTI','ISFP'],['키','166cm'],['혈액형','A']].map(([k, v]) => ({k, v}))};
 function normProf(p){
-  p = p && typeof p === 'object' ? p : {};
+  if (!p || typeof p !== 'object') return JSON.parse(JSON.stringify(PROF0));
   return {photo: typeof p.photo === 'string' ? p.photo : '', en: p.en ?? PROF0.en, ko: p.ko ?? PROF0.ko, team: String(p.team ?? PROF0.team), motto: String(p.motto ?? ''),
     rows: Array.isArray(p.rows) ? p.rows.map(r => ({k: String(r.k || ''), v: String(r.v || '')})) : PROF0.rows.map(r => ({...r})),
     bio: String(p.bio || ''), links: Array.isArray(p.links) ? p.links.map(l => ({k: String(l.k || ''), u: String(l.u || '')})) : []};
@@ -864,7 +862,7 @@ function renderProf(){
         <h2 class="pname">${esc(P.en || 'JUUN')}</h2>
         <div class="phead"><p class="pko">${esc(P.ko)}</p>${P.team ? `<span class="pteam">${esc(P.team)}</span>` : ''}</div>
         ${rows.length ? `<div class="pgrid">${col(rows.slice(0, half))}${col(rows.slice(half))}</div>` : ''}
-        <div class="pmotto"><b>MOTTO</b><p><i aria-hidden="true">“</i><q${P.motto.trim() ? '' : ' class="no"'}>${P.motto.trim() ? esc(P.motto.trim()) : '—'}</q><i aria-hidden="true">”</i></p></div>
+        <div class="pmotto"><b>MOTTO</b><p${P.motto.trim() ? '' : ' class="no"'}>${P.motto.trim() ? esc(P.motto.trim()) : '—'}</p></div>
         ${P.bio.trim() ? `<p class="pbio">${esc(P.bio.trim())}</p>` : ''}
         ${links.length ? `<div class="plinks">${links.map(l => `<a href="${esc(l.u)}" target="_blank" rel="noopener">${esc(l.k)} ↗</a>`).join('')}</div>` : ''}
       </div>
