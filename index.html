@@ -54,6 +54,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .word{position:absolute;left:50%;translate:-50% 0;width:max-content;top:12cqh;z-index:1;margin:0;text-align:center;font:800 min(40cqw,58cqh)/.8 "Inter Tight",sans-serif;letter-spacing:-.065em;white-space:nowrap;color:var(--ink);user-select:none}
 .glow{position:absolute;left:50%;bottom:6cqh;width:min(70cqw,90cqh);aspect-ratio:1.3;translate:-50% 0;border-radius:50%;background:radial-gradient(closest-side,var(--glow),transparent);z-index:0}
 .stage{position:absolute;left:50%;bottom:2cqh;z-index:3;height:min(76cqh,60cqw);aspect-ratio:959/846;translate:-48% 0;animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.figlink{position:absolute;inset:0;z-index:1;display:block;cursor:pointer}.figlink:hover .fig{scale:1.015}
+.fig{transition:scale .4s cubic-bezier(.2,.7,.2,1)}
 .fig{position:absolute;inset:0;width:100%;height:100%;z-index:1;filter:drop-shadow(0 18px 24px rgb(27 47 102/.18))}
 @keyframes rise{from{opacity:0;transform:translateY(24px)}}
 .orb{position:absolute;left:-14%;width:124%;top:47%;translate:0 -50%;rotate:-5deg;pointer-events:none;overflow:visible}
@@ -71,7 +73,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
  .glow{bottom:16cqh}
  .go{bottom:7cqh;font-size:clamp(19px,5.4cqw,26px)}
  .nav a{font-size:12.5px}
+ .nav{gap:12px}
 }
+@media(max-width:380px){.nav{gap:9px}.nav a{font-size:11.5px}}
 </style>
 <header class="hero" id="top"><div class="hin" id="hin">
   <div class="top">
@@ -79,6 +83,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     <nav class="nav en" id="homeNav" aria-label="메뉴">
       <a href="#photo">PHOTO</a>
       <a href="#video">VIDEO</a>
+      <a href="#profile">PROFILE</a>
       <button type="button" class="thm" aria-label="화면 모드" title="화면 모드"><span class="thi" aria-hidden="true"></span><span class="thl"></span></button>
     </nav>
   </div>
@@ -86,7 +91,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   <div class="glow" aria-hidden="true"></div>
   <div class="stage">
     <svg class="orb back" viewBox="0 0 600 160" aria-hidden="true"><ellipse cx="300" cy="80" rx="296" ry="64"/></svg>
-    <img class="fig" src="img/cutout.webp" alt="아이스크림을 들고 쪼그려 앉아 웃고 있는 주은">
+    <a class="figlink" href="#profile" aria-label="주은 프로필 보기"><img class="fig" src="img/cutout.webp" alt="아이스크림을 들고 쪼그려 앉아 웃고 있는 주은"></a>
     <svg class="orb front" viewBox="0 0 600 160" aria-hidden="true">
       <defs><clipPath id="lower"><rect x="-10" y="80" width="620" height="90"/></clipPath></defs>
       <ellipse cx="300" cy="80" rx="296" ry="64" clip-path="url(#lower)"/>
@@ -136,6 +141,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 <style>
 [data-view=arc] .hero,[data-view=arc] #updates{display:none}
 [data-view=home] #arc{display:none}
+[data-view=prof] .hero,[data-view=prof] #updates,[data-view=prof] #arc .awrap{display:none}
+[data-view=home] #prof,[data-view=arc] #prof{display:none}
 .abar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .ain{width:min(100% - 2*var(--pad),var(--max));margin:0 auto;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;min-height:76px}
 .atabs{display:flex;gap:6px}
@@ -186,7 +193,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   <div class="abar"><div class="ain">
     <a class="logo" href="#" aria-label="JUUN 처음으로">JUUN.</a>
     <nav class="atabs" aria-label="분류">
-      <a href="#photo" data-t="photo">PHOTO</a><a href="#video" data-t="video">VIDEO</a>
+      <a href="#photo" data-t="photo">PHOTO</a><a href="#video" data-t="video">VIDEO</a><a href="#profile" data-pf>PROFILE</a>
     </nav>
     <div class="aright"><a class="back" href="#">← 메인</a><button type="button" class="thm" aria-label="화면 모드" title="화면 모드"><span class="thi" aria-hidden="true"></span><span class="thl"></span></button></div>
   </div></div>
@@ -206,6 +213,43 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     <div class="agrid" id="agrid"></div>
     <nav class="apager" id="arcPager" aria-label="페이지"></nav>
   </div>
+</section>
+
+<style>
+.pwrap{width:min(100% - 2*var(--pad),1120px);margin:0 auto;padding:clamp(36px,6vw,88px) 0 clamp(48px,6vw,96px)}
+.pmain{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:start}
+.pph{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:radial-gradient(closest-side at 50% 62%,var(--glow),var(--card))}
+.pph img{width:100%;height:100%;object-fit:cover;display:block}
+.pph img.cut{object-fit:contain;object-position:50% 100%;padding:8% 4% 0;filter:drop-shadow(0 18px 24px rgb(27 47 102/.18))}
+.pkick{font:700 13px/1 "Inter Tight",sans-serif;letter-spacing:.18em;color:var(--sub);margin:6px 0 14px;display:flex;align-items:center;gap:8px}
+.pkick svg{width:14px;height:14px;fill:var(--lav)}
+.pname{font:800 clamp(56px,9vw,120px)/.85 "Inter Tight",sans-serif;letter-spacing:-.06em;margin:0;color:var(--ink)}
+.pko{font-size:clamp(18px,2vw,24px);font-weight:600;color:var(--sub);margin:14px 0 0}
+.pdl{margin:clamp(26px,3.4vw,40px) 0 0;border-top:1px solid var(--line)}
+.pdl div{display:grid;grid-template-columns:minmax(84px,30%) 1fr;gap:16px;padding:15px 2px;border-bottom:1px solid var(--line)}
+.pdl dt{color:var(--mute);font-size:15px}
+.pdl dd{margin:0;color:var(--ink);font-size:16px;font-weight:600;white-space:pre-line;overflow-wrap:anywhere}
+.pbio{margin:clamp(22px,3vw,32px) 0 0;font-size:16px;line-height:1.8;color:var(--ink);white-space:pre-line}
+.plinks{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.plinks a{font:700 14px/1 "Inter Tight",Pretendard,sans-serif;color:var(--ink);border:1.5px solid var(--ink);border-radius:99px;padding:12px 18px}
+.plinks a:hover{background:var(--ink);color:var(--bg)}
+.pempty{margin-top:28px;color:var(--mute);font-size:15px;border:1.5px dashed var(--line);border-radius:14px;padding:22px}
+.precent{margin-top:clamp(48px,7vw,96px)}
+.precent .rh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:18px}
+.precent h3{font:800 clamp(24px,3vw,34px)/1 "Inter Tight",sans-serif;letter-spacing:-.03em;margin:0}
+.precent .rh a{font-size:14px;color:var(--mute)}.precent .rh a:hover{color:var(--ink)}
+.prow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.2vw,16px)}
+@media(max-width:800px){.pmain{grid-template-columns:1fr}.pph{max-width:460px;width:100%;margin:0 auto}}
+@media(max-width:700px){.prow{grid-template-columns:repeat(2,minmax(0,1fr))}.pname{text-align:left}}
+.pedit .prow2{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr) auto;gap:8px;margin-bottom:8px}
+.pedit .prow2 input{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.pedit textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:110px;width:100%;resize:vertical}
+.pedit .ppv{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.pedit .ppv img{width:84px;height:105px;object-fit:cover;border-radius:10px;background:var(--card)}
+.pedit .sub2{font-size:14px;font-weight:700;margin:18px 0 8px}
+</style>
+<section id="prof" aria-label="프로필">
+  <div class="pwrap" id="profBody"></div>
 </section>
 
 <style>
@@ -442,6 +486,28 @@ details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
         <p class="msg" id="upMsg"></p>
       </form>
 
+      <details class="set box pedit" id="profBox">
+        <summary>프로필 편집</summary>
+        <p class="hint">PROFILE 페이지에 나오는 내용이에요. 비워둔 항목은 페이지에 안 보여요.</p>
+        <div class="ppv"><img id="pfPrev" alt=""><div style="display:grid;gap:8px">
+          <label class="btn ghost" style="cursor:pointer;display:inline-flex;align-items:center">프로필 사진 고르기<input type="file" id="pfFile" accept="image/*" hidden></label>
+          <button type="button" class="btn ghost" id="pfReset">메인 사진으로 되돌리기</button></div></div>
+        <div class="row">
+          <label class="fld">영문 이름 (크게)<input id="pfEn" maxlength="24" placeholder="JUUN"></label>
+          <label class="fld">한글 이름<input id="pfKo" maxlength="40" placeholder="주은"></label>
+        </div>
+        <p class="sub2">정보 항목 <small style="font-weight:400;color:var(--mute)">(왼쪽 항목 이름 · 오른쪽 내용)</small></p>
+        <div id="pfRows"></div>
+        <button type="button" class="btn ghost" id="pfAddRow">+ 항목 추가</button>
+        <p class="sub2">소개</p>
+        <textarea id="pfBio" maxlength="1500" placeholder="자유롭게 적어주세요"></textarea>
+        <p class="sub2">링크 <small style="font-weight:400;color:var(--mute)">(인스타, 위버스 등)</small></p>
+        <div id="pfLinks"></div>
+        <button type="button" class="btn ghost" id="pfAddLink">+ 링크 추가</button>
+        <div style="margin-top:18px"><button type="button" class="btn" id="pfSave">프로필 저장</button></div>
+        <p class="msg" id="pfMsg"></p>
+      </details>
+
       <details class="set box" id="presetBox">
         <summary>해시태그·출처 목록 관리</summary>
         <p class="hint">올리기 화면에서 고를 수 있는 목록이에요. 올리면서 "+ 추가"로 바로 늘릴 수도 있어요. 빼도 이미 붙은 게시물에는 그대로 남아요.</p>
@@ -572,7 +638,14 @@ const store = {get(k){try{return localStorage.getItem(k)}catch(e){return null}},
 const local = {};                       // 방금 올린 파일: 사이트 반영 전까지 미리보기
 const view = p => local[p] || p;
 
-let DATA = JSON.parse(JSON.stringify(SAMPLE));
+const PROF0 = {photo:'', en:'JUUN', ko:'주은', rows:['이름','생일','소속','포지션','MBTI','키'].map(k => ({k, v:''})), bio:'', links:[]};
+function normProf(p){
+  p = p && typeof p === 'object' ? p : {};
+  return {photo: typeof p.photo === 'string' ? p.photo : '', en: p.en ?? PROF0.en, ko: p.ko ?? PROF0.ko,
+    rows: Array.isArray(p.rows) ? p.rows.map(r => ({k: String(r.k || ''), v: String(r.v || '')})) : PROF0.rows.map(r => ({...r})),
+    bio: String(p.bio || ''), links: Array.isArray(p.links) ? p.links.map(l => ({k: String(l.k || ''), u: String(l.u || '')})) : []};
+}
+let DATA = JSON.parse(JSON.stringify(SAMPLE)); DATA.profile = normProf(null);
 let f = 'all', tag = '', shown = [], cur = 0, lbList = [], arcShown = [], sort = 'new', vw = 'home';
 try { const s = JSON.parse(store.get('juun-filter') || '{}'); f = s.f || 'all'; } catch(e) {}
 
@@ -687,7 +760,7 @@ const PAGES = {photo:['PHOTO','사진'], video:['VIDEO','영상']};
 let sub = '';
 const APER = 36; let arcP = 1, arcKey = '';
 function renderArc(){
-  if (vw === 'home') return;
+  if (!PAGES[vw]) return;
   if (sub && !DATA.cats.some(c => c.id === sub)) sub = '';
   const q = $('#arcQ').value.trim().toLowerCase();
   let list = DATA.items.filter(it => it.type === vw && (!sub || (it.tags || []).includes(sub)));
@@ -700,7 +773,7 @@ function renderArc(){
   $('#arcS').textContent = `${PAGES[vw][1]}${sub ? ' · ' + catName(sub) : ''} · ${list.length}개`;
   $('#subs').innerHTML = [...DATA.cats, {id:'', name:'ALL'}].map(c =>
     `<a href="#${vw}${c.id ? '-' + esc(c.id) : ''}" aria-current="${c.id === sub}">${esc(c.name)}</a>`).join('');
-  document.querySelectorAll('.atabs a').forEach(a => {
+  document.querySelectorAll('.atabs a[data-t]').forEach(a => {
     a.href = '#' + a.dataset.t + (sub ? '-' + sub : '');
     a.setAttribute('aria-current', a.dataset.t === vw ? 'page' : 'false');
   });
@@ -716,13 +789,15 @@ function renderArc(){
 }
 function route(){
   const [h, s2 = ''] = location.hash.slice(1).split(/-(.+)/);
-  const next = PAGES[h] ? h : 'home';
+  const next = h === 'profile' ? 'profile' : PAGES[h] ? h : 'home';
   if (next !== vw) $('#arcQ').value = '';
   if (pendingQ) { $('#arcQ').value = pendingQ; pendingQ = ''; }
   const moved = next !== vw || s2 !== sub;
   vw = next; sub = s2;
-  document.body.dataset.view = vw === 'home' ? 'home' : 'arc';
-  if (vw !== 'home') {
+  document.body.dataset.view = vw === 'home' ? 'home' : vw === 'profile' ? 'prof' : 'arc';
+  document.querySelectorAll('.atabs a[data-pf]').forEach(a => a.setAttribute('aria-current', vw === 'profile' ? 'page' : 'false'));
+  if (vw === 'profile') { document.title = 'PROFILE · JUUN GALLERY'; renderProf(); document.querySelectorAll('.atabs a[data-t]').forEach(a => { a.href = '#' + a.dataset.t; a.setAttribute('aria-current', 'false'); }); }
+  else if (vw !== 'home') {
     $('#arcT').textContent = PAGES[vw][0];
     document.title = `${PAGES[vw][0]} · JUUN GALLERY`;
     renderArc();
@@ -753,6 +828,35 @@ document.addEventListener('click', e => { const a = e.target.closest('.atabs a, 
 $('#arcQ').addEventListener('input', renderArc);
 document.querySelectorAll('.sort button').forEach(b => b.addEventListener('click', () => { sort = b.dataset.sort; renderArc(); }));
 $('#agrid').addEventListener('click', e => { const c = e.target.closest('.tile'); if (c) open(+c.dataset.i, arcShown); });
+
+/* ───────── PROFILE ───────── */
+let profRecent = [];
+const star = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.6 7.4L20 10l-7.4 2.6L10 20l-2.6-7.4L0 10l7.4-2.6z"/></svg>';
+function renderProf(){
+  if (vw !== 'profile') return;
+  const P = DATA.profile || normProf(null);
+  const rows = P.rows.filter(r => r.k.trim() && r.v.trim());
+  const links = P.links.map(l => ({k: l.k.trim() || '링크', u: okUrl(l.u.trim())})).filter(l => l.u);
+  profRecent = DATA.items.filter(it => it.type === 'photo').slice(0, 4);
+  const img = P.photo ? `<img src="${esc(view(P.photo))}" alt="${esc(P.ko || P.en)} 프로필 사진">`
+                      : `<img class="cut" src="img/cutout.webp" alt="${esc(P.ko || P.en)}">`;
+  $('#profBody').innerHTML = `
+    <div class="pmain">
+      <div class="pph">${img}</div>
+      <div class="pinfo">
+        <p class="pkick">${star}PROFILE</p>
+        <h2 class="pname">${esc(P.en || 'JUUN')}</h2>
+        ${P.ko ? `<p class="pko">${esc(P.ko)}</p>` : ''}
+        ${rows.length ? `<dl class="pdl">${rows.map(r => `<div><dt>${esc(r.k)}</dt><dd>${esc(r.v)}</dd></div>`).join('')}</dl>` : ''}
+        ${P.bio.trim() ? `<p class="pbio">${esc(P.bio.trim())}</p>` : ''}
+        ${links.length ? `<div class="plinks">${links.map(l => `<a href="${esc(l.u)}" target="_blank" rel="noopener">${esc(l.k)} ↗</a>`).join('')}</div>` : ''}
+        ${!rows.length && !P.bio.trim() ? '<p class="pempty">프로필을 준비하고 있어요.</p>' : ''}
+      </div>
+    </div>
+    ${profRecent.length ? `<div class="precent"><div class="rh"><h3>RECENT PHOTOS</h3><a href="#photo">전체 보기 →</a></div>
+      <div class="prow">${profRecent.map((it, i) => `<button class="tile" data-i="${i}" aria-label="${esc(it.title)} 크게 보기"><img src="${esc(thumbOf(it))}" alt="" loading="lazy">${badgeOf(it)}</button>`).join('')}</div></div>` : ''}`;
+}
+$('#profBody').addEventListener('click', e => { const c = e.target.closest('.tile'); if (c) open(+c.dataset.i, profRecent); });
 route();
 $('#lbX').addEventListener('click', close);
 $('#lbP').addEventListener('click', () => step(-1));
@@ -798,6 +902,7 @@ function enter(){
   $('#ghO').value = gh.o; $('#ghR').value = gh.r; $('#ghB').value = gh.b; $('#ghT').value = gh.t;
   $('#ghSet').open = !gh.t;
   $('#upDate').value = today();
+  pfLoad();
   renderList(); renderCats(); loadUsage(); setKind(upKind); setQ(qMode);
 }
 function today(){ const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; }
@@ -914,7 +1019,7 @@ async function b64(blob){
 }
 const b64text = t => b64(new Blob([t]));
 async function saveData(msg){
-  const out = {admin: DATA.admin, cats: DATA.cats, tagList: DATA.tagList, srcList: DATA.srcList, items: DATA.items};
+  const out = {admin: DATA.admin, cats: DATA.cats, tagList: DATA.tagList, srcList: DATA.srcList, profile: DATA.profile, items: DATA.items};
   await put('data.json', await b64text(JSON.stringify(out, null, 2) + '\n'));
   try { await flush(msg); } catch(e) { discard(); throw e; }      // 실패하면 모아둔 것도 버려서 다음 저장에 섞이지 않게
 }
@@ -1211,6 +1316,56 @@ const upTags = makePicker($('#upTagPick'),  {multi: true,  getList: () => DATA.t
 const edSrc  = makePicker($('#edSrcPick'),  {multi: false, getList: () => DATA.srcList, onAdd: addSrc, placeholder: '새 출처 이름'});
 const edTags = makePicker($('#edTagPick'),  {multi: true,  getList: () => DATA.tagList, onAdd: addTag, placeholder: '새 해시태그'});
 
+/* 프로필 편집 */
+let pfFileBlob = null, pfPhoto = '';
+function pfRowsHTML(list, a, b, pa, pb){
+  return list.map((r, n) => `<div class="prow2"><input data-k="${n}" value="${esc(r[a])}" placeholder="${pa}" maxlength="30"><input data-v="${n}" value="${esc(r[b])}" placeholder="${pb}" maxlength="300"><button type="button" class="ib2" data-x="${n}" aria-label="빼기">✕</button></div>`).join('');
+}
+function pfRead(){
+  const grab = (box, a, b) => [...$(box).querySelectorAll('.prow2')].map(d => ({[a]: d.querySelector('[data-k]').value, [b]: d.querySelector('[data-v]').value}));
+  return {rows: grab('#pfRows', 'k', 'v'), links: grab('#pfLinks', 'k', 'u')};
+}
+function pfDraw(rows, links){
+  $('#pfRows').innerHTML = pfRowsHTML(rows, 'k', 'v', '항목 이름', '내용');
+  $('#pfLinks').innerHTML = pfRowsHTML(links, 'k', 'u', '예: Instagram', 'https://…');
+}
+function pfLoad(){
+  const P = DATA.profile; pfFileBlob = null; pfPhoto = P.photo;
+  $('#pfEn').value = P.en; $('#pfKo').value = P.ko; $('#pfBio').value = P.bio;
+  $('#pfPrev').src = P.photo ? view(P.photo) : 'img/cutout.webp';
+  pfDraw(P.rows, P.links);
+}
+['#pfRows', '#pfLinks'].forEach(id => $(id).addEventListener('click', e => {
+  const b = e.target.closest('[data-x]'); if (!b) return;
+  const cur = pfRead(), key = id === '#pfRows' ? 'rows' : 'links'; cur[key].splice(+b.dataset.x, 1); pfDraw(cur.rows, cur.links);
+}));
+$('#pfAddRow').addEventListener('click', () => { const c = pfRead(); c.rows.push({k:'', v:''}); pfDraw(c.rows, c.links); $('#pfRows').lastElementChild.querySelector('input').focus(); });
+$('#pfAddLink').addEventListener('click', () => { const c = pfRead(); c.links.push({k:'', u:''}); pfDraw(c.rows, c.links); $('#pfLinks').lastElementChild.querySelector('input').focus(); });
+$('#pfFile').addEventListener('change', async e => {
+  const file = e.target.files[0]; if (!file) return;
+  try { const bmp = await createImageBitmap(file); pfFileBlob = await toImg(bmp, bmp.width, bmp.height, 1600, 'image/webp', .9); $('#pfPrev').src = URL.createObjectURL(pfFileBlob); say('#pfMsg', '사진을 골랐어요. "프로필 저장"을 눌러야 올라가요.'); }
+  catch(_) { say('#pfMsg', '이 사진은 읽을 수 없어요. JPG나 PNG로 다시 골라주세요.', 'err'); }
+  e.target.value = '';
+});
+$('#pfReset').addEventListener('click', () => { pfFileBlob = null; pfPhoto = ''; $('#pfPrev').src = 'img/cutout.webp'; say('#pfMsg', '메인 사진을 쓰도록 바꿨어요. "프로필 저장"을 눌러주세요.'); });
+$('#pfSave').addEventListener('click', async () => {
+  const before = JSON.stringify(DATA.profile), old = DATA.profile.photo, c = pfRead();
+  const next = {photo: pfPhoto, en: $('#pfEn').value.trim(), ko: $('#pfKo').value.trim(), bio: $('#pfBio').value.replace(/\s+$/, ''),
+    rows: c.rows.map(r => ({k: r.k.trim(), v: r.v.trim()})).filter(r => r.k || r.v),
+    links: c.links.map(l => ({k: l.k.trim(), u: l.u.trim()})).filter(l => l.k || l.u)};
+  const bad = next.links.find(l => l.u && !okUrl(l.u)); if (bad) return say('#pfMsg', `링크 주소가 이상해요: ${bad.u} (https:// 로 시작해야 해요)`, 'err');
+  next.links.forEach(l => l.u = okUrl(l.u));
+  say('#pfMsg', '저장 중…');
+  try {
+    if (pfFileBlob) { const pth = `img/profile-${stamp()}.webp`; await put(pth, await b64(pfFileBlob)); local[pth] = URL.createObjectURL(pfFileBlob); next.photo = pth; }
+    if (old && old !== next.photo && /^img\/profile-/.test(old)) await remove(old);
+    DATA.profile = next;
+    await saveData('프로필 수정');
+    pfLoad(); renderProf();
+    say('#pfMsg', '저장했어요! 사이트에는 1~2분 뒤에 반영돼요.', 'ok');
+  } catch(err) { DATA.profile = JSON.parse(before); say('#pfMsg', err.message, 'err'); }
+});
+
 /* 해시태그·출처 목록 관리 */
 function renderPresets(){
   const row = (arr, kind, pre) => arr.map((v, n) => `<span class="pick on">${pre}${esc(v)}<button type="button" data-prm="${kind}:${n}" aria-label="${esc(v)} 빼기">✕</button></span>`).join('') || '<span class="hint">비어 있어요</span>';
@@ -1478,7 +1633,7 @@ if (document.fonts) document.fonts.ready.then(fit);
 render();
 fetch('data.json?t=' + Date.now(), {cache: 'no-store'})
   .then(r => r.ok ? r.json() : Promise.reject())
-  .then(j => { if (j && Array.isArray(j.items)) { DATA = {admin: j.admin || SAMPLE.admin, cats: Array.isArray(j.cats) ? j.cats : SAMPLE.cats, tagList: Array.isArray(j.tagList) ? j.tagList : SAMPLE.tagList.slice(), srcList: Array.isArray(j.srcList) ? j.srcList : SAMPLE.srcList.slice(), items: j.items}; upSrc.render(); upTags.render(); render(); } })
+  .then(j => { if (j && Array.isArray(j.items)) { DATA = {admin: j.admin || SAMPLE.admin, cats: Array.isArray(j.cats) ? j.cats : SAMPLE.cats, tagList: Array.isArray(j.tagList) ? j.tagList : SAMPLE.tagList.slice(), srcList: Array.isArray(j.srcList) ? j.srcList : SAMPLE.srcList.slice(), profile: normProf(j.profile), items: j.items}; upSrc.render(); upTags.render(); render(); renderProf(); pfLoad(); } })
   .catch(() => {})
   .finally(() => { let s = null; try { s = sessionStorage.getItem('juun-admin'); } catch(_) {} if (s) { $('#adm').classList.add('on'); enter(); } });
 }
