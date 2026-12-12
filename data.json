@@ -53,7 +53,8 @@
     "앞없쭌",
     "아살웨",
     "셔츠",
-    "포니테일"
+    "포니테일",
+    "땋은머리"
   ],
   "srcList": [
     "위버스",
@@ -101,6 +102,27 @@
     "links": []
   },
   "items": [
+    {
+      "type": "photo",
+      "images": [
+        "img/20261212055101-1.jpg"
+      ],
+      "title": "25-03-16",
+      "url": "https://weverse.io/hearts2hearts/artist/3-194741205?hl=ko",
+      "source": "위버스",
+      "date": "2025.03.16",
+      "hashtags": [
+        "TheChase",
+        "밀금발",
+        "땋은머리",
+        "앞없쭌",
+        "교복"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261212055101-thumb.webp"
+    },
     {
       "type": "photo",
       "images": [
