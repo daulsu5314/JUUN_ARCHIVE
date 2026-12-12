@@ -109,6 +109,25 @@
     {
       "type": "photo",
       "images": [
+        "img/20261212063048-1.jpg"
+      ],
+      "title": "25-05-04",
+      "url": "https://weverse.io/hearts2hearts/artist/3-198257028?hl=ko",
+      "source": "위버스",
+      "date": "2025.05.04",
+      "hashtags": [
+        "밀금발",
+        "앞없쭌",
+        "아살웨"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261212063048-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261212062942-1.jpg",
         "img/20261212062942-2.jpg"
       ],
