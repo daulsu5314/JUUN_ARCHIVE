@@ -103,6 +103,27 @@
     {
       "type": "photo",
       "images": [
+        "img/20261212054603-1.jpg"
+      ],
+      "title": "25-03-11",
+      "url": "https://weverse.io/hearts2hearts/artist/2-156867773?hl=ko",
+      "source": "위버스",
+      "date": "2025.03.11",
+      "hashtags": [
+        "TheChase",
+        "밀금발",
+        "앞없쭌",
+        "생머리",
+        "교복"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261212054603-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261212054250-1.jpg"
       ],
       "title": "25-03-09",
