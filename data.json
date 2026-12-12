@@ -59,7 +59,8 @@
     "모자",
     "거울셀카",
     "안경",
-    "잠옷"
+    "잠옷",
+    "거울전신"
   ],
   "srcList": [
     "위버스",
@@ -107,6 +108,23 @@
     "links": []
   },
   "items": [
+    {
+      "type": "photo",
+      "images": [
+        "img/20261212063908-1.jpg"
+      ],
+      "title": "25-05-04",
+      "url": "https://weverse.io/hearts2hearts/artist/3-198257028?hl=ko",
+      "source": "위버스",
+      "date": "2025.05.04",
+      "hashtags": [
+        "거울전신"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261212063908-thumb.webp"
+    },
     {
       "type": "photo",
       "images": [
