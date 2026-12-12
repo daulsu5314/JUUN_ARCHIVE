@@ -54,7 +54,8 @@
     "아살웨",
     "셔츠",
     "포니테일",
-    "땋은머리"
+    "땋은머리",
+    "옆모습"
   ],
   "srcList": [
     "위버스",
@@ -102,6 +103,24 @@
     "links": []
   },
   "items": [
+    {
+      "type": "photo",
+      "images": [
+        "img/20261212055456-1.jpg"
+      ],
+      "title": "25-04-01",
+      "url": "https://weverse.io/hearts2hearts/artist/2-156803712?hl=ko",
+      "source": "위버스",
+      "date": "2025.04.01",
+      "hashtags": [
+        "옆모습",
+        "앞없쭌"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261212055456-thumb.webp"
+    },
     {
       "type": "photo",
       "images": [
