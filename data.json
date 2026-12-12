@@ -107,6 +107,25 @@
     {
       "type": "photo",
       "images": [
+        "img/20261212055800-1.jpg"
+      ],
+      "title": "25-04-07",
+      "url": "https://weverse.io/hearts2hearts/artist/1-157854083?hl=ko",
+      "source": "위버스",
+      "date": "2025.04.07",
+      "hashtags": [
+        "밀금발",
+        "셔츠",
+        "모자"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261212055800-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261212055625-1.jpg"
       ],
       "title": "25-04-01",
