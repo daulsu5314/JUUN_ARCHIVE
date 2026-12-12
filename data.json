@@ -58,7 +58,8 @@
     "옆모습",
     "모자",
     "거울셀카",
-    "안경"
+    "안경",
+    "잠옷"
   ],
   "srcList": [
     "위버스",
@@ -106,6 +107,30 @@
     "links": []
   },
   "items": [
+    {
+      "type": "photo",
+      "images": [
+        "img/20261212063454-1.jpg",
+        "img/20261212063454-2.jpg",
+        "img/20261212063454-3.jpg",
+        "img/20261212063454-4.jpg"
+      ],
+      "title": "25-05-04",
+      "url": "https://weverse.io/hearts2hearts/artist/3-198257028?hl=ko",
+      "source": "위버스",
+      "date": "2025.05.04",
+      "hashtags": [
+        "밀금발",
+        "앞없쭌",
+        "아살웨",
+        "거울셀카",
+        "잠옷"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261212063454-thumb.webp"
+    },
     {
       "type": "photo",
       "images": [
