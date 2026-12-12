@@ -55,7 +55,8 @@
     "셔츠",
     "포니테일",
     "땋은머리",
-    "옆모습"
+    "옆모습",
+    "모자"
   ],
   "srcList": [
     "위버스",
@@ -103,6 +104,26 @@
     "links": []
   },
   "items": [
+    {
+      "type": "photo",
+      "images": [
+        "img/20261212055625-1.jpg"
+      ],
+      "title": "25-04-01",
+      "url": "https://weverse.io/hearts2hearts/artist/1-157619676?hl=ko",
+      "source": "위버스",
+      "date": "2025.04.01",
+      "hashtags": [
+        "옆모습",
+        "모자",
+        "밀금발",
+        "앞없쭌"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261212055625-thumb.webp"
+    },
     {
       "type": "photo",
       "images": [
