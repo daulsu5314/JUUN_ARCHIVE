@@ -50,7 +50,9 @@
     "교복",
     "생머리",
     "앞있쭌",
-    "앞없쭌"
+    "앞없쭌",
+    "아살웨",
+    "셔츠"
   ],
   "srcList": [
     "위버스",
@@ -98,6 +100,27 @@
     "links": []
   },
   "items": [
+    {
+      "type": "photo",
+      "images": [
+        "img/20261212054136-1.jpg"
+      ],
+      "title": "25-03-09",
+      "url": "https://weverse.io/hearts2hearts/artist/2-156803712?hl=ko",
+      "source": "위버스",
+      "date": "2025.03.09",
+      "hashtags": [
+        "TheChase",
+        "밀금발",
+        "아살웨",
+        "앞없쭌",
+        "셔츠"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261212054136-thumb.webp"
+    },
     {
       "type": "photo",
       "images": [
