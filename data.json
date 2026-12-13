@@ -65,7 +65,8 @@
     "금발",
     "하늘이",
     "옆니테일",
-    "짤"
+    "짤",
+    "똥머리"
   ],
   "srcList": [
     "위버스",
@@ -113,6 +114,25 @@
     "links": []
   },
   "items": [
+    {
+      "type": "photo",
+      "images": [
+        "img/20261213084930-1.webp"
+      ],
+      "title": "25-06-22",
+      "url": "https://weverse.io/hearts2hearts/artist/2-160868209?hl=ko",
+      "source": "위버스",
+      "date": "2025.06.22",
+      "hashtags": [
+        "금발",
+        "똥머리",
+        "거울전신"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261213084930-thumb.webp"
+    },
     {
       "type": "photo",
       "images": [
