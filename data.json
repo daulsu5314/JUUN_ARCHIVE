@@ -61,7 +61,8 @@
     "안경",
     "잠옷",
     "거울전신",
-    "연습실"
+    "연습실",
+    "금발"
   ],
   "srcList": [
     "위버스",
@@ -109,6 +110,30 @@
     "links": []
   },
   "items": [
+    {
+      "type": "photo",
+      "images": [
+        "img/20261213082111-1.webp",
+        "img/20261213082111-2.webp",
+        "img/20261213082111-3.webp",
+        "img/20261213082111-4.webp",
+        "img/20261213082111-5.webp",
+        "img/20261213082111-6.webp"
+      ],
+      "title": "25-06-02",
+      "url": "https://weverse.io/hearts2hearts/artist/1-159918346?hl=ko",
+      "source": "위버스",
+      "date": "2025.06.02",
+      "hashtags": [
+        "금발",
+        "앞없쭌",
+        "아살웨"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261213082111-thumb.webp"
+    },
     {
       "type": "photo",
       "images": [
