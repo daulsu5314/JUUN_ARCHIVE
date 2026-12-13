@@ -67,7 +67,8 @@
     "옆니테일",
     "짤",
     "똥머리",
-    "뒷모습"
+    "뒷모습",
+    "쭌머니"
   ],
   "srcList": [
     "위버스",
@@ -115,6 +116,23 @@
     "links": []
   },
   "items": [
+    {
+      "type": "photo",
+      "images": [
+        "img/20261213085452-1.webp"
+      ],
+      "title": "25-06-29",
+      "url": "https://weverse.io/hearts2hearts/artist/3-202983455?hl=ko",
+      "source": "위버스",
+      "date": "2025.06.29",
+      "hashtags": [
+        "쭌머니"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261213085452-thumb.webp"
+    },
     {
       "type": "photo",
       "images": [
