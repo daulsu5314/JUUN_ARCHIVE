@@ -68,7 +68,8 @@
     "짤",
     "똥머리",
     "뒷모습",
-    "쭌머니"
+    "쭌머니",
+    "반묶음"
   ],
   "srcList": [
     "위버스",
@@ -116,6 +117,28 @@
     "links": []
   },
   "items": [
+    {
+      "type": "photo",
+      "images": [
+        "img/20261213105331-1.webp",
+        "img/20261213105331-2.webp"
+      ],
+      "title": "25-06-30",
+      "url": "https://weverse.io/hearts2hearts/artist/2-161217371?hl=ko",
+      "source": "위버스",
+      "date": "2025.06.30",
+      "hashtags": [
+        "앞없쭌",
+        "STYLE",
+        "짤",
+        "반묶음",
+        "금발"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261213105331-thumb.webp"
+    },
     {
       "type": "photo",
       "images": [
