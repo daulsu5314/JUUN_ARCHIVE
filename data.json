@@ -66,7 +66,8 @@
     "하늘이",
     "옆니테일",
     "짤",
-    "똥머리"
+    "똥머리",
+    "뒷모습"
   ],
   "srcList": [
     "위버스",
@@ -114,6 +115,25 @@
     "links": []
   },
   "items": [
+    {
+      "type": "photo",
+      "images": [
+        "img/20261213085231-1.webp"
+      ],
+      "title": "25-06-29",
+      "url": "https://weverse.io/hearts2hearts/artist/3-202983455?hl=ko",
+      "source": "위버스",
+      "date": "2025.06.29",
+      "hashtags": [
+        "금발",
+        "포니테일",
+        "뒷모습"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261213085231-thumb.webp"
+    },
     {
       "type": "photo",
       "images": [
