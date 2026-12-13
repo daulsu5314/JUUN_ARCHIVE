@@ -62,7 +62,8 @@
     "잠옷",
     "거울전신",
     "연습실",
-    "금발"
+    "금발",
+    "하늘이"
   ],
   "srcList": [
     "위버스",
@@ -110,6 +111,23 @@
     "links": []
   },
   "items": [
+    {
+      "type": "photo",
+      "images": [
+        "img/20261213082528-1.webp"
+      ],
+      "title": "25-06-02",
+      "url": "https://weverse.io/hearts2hearts/artist/1-159918346?hl=ko",
+      "source": "위버스",
+      "date": "2025.06.02",
+      "hashtags": [
+        "하늘이"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261213082528-thumb.webp"
+    },
     {
       "type": "photo",
       "images": [
