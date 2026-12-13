@@ -64,7 +64,8 @@
     "연습실",
     "금발",
     "하늘이",
-    "옆니테일"
+    "옆니테일",
+    "짤"
   ],
   "srcList": [
     "위버스",
@@ -112,6 +113,26 @@
     "links": []
   },
   "items": [
+    {
+      "type": "photo",
+      "images": [
+        "img/20261213084159-1.webp"
+      ],
+      "title": "25-06-16",
+      "url": "https://weverse.io/hearts2hearts/artist/1-160592789?hl=ko",
+      "source": "위버스",
+      "date": "2025.06.16",
+      "hashtags": [
+        "금발",
+        "앞없쭌",
+        "생머리",
+        "짤"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261213084159-thumb.webp"
+    },
     {
       "type": "photo",
       "images": [
