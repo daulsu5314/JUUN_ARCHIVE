@@ -109,6 +109,22 @@
   },
   "items": [
     {
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/jicIU4IKlUc?si=_joQcl0XG6sYstCy",
+      "poster": "https://i.ytimg.com/vi/jicIU4IKlUc/hqdefault.jpg",
+      "title": "this lineup",
+      "url": "https://youtube.com/shorts/jicIU4IKlUc?si=_joQcl0XG6sYstCy",
+      "source": "유튜브",
+      "date": "2026.12.12",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ]
+    },
+    {
       "type": "photo",
       "images": [
         "img/20261212065448-1.webp",
