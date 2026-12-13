@@ -120,6 +120,26 @@
     {
       "type": "photo",
       "images": [
+        "img/20261213110437-1.webp",
+        "img/20261213110437-2.webp"
+      ],
+      "title": "25-07-12",
+      "url": "https://weverse.io/hearts2hearts/artist/3-203966167?hl=ko",
+      "source": "위버스",
+      "date": "2025.07.12",
+      "hashtags": [
+        "밀금발",
+        "앞없쭌",
+        "땋은머리"
+      ],
+      "tags": [
+        "unit"
+      ],
+      "thumb": "img/20261213110437-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261213105756-1.webp"
       ],
       "title": "25-07-06",
