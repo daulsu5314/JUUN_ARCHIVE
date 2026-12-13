@@ -60,7 +60,8 @@
     "거울셀카",
     "안경",
     "잠옷",
-    "거울전신"
+    "거울전신",
+    "연습실"
   ],
   "srcList": [
     "위버스",
@@ -108,6 +109,27 @@
     "links": []
   },
   "items": [
+    {
+      "type": "photo",
+      "images": [
+        "img/20261213081643-1.webp",
+        "img/20261213081643-2.webp"
+      ],
+      "title": "25-05-28",
+      "url": "https://weverse.io/hearts2hearts/artist/3-200039420?hl=ko",
+      "source": "위버스",
+      "date": "2025.05.28",
+      "hashtags": [
+        "밀금발",
+        "앞없쭌",
+        "생머리",
+        "연습실"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261213081643-thumb.webp"
+    },
     {
       "type": "photo",
       "images": [
