@@ -122,6 +122,27 @@
     {
       "type": "photo",
       "images": [
+        "img/20261214155946-1.webp",
+        "img/20261214155946-2.webp",
+        "img/20261214155946-3.webp"
+      ],
+      "title": "가천대",
+      "url": "https://weverse.io/hearts2hearts/artist/4-208989039?hl=ko",
+      "source": "위버스",
+      "date": "2025.09.09",
+      "hashtags": [
+        "앞있쭌",
+        "포니테일",
+        "거울셀카"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261214155946-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261214155451-1.webp",
         "img/20261214155451-2.webp",
         "img/20261214155451-3.webp",
