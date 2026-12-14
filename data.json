@@ -121,6 +121,31 @@
     {
       "type": "photo",
       "images": [
+        "img/20261214154042-1.webp",
+        "img/20261214154042-2.webp",
+        "img/20261214154042-3.webp",
+        "img/20261214154042-4.webp",
+        "img/20261214154042-5.webp",
+        "img/20261214154042-6.webp"
+      ],
+      "title": "SMTOWN LIVE IN TOKYO",
+      "url": "https://weverse.io/hearts2hearts/artist/4-206230909?hl=ko",
+      "source": "위버스",
+      "date": "2025.08.10",
+      "hashtags": [
+        "밀금발",
+        "앞없쭌",
+        "땋은머리",
+        "주인장픽"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261214154042-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261214153810-1.webp"
       ],
       "title": "25-08-08",
