@@ -122,6 +122,23 @@
     {
       "type": "photo",
       "images": [
+        "img/20261214161115-1.webp"
+      ],
+      "title": "25-09-18",
+      "url": "https://weverse.io/hearts2hearts/artist/0-164578368?hl=ko",
+      "source": "위버스",
+      "date": "2025.09.18",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ],
+      "thumb": "img/20261214161115-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261214160954-1.webp"
       ],
       "title": "25-09-13",
