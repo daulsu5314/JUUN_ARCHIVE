@@ -123,6 +123,26 @@
     {
       "type": "photo",
       "images": [
+        "img/20261214170417-1.webp",
+        "img/20261214170417-2.webp"
+      ],
+      "title": "25-10-19",
+      "url": "https://weverse.io/hearts2hearts/artist/4-212381839?hl=ko",
+      "source": "위버스",
+      "date": "2025.10.19",
+      "hashtags": [
+        "포니테일",
+        "거울셀카",
+        "앞없쭌"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261214170417-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261214170158-1.webp"
       ],
       "title": "25-10-19",
