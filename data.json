@@ -74,7 +74,8 @@
     "트레이닝복",
     "비니",
     "웨이브",
-    "목도리"
+    "목도리",
+    "섬섬옥쭌"
   ],
   "srcList": [
     "위버스",
@@ -122,6 +123,34 @@
     "links": []
   },
   "items": [
+    {
+      "type": "photo",
+      "images": [
+        "img/20261215082302-1.webp",
+        "img/20261215082302-2.webp",
+        "img/20261215082302-3.webp",
+        "img/20261215082302-4.webp",
+        "img/20261215082302-5.webp",
+        "img/20261215082302-6.webp",
+        "img/20261215082302-7.webp",
+        "img/20261215082302-8.webp"
+      ],
+      "title": "25-11-02",
+      "url": "https://weverse.io/hearts2hearts/artist/2-166346770?hl=ko",
+      "source": "위버스",
+      "date": "2025.11.02",
+      "hashtags": [
+        "FOCUS",
+        "앞있쭌",
+        "옆모습",
+        "똥머리",
+        "섬섬옥쭌"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261215082302-thumb.webp"
+    },
     {
       "type": "photo",
       "images": [
