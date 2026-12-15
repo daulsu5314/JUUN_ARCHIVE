@@ -128,6 +128,25 @@
     {
       "type": "photo",
       "images": [
+        "img/20261215155553-1.webp",
+        "img/20261215155553-2.webp"
+      ],
+      "title": "25-12-06",
+      "url": "https://weverse.io/hearts2hearts/artist/3-215441512?hl=ko",
+      "source": "위버스",
+      "date": "2025.12.06",
+      "hashtags": [
+        "앞없쭌",
+        "반묶음"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261215155553-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261215155420-1.webp"
       ],
       "title": "25-12-03",
