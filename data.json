@@ -129,6 +129,23 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/5CQLFycDg_Q?si=3bE9ugewVPFd73Eg",
+      "poster": "https://i.ytimg.com/vi/5CQLFycDg_Q/hqdefault.jpg",
+      "title": "Waking Up The City w/ JUUN",
+      "url": "https://youtube.com/shorts/5CQLFycDg_Q?si=3bE9ugewVPFd73Eg",
+      "source": "유튜브",
+      "date": "2026.12.15",
+      "hashtags": [
+        "춤",
+        "트레이닝복"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/2av3kGMDjTE?si=SI8HVeywrRguiIDs",
       "poster": "https://i.ytimg.com/vi/2av3kGMDjTE/hqdefault.jpg",
       "title": "rhythm and me",
