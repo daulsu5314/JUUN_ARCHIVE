@@ -124,6 +124,22 @@
   },
   "items": [
     {
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/5CQLFycDg_Q?si=nJA6synKflJiwO53",
+      "poster": "https://i.ytimg.com/vi/5CQLFycDg_Q/hqdefault.jpg",
+      "title": "Waking Up The City w/ JUUN",
+      "url": "https://youtube.com/shorts/5CQLFycDg_Q?si=nJA6synKflJiwO53",
+      "source": "유튜브",
+      "date": "2026.12.15",
+      "hashtags": [
+        "춤"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
       "type": "photo",
       "images": [
         "img/20261215084600-1.webp",
