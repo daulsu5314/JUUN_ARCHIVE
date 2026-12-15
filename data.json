@@ -77,7 +77,8 @@
     "목도리",
     "섬섬옥쭌",
     "로우테일",
-    "생일"
+    "생일",
+    "제복"
   ],
   "srcList": [
     "위버스",
@@ -125,6 +126,24 @@
     "links": []
   },
   "items": [
+    {
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/2av3kGMDjTE?si=SI8HVeywrRguiIDs",
+      "poster": "https://i.ytimg.com/vi/2av3kGMDjTE/hqdefault.jpg",
+      "title": "rhythm and me",
+      "url": "https://youtube.com/shorts/2av3kGMDjTE?si=SI8HVeywrRguiIDs",
+      "source": "유튜브",
+      "date": "2025.12.06",
+      "hashtags": [
+        "얼굴",
+        "춤",
+        "제복"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
     {
       "type": "photo",
       "images": [
