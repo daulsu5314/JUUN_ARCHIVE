@@ -74,8 +74,7 @@
     "트레이닝복",
     "비니",
     "웨이브",
-    "목도리",
-    "섬섬옥쭌"
+    "제복"
   ],
   "srcList": [
     "위버스",
@@ -124,282 +123,22 @@
   },
   "items": [
     {
-      "type": "photo",
-      "images": [
-        "img/20261215083013-1.webp",
-        "img/20261215083013-2.webp"
-      ],
-      "title": "25-11-07",
-      "url": "https://weverse.io/hearts2hearts/artist/0-166480645?hl=ko",
-      "source": "위버스",
-      "date": "2025.11.07",
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/2av3kGMDjTE?si=BKfP_pYHkTgBmP4h",
+      "poster": "https://i.ytimg.com/vi/2av3kGMDjTE/hqdefault.jpg",
+      "title": "rhythm and me",
+      "url": "https://youtube.com/shorts/2av3kGMDjTE?si=BKfP_pYHkTgBmP4h",
+      "source": "유튜브",
+      "date": "2026.12.15",
       "hashtags": [
-        "앞없쭌",
-        "아살웨",
-        "거울셀카",
-        "옆모습"
+        "춤",
+        "얼굴",
+        "제복"
       ],
       "tags": [
         "solo"
-      ],
-      "thumb": "img/20261215083013-thumb.webp"
-    },
-    {
-      "type": "photo",
-      "images": [
-        "img/20261215082828-1.webp",
-        "img/20261215082828-2.webp",
-        "img/20261215082828-3.webp",
-        "img/20261215082828-4.webp"
-      ],
-      "title": "25-11-07",
-      "url": "https://weverse.io/hearts2hearts/artist/0-166480645?hl=ko",
-      "source": "위버스",
-      "date": "2025.11.07",
-      "hashtags": [
-        "셔츠",
-        "포니테일",
-        "앞없쭌",
-        "안경",
-        "넥타이"
-      ],
-      "tags": [
-        "solo"
-      ],
-      "thumb": "img/20261215082828-thumb.webp"
-    },
-    {
-      "type": "photo",
-      "images": [
-        "img/20261215082700-1.webp",
-        "img/20261215082700-2.webp",
-        "img/20261215082700-3.webp",
-        "img/20261215082700-4.webp",
-        "img/20261215082700-5.webp"
-      ],
-      "title": "25-11-07",
-      "url": "https://weverse.io/hearts2hearts/artist/0-166480645?hl=ko",
-      "source": "위버스",
-      "date": "2025.11.07",
-      "hashtags": [
-        "앞없쭌",
-        "짤",
-        "뒷모습",
-        "거울셀카",
-        "반묶음",
-        "셔츠"
-      ],
-      "tags": [
-        "solo"
-      ],
-      "thumb": "img/20261215082700-thumb.webp"
-    },
-    {
-      "type": "photo",
-      "images": [
-        "img/20261215082447-1.webp",
-        "img/20261215082447-2.webp",
-        "img/20261215082447-3.webp"
-      ],
-      "title": "25 고려대",
-      "url": "https://weverse.io/hearts2hearts/artist/1-166398944?hl=ko",
-      "source": "위버스",
-      "date": "2025.11.04",
-      "hashtags": [
-        "앞없쭌",
-        "포니테일",
-        "옆모습"
-      ],
-      "tags": [
-        "solo"
-      ],
-      "thumb": "img/20261215082447-thumb.webp"
-    },
-    {
-      "type": "photo",
-      "images": [
-        "img/20261215082302-1.webp",
-        "img/20261215082302-2.webp",
-        "img/20261215082302-3.webp",
-        "img/20261215082302-4.webp",
-        "img/20261215082302-5.webp",
-        "img/20261215082302-6.webp",
-        "img/20261215082302-7.webp",
-        "img/20261215082302-8.webp"
-      ],
-      "title": "25-11-02",
-      "url": "https://weverse.io/hearts2hearts/artist/2-166346770?hl=ko",
-      "source": "위버스",
-      "date": "2025.11.02",
-      "hashtags": [
-        "FOCUS",
-        "앞있쭌",
-        "옆모습",
-        "똥머리",
-        "섬섬옥쭌"
-      ],
-      "tags": [
-        "solo"
-      ],
-      "thumb": "img/20261215082302-thumb.webp"
-    },
-    {
-      "type": "photo",
-      "images": [
-        "img/20261215081942-1.webp",
-        "img/20261215081942-2.webp",
-        "img/20261215081942-3.webp",
-        "img/20261215081942-4.webp",
-        "img/20261215081942-5.webp",
-        "img/20261215081942-6.webp",
-        "img/20261215081942-7.webp",
-        "img/20261215081942-8.webp",
-        "img/20261215081942-9.webp"
-      ],
-      "title": "25-10-31",
-      "url": "https://weverse.io/hearts2hearts/artist/0-166271687?hl=ko",
-      "source": "위버스",
-      "date": "2025.10.31",
-      "hashtags": [
-        "FOCUS",
-        "셔츠",
-        "앞없쭌",
-        "생머리",
-        "안경",
-        "넥타이",
-        "목도리",
-        "짤"
-      ],
-      "tags": [
-        "solo"
-      ],
-      "thumb": "img/20261215081942-thumb.webp"
-    },
-    {
-      "type": "photo",
-      "images": [
-        "img/20261215081657-1.webp",
-        "img/20261215081657-2.webp",
-        "img/20261215081657-3.webp",
-        "img/20261215081657-4.webp",
-        "img/20261215081657-5.webp",
-        "img/20261215081657-6.webp",
-        "img/20261215081657-7.webp",
-        "img/20261215081657-8.webp",
-        "img/20261215081657-9.webp",
-        "img/20261215081657-10.webp",
-        "img/20261215081657-11.webp"
-      ],
-      "title": "25-10-30",
-      "url": "https://weverse.io/hearts2hearts/artist/2-166236340?hl=ko",
-      "source": "위버스",
-      "date": "2025.10.30",
-      "hashtags": [
-        "FOCUS",
-        "앞없쭌",
-        "반묶음",
-        "거울셀카"
-      ],
-      "tags": [
-        "solo"
-      ],
-      "thumb": "img/20261215081657-thumb.webp"
-    },
-    {
-      "type": "photo",
-      "images": [
-        "img/20261215081410-1.webp",
-        "img/20261215081410-2.webp",
-        "img/20261215081410-3.webp",
-        "img/20261215081410-4.webp",
-        "img/20261215081410-5.webp",
-        "img/20261215081410-6.webp",
-        "img/20261215081410-7.webp",
-        "img/20261215081410-8.webp",
-        "img/20261215081410-9.webp",
-        "img/20261215081410-10.webp"
-      ],
-      "title": "25-10-28",
-      "url": "https://weverse.io/hearts2hearts/artist/0-166171493?hl=ko",
-      "source": "위버스",
-      "date": "2025.10.28",
-      "hashtags": [
-        "FOCUS",
-        "웨이브",
-        "앞없쭌",
-        "짤"
-      ],
-      "tags": [
-        "solo"
-      ],
-      "thumb": "img/20261215081410-thumb.webp"
-    },
-    {
-      "type": "photo",
-      "images": [
-        "img/20261215081152-1.webp",
-        "img/20261215081152-2.webp",
-        "img/20261215081152-3.webp",
-        "img/20261215081152-4.webp"
-      ],
-      "title": "25-10-25",
-      "url": "https://weverse.io/hearts2hearts/artist/3-212984105?hl=ko",
-      "source": "위버스",
-      "date": "2025.10.25",
-      "hashtags": [
-        "앞없쭌",
-        "생머리",
-        "목도리"
-      ],
-      "tags": [
-        "solo"
-      ],
-      "thumb": "img/20261215081152-thumb.webp"
-    },
-    {
-      "type": "photo",
-      "images": [
-        "img/20261215080946-1.webp",
-        "img/20261215080946-2.webp"
-      ],
-      "title": "25-10-25",
-      "url": "https://weverse.io/hearts2hearts/artist/1-166080504?hl=ko",
-      "source": "위버스",
-      "date": "2025.10.25",
-      "hashtags": [
-        "FOCUS",
-        "앞없쭌",
-        "거울셀카",
-        "포니테일"
-      ],
-      "tags": [
-        "solo"
-      ],
-      "thumb": "img/20261215080946-thumb.webp"
-    },
-    {
-      "type": "photo",
-      "images": [
-        "img/20261215080815-1.webp",
-        "img/20261215080815-2.webp",
-        "img/20261215080815-3.webp",
-        "img/20261215080815-4.webp",
-        "img/20261215080815-5.webp",
-        "img/20261215080815-6.webp"
-      ],
-      "title": "25-10-25",
-      "url": "https://weverse.io/hearts2hearts/artist/1-166080504?hl=ko",
-      "source": "위버스",
-      "date": "2025.10.25",
-      "hashtags": [
-        "FOCUS",
-        "앞있쭌",
-        "생머리"
-      ],
-      "tags": [
-        "solo"
-      ],
-      "thumb": "img/20261215080815-thumb.webp"
+      ]
     },
     {
       "type": "photo",
