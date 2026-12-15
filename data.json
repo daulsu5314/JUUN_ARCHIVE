@@ -73,7 +73,8 @@
     "넥타이",
     "트레이닝복",
     "비니",
-    "웨이브"
+    "웨이브",
+    "목도리"
   ],
   "srcList": [
     "위버스",
@@ -121,6 +122,28 @@
     "links": []
   },
   "items": [
+    {
+      "type": "photo",
+      "images": [
+        "img/20261215081152-1.webp",
+        "img/20261215081152-2.webp",
+        "img/20261215081152-3.webp",
+        "img/20261215081152-4.webp"
+      ],
+      "title": "25-10-25",
+      "url": "https://weverse.io/hearts2hearts/artist/3-212984105?hl=ko",
+      "source": "위버스",
+      "date": "2025.10.25",
+      "hashtags": [
+        "앞없쭌",
+        "생머리",
+        "목도리"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261215081152-thumb.webp"
+    },
     {
       "type": "photo",
       "images": [
