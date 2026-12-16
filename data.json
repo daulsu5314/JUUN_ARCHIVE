@@ -127,6 +127,26 @@
   },
   "items": [
     {
+      "type": "photo",
+      "images": [
+        "img/20261216123119-1.webp",
+        "img/20261216123119-2.webp"
+      ],
+      "title": "25-12-07",
+      "url": "https://weverse.io/hearts2hearts/artist/0-167414726?hl=ko",
+      "source": "위버스",
+      "date": "2025.12.07",
+      "hashtags": [
+        "안경",
+        "목도리",
+        "앞없쭌"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261216123119-thumb.webp"
+    },
+    {
       "type": "video",
       "kind": "youtube",
       "link": "https://youtube.com/shorts/9V3TK7kWDaY?si=Qhg_V9X69ZdJFUjG",
