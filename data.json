@@ -129,6 +129,24 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/9V3TK7kWDaY?si=Qhg_V9X69ZdJFUjG",
+      "poster": "https://i.ytimg.com/vi/9V3TK7kWDaY/hqdefault.jpg",
+      "title": "오빠 왔다",
+      "url": "https://youtube.com/shorts/9V3TK7kWDaY?si=Qhg_V9X69ZdJFUjG",
+      "source": "유튜브",
+      "date": "2026.12.16",
+      "hashtags": [
+        "오빠즈",
+        "이안",
+        "에이나"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/5CQLFycDg_Q?si=3bE9ugewVPFd73Eg",
       "poster": "https://i.ytimg.com/vi/5CQLFycDg_Q/hqdefault.jpg",
       "title": "Waking Up The City w/ JUUN",
