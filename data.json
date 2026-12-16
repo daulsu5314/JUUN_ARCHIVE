@@ -131,6 +131,27 @@
     {
       "type": "photo",
       "images": [
+        "img/20261216131926-1.webp",
+        "img/20261216131926-2.webp"
+      ],
+      "title": "26-01-24",
+      "url": "https://weverse.io/hearts2hearts/artist/4-218998265?hl=ko",
+      "source": "위버스",
+      "date": "2026.01.24",
+      "hashtags": [
+        "앞없쭌",
+        "안경",
+        "생머리",
+        "섬섬옥쭌"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261216131926-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261216131802-1.webp"
       ],
       "title": "26-01-23",
