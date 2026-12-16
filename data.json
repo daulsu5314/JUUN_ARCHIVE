@@ -129,6 +129,27 @@
     {
       "type": "photo",
       "images": [
+        "img/20261216125901-1.webp",
+        "img/20261216125901-2.webp"
+      ],
+      "title": "26-01-02",
+      "url": "https://weverse.io/hearts2hearts/artist/3-217423631?hl=ko",
+      "source": "위버스",
+      "date": "2026.01.02",
+      "hashtags": [
+        "아살웨",
+        "앞없쭌",
+        "거울셀카",
+        "섬섬옥쭌"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261216125901-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261216125643-1.webp",
         "img/20261216125643-2.webp",
         "img/20261216125643-3.webp"
