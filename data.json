@@ -129,6 +129,28 @@
     {
       "type": "photo",
       "images": [
+        "img/20261216124243-1.webp",
+        "img/20261216124243-2.webp",
+        "img/20261216124243-3.webp",
+        "img/20261216124243-4.webp"
+      ],
+      "title": "25 MMA",
+      "url": "https://weverse.io/hearts2hearts/artist/4-216444976?hl=ko",
+      "source": "위버스",
+      "date": "2025.12.21",
+      "hashtags": [
+        "반묶음",
+        "거울셀카",
+        "앞없쭌"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261216124243-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261216124045-1.webp",
         "img/20261216124045-2.webp"
       ],
