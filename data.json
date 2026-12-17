@@ -132,6 +132,24 @@
     {
       "type": "photo",
       "images": [
+        "img/20261217090643-1.webp"
+      ],
+      "title": "26-02-03",
+      "url": "https://weverse.io/hearts2hearts/artist/1-169486253?hl=ko",
+      "source": "위버스",
+      "date": "2026.02.03",
+      "hashtags": [
+        "옆니테일",
+        "앞없쭌"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261217090643-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261217090548-1.webp",
         "img/20261217090548-2.webp",
         "img/20261217090548-3.webp",
