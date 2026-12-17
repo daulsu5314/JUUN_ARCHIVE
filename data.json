@@ -131,6 +131,32 @@
     {
       "type": "photo",
       "images": [
+        "img/20261217090349-1.webp",
+        "img/20261217090349-2.webp",
+        "img/20261217090349-3.webp",
+        "img/20261217090349-4.webp",
+        "img/20261217090349-5.webp",
+        "img/20261217090349-6.webp",
+        "img/20261217090349-7.webp"
+      ],
+      "title": "26-02-03",
+      "url": "https://weverse.io/hearts2hearts/artist/1-169486253?hl=ko",
+      "source": "위버스",
+      "date": "2026.02.03",
+      "hashtags": [
+        "옆모습",
+        "뒷모습",
+        "포니테일",
+        "음식"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261217090349-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261217090040-1.webp",
         "img/20261217090040-2.webp",
         "img/20261217090040-3.webp",
