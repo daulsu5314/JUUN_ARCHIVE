@@ -132,6 +132,31 @@
     {
       "type": "photo",
       "images": [
+        "img/20261221061449-1.webp",
+        "img/20261221061449-2.webp",
+        "img/20261221061449-3.webp",
+        "img/20261221061449-4.webp",
+        "img/20261221061449-5.webp",
+        "img/20261221061449-6.webp"
+      ],
+      "title": "1st 팬미팅",
+      "url": "https://weverse.io/hearts2hearts/artist/3-221319577?hl=ko",
+      "source": "위버스",
+      "date": "2026.02.23",
+      "hashtags": [
+        "교복",
+        "주인장픽",
+        "아살웨",
+        "쭌머니"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261221061449-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261221061218-1.webp",
         "img/20261221061218-2.webp",
         "img/20261221061218-3.webp",
