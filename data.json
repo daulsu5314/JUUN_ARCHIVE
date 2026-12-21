@@ -133,6 +133,26 @@
     {
       "type": "photo",
       "images": [
+        "img/20261221064135-1.webp"
+      ],
+      "title": "26 외대",
+      "url": "https://weverse.io/hearts2hearts/artist/0-170600491?hl=ko",
+      "source": "위버스",
+      "date": "2026.03.03",
+      "hashtags": [
+        "쭈잉껌",
+        "이안",
+        "앞없쭌",
+        "중단발"
+      ],
+      "tags": [
+        "unit"
+      ],
+      "thumb": "img/20261221064135-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261221064014-1.webp",
         "img/20261221064014-2.webp"
       ],
