@@ -134,6 +134,26 @@
     {
       "type": "photo",
       "images": [
+        "img/20261223134659-1.webp"
+      ],
+      "title": "만두",
+      "url": "https://weverse.io/hearts2hearts/artist/3-241492870?hl=ko",
+      "source": "위버스",
+      "date": "2026.09.19",
+      "hashtags": [
+        "하멍쭈멍",
+        "유하",
+        "교복",
+        "앞있쭌"
+      ],
+      "tags": [
+        "unit"
+      ],
+      "thumb": "img/20261223134659-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261223134409-1.webp"
       ],
       "title": "만두",
