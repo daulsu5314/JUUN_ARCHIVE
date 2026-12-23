@@ -134,6 +134,26 @@
     {
       "type": "photo",
       "images": [
+        "img/20261223141327-1.webp"
+      ],
+      "title": "제주도",
+      "url": "https://weverse.io/hearts2hearts/artist/4-241901664?hl=ko",
+      "source": "위버스",
+      "date": "2026.09.30",
+      "hashtags": [
+        "에이나",
+        "예온",
+        "모자",
+        "안경"
+      ],
+      "tags": [
+        "unit"
+      ],
+      "thumb": "img/20261223141327-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261223141208-1.webp",
         "img/20261223141208-2.webp",
         "img/20261223141208-3.webp",
