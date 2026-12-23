@@ -133,24 +133,21 @@
   },
   "items": [
     {
-      "type": "video",
-      "kind": "youtube",
-      "link": "https://youtube.com/shorts/v_iDsyqqht4?si=sI_22yWdlv7ALy2_",
-      "poster": "https://i.ytimg.com/vi/v_iDsyqqht4/hqdefault.jpg",
-      "title": "25-10-16",
-      "url": "https://weverse.io/hearts2hearts/artist/2-165734510?hl=ko",
+      "type": "photo",
+      "images": [
+        "img/20261223173800-1.webp"
+      ],
+      "title": "26-10-22",
+      "url": "https://weverse.io/hearts2hearts/artist/2-181144539?hl=ko",
       "source": "위버스",
-      "date": "2025.10.16",
+      "date": "2026.10.22",
       "hashtags": [
-        "앞있쭌",
-        "비니",
-        "생머리",
-        "옆모습",
-        "위버스"
+        "거울전신"
       ],
       "tags": [
         "solo"
-      ]
+      ],
+      "thumb": "img/20261223173800-thumb.webp"
     },
     {
       "type": "video",
@@ -183,8 +180,7 @@
       "source": "위버스",
       "date": "2025.10.15",
       "hashtags": [
-        "풍경",
-        "위버스"
+        "풍경"
       ],
       "tags": [
         "solo"
@@ -203,8 +199,7 @@
         "앞있쭌",
         "포니테일",
         "춤",
-        "얼굴",
-        "위버스"
+        "얼굴"
       ],
       "tags": [
         "solo"
@@ -224,8 +219,7 @@
         "유하",
         "밀금발",
         "앞없쭌",
-        "생머리",
-        "위버스"
+        "생머리"
       ],
       "tags": [
         "unit"
@@ -244,8 +238,7 @@
         "밀금발",
         "앞없쭌",
         "생머리",
-        "얼굴",
-        "위버스"
+        "얼굴"
       ],
       "tags": [
         "solo"
@@ -264,8 +257,7 @@
         "밀금발",
         "앞없쭌",
         "생머리",
-        "얼굴",
-        "위버스"
+        "얼굴"
       ],
       "tags": [
         "solo"
