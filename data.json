@@ -134,6 +134,26 @@
     {
       "type": "photo",
       "images": [
+        "img/20261223142323-1.webp",
+        "img/20261223142323-2.webp"
+      ],
+      "title": "26 SM RUN",
+      "url": "https://weverse.io/hearts2hearts/artist/2-180669201?hl=ko",
+      "source": "위버스",
+      "date": "2026.10.03",
+      "hashtags": [
+        "앞없쭌",
+        "생머리",
+        "거울전신"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261223142323-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261223142209-1.webp",
         "img/20261223142209-2.webp",
         "img/20261223142209-3.webp",
