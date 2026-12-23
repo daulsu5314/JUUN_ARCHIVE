@@ -134,6 +134,30 @@
     {
       "type": "photo",
       "images": [
+        "img/20261223095107-1.webp",
+        "img/20261223095107-2.webp",
+        "img/20261223095107-3.webp",
+        "img/20261223095107-4.webp",
+        "img/20261223095107-5.webp",
+        "img/20261223095107-6.webp"
+      ],
+      "title": "26-08-07",
+      "url": "https://weverse.io/hearts2hearts/artist/0-178800135?hl=ko",
+      "source": "위버스",
+      "date": "2026.08.07",
+      "hashtags": [
+        "앞없쭌",
+        "중단발",
+        "섬섬옥쭌"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261223095107-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261223094944-1.webp"
       ],
       "title": "26-08-05",
