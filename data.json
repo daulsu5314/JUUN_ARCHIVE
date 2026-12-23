@@ -132,6 +132,24 @@
   },
   "items": [
     {
+      "type": "photo",
+      "images": [
+        "img/20261223065146-1.webp",
+        "img/20261223065146-2.webp"
+      ],
+      "title": "26-05-24",
+      "url": "https://weverse.io/hearts2hearts/artist/3-230897328?hl=ko",
+      "source": "위버스",
+      "date": "2026.05.24",
+      "hashtags": [
+        "거울전신"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261223065146-thumb.webp"
+    },
+    {
       "type": "video",
       "kind": "youtube",
       "link": "https://youtube.com/shorts/jKuWCa2qSq8?si=qIzcRfvu0OtvqyEd",
