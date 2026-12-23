@@ -134,6 +134,23 @@
     {
       "type": "photo",
       "images": [
+        "img/20261223145828-1.webp"
+      ],
+      "title": "26-10-22",
+      "url": "https://weverse.io/hearts2hearts/artist/2-181144539?hl=ko",
+      "source": "위버스",
+      "date": "2026.10.22",
+      "hashtags": [
+        "거울전신"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261223145828-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261223145658-1.webp",
         "img/20261223145658-2.webp",
         "img/20261223145658-3.webp",
