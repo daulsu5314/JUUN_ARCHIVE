@@ -135,6 +135,25 @@
     {
       "type": "photo",
       "images": [
+        "img/20261223233824-1.webp",
+        "img/20261223233824-2.webp"
+      ],
+      "title": "Next Chapter",
+      "url": "https://weverse.io/hearts2hearts/artist/0-181158590?hl=ko",
+      "source": "위버스",
+      "date": "2026.10.24",
+      "hashtags": [
+        "앞있쭌",
+        "포니테일"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261223233824-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261223233721-1.webp",
         "img/20261223233721-2.webp",
         "img/20261223233721-3.webp",
