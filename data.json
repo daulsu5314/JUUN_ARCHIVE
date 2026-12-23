@@ -134,6 +134,26 @@
     {
       "type": "photo",
       "images": [
+        "img/20261223094526-1.webp",
+        "img/20261223094526-2.webp",
+        "img/20261223094526-3.webp",
+        "img/20261223094526-4.webp"
+      ],
+      "title": "26-08-03",
+      "url": "https://weverse.io/hearts2hearts/artist/3-237940951?hl=ko",
+      "source": "위버스",
+      "date": "2026.08.03",
+      "hashtags": [
+        "모자"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261223094526-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261223094253-1.webp",
         "img/20261223094253-2.webp",
         "img/20261223094253-3.webp"
