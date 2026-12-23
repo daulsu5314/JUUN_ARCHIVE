@@ -134,6 +134,25 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/jKuWCa2qSq8?si=qIzcRfvu0OtvqyEd",
+      "poster": "https://i.ytimg.com/vi/jKuWCa2qSq8/hqdefault.jpg",
+      "title": "is this giving deja vu?",
+      "url": "https://youtube.com/shorts/jKuWCa2qSq8?si=qIzcRfvu0OtvqyEd",
+      "source": "유튜브",
+      "date": "2026.12.21",
+      "hashtags": [
+        "춤",
+        "쭈텔라",
+        "스텔라",
+        "얼굴"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/9crdDF_kBXg?si=ftMA5pagYW35lwhh",
       "poster": "https://i.ytimg.com/vi/9crdDF_kBXg/hqdefault.jpg",
       "title": "we know ball",
