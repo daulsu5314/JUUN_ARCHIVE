@@ -83,7 +83,8 @@
     "음식",
     "양갈래",
     "중단발",
-    "헤어밴드"
+    "헤어밴드",
+    "위버스"
   ],
   "srcList": [
     "위버스",
@@ -131,6 +132,27 @@
     "links": []
   },
   "items": [
+    {
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/diK-OI8bKRs?si=QHydasuWylO_Rc8h",
+      "poster": "https://i.ytimg.com/vi/diK-OI8bKRs/hqdefault.jpg",
+      "title": "25-10-16",
+      "url": "https://weverse.io/hearts2hearts/artist/2-165734510?hl=ko",
+      "source": "위버스",
+      "date": "2025.10.16",
+      "hashtags": [
+        "비니",
+        "옆모습",
+        "앞있쭌",
+        "생머리",
+        "얼굴",
+        "위버스"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
     {
       "type": "video",
       "kind": "youtube",
