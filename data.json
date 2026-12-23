@@ -132,21 +132,23 @@
   },
   "items": [
     {
-      "type": "photo",
-      "images": [
-        "img/20261223154030-1.webp"
-      ],
-      "title": "26-10-22",
-      "url": "https://weverse.io/hearts2hearts/artist/2-181144539?hl=ko",
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/_okXOn5XQGU?si=5wFlsr2VVTB9ebqs",
+      "poster": "https://i.ytimg.com/vi/_okXOn5XQGU/hqdefault.jpg",
+      "title": "25-05-04",
+      "url": "https://weverse.io/hearts2hearts/artist/3-198257028?hl=ko",
       "source": "위버스",
-      "date": "2026.10.22",
+      "date": "2025.05.04",
       "hashtags": [
-        "거울전신"
+        "밀금발",
+        "앞없쭌",
+        "생머리",
+        "얼굴"
       ],
       "tags": [
         "solo"
-      ],
-      "thumb": "img/20261223154030-thumb.webp"
+      ]
     },
     {
       "type": "photo",
