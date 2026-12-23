@@ -134,6 +134,33 @@
     {
       "type": "photo",
       "images": [
+        "img/20261223133809-1.webp",
+        "img/20261223133809-2.webp",
+        "img/20261223133809-3.webp",
+        "img/20261223133809-4.webp",
+        "img/20261223133809-5.webp",
+        "img/20261223133809-6.webp",
+        "img/20261223133809-7.webp",
+        "img/20261223133809-8.webp"
+      ],
+      "title": "파란 모니터",
+      "url": "https://weverse.io/hearts2hearts/artist/0-180342462?hl=ko",
+      "source": "위버스",
+      "date": "2026.09.16",
+      "hashtags": [
+        "앞없쭌",
+        "포니테일",
+        "연습실",
+        "섬섬옥쭌"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261223133809-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261223133646-1.webp"
       ],
       "title": "26 중앙대",
