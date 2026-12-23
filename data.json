@@ -132,6 +132,26 @@
   },
   "items": [
     {
+      "type": "video",
+      "kind": "youtube",
+      "link": "https://youtube.com/shorts/9crdDF_kBXg?si=ftMA5pagYW35lwhh",
+      "poster": "https://i.ytimg.com/vi/9crdDF_kBXg/hqdefault.jpg",
+      "title": "we know ball",
+      "url": "https://youtube.com/shorts/9crdDF_kBXg?si=ftMA5pagYW35lwhh",
+      "source": "유튜브",
+      "date": "2026.12.19",
+      "hashtags": [
+        "춤",
+        "장기연생즈",
+        "주인장픽",
+        "지우",
+        "유하"
+      ],
+      "tags": [
+        "unit"
+      ]
+    },
+    {
       "type": "photo",
       "images": [
         "img/20261222081900-1.webp",
