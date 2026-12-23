@@ -134,6 +134,25 @@
     {
       "type": "photo",
       "images": [
+        "img/20261223130808-1.webp",
+        "img/20261223130808-2.webp"
+      ],
+      "title": "26-09-03",
+      "url": "https://weverse.io/hearts2hearts/artist/1-179985526?hl=ko",
+      "source": "위버스",
+      "date": "2026.09.03",
+      "hashtags": [
+        "앞없쭌",
+        "중단발"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261223130808-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261223130659-1.webp",
         "img/20261223130659-2.webp",
         "img/20261223130659-3.webp",
