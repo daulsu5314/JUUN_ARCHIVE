@@ -134,6 +134,22 @@
     {
       "type": "video",
       "kind": "youtube",
+      "link": "https://youtube.com/shorts/an0VcvoNTow?si=Yll9-wdmxtmVdZ78",
+      "poster": "https://i.ytimg.com/vi/an0VcvoNTow/hqdefault.jpg",
+      "title": "25-10-15",
+      "url": "https://weverse.io/hearts2hearts/artist/2-165709742?hl=ko",
+      "source": "위버스",
+      "date": "2025.10.15",
+      "hashtags": [
+        "풍경"
+      ],
+      "tags": [
+        "solo"
+      ]
+    },
+    {
+      "type": "video",
+      "kind": "youtube",
       "link": "https://youtube.com/shorts/pUoUuiHZGFg?si=c_rQk_0F529GqYR2",
       "poster": "https://i.ytimg.com/vi/pUoUuiHZGFg/hqdefault.jpg",
       "title": "25-09-21",
