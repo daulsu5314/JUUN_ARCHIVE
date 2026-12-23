@@ -134,6 +134,36 @@
     {
       "type": "photo",
       "images": [
+        "img/20261223141552-1.webp",
+        "img/20261223141552-2.webp",
+        "img/20261223141552-3.webp",
+        "img/20261223141552-4.webp",
+        "img/20261223141552-5.webp",
+        "img/20261223141552-6.webp",
+        "img/20261223141552-7.webp",
+        "img/20261223141552-8.webp",
+        "img/20261223141552-9.webp",
+        "img/20261223141552-10.webp"
+      ],
+      "title": "제주도",
+      "url": "https://weverse.io/hearts2hearts/artist/4-241937484?hl=ko",
+      "source": "위버스",
+      "date": "2026.10.01",
+      "hashtags": [
+        "앞없쭌",
+        "아살웨",
+        "쭌머니",
+        "음식",
+        "안경"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261223141552-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261223141327-1.webp"
       ],
       "title": "제주도",
