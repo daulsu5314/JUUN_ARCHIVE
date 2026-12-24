@@ -135,6 +135,30 @@
     {
       "type": "photo",
       "images": [
+        "img/20261224005817-1.webp",
+        "img/20261224005817-2.webp",
+        "img/20261224005817-3.webp",
+        "img/20261224005817-4.webp",
+        "img/20261224005817-5.webp",
+        "img/20261224005817-6.webp",
+        "img/20261224005817-7.webp"
+      ],
+      "title": "26 MMA",
+      "url": "https://weverse.io/hearts2hearts/artist/4-243825224?hl=ko",
+      "source": "위버스",
+      "date": "2026.11.15",
+      "hashtags": [
+        "앞없쭌",
+        "포니테일"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261224005817-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261224005724-1.webp"
       ],
       "title": "26 MMA",
