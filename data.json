@@ -135,6 +135,24 @@
     {
       "type": "photo",
       "images": [
+        "img/20261224004202-1.webp"
+      ],
+      "title": "26 뉴욕",
+      "url": "https://weverse.io/hearts2hearts/artist/0-181364126?hl=ko",
+      "source": "위버스",
+      "date": "2026.11.05",
+      "hashtags": [
+        "이안",
+        "쭈잉껌"
+      ],
+      "tags": [
+        "unit"
+      ],
+      "thumb": "img/20261224004202-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261224004117-1.webp"
       ],
       "title": "26 뉴욕",
