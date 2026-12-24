@@ -135,6 +135,27 @@
     {
       "type": "photo",
       "images": [
+        "img/20261224003819-1.webp",
+        "img/20261224003819-2.webp"
+      ],
+      "title": "26 뉴욕",
+      "url": "https://weverse.io/hearts2hearts/artist/0-181364126?hl=ko",
+      "source": "위버스",
+      "date": "2026.11.05",
+      "hashtags": [
+        "앞없쭌",
+        "포니테일",
+        "안경",
+        "섬섬옥쭌"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261224003819-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261224003334-1.webp"
       ],
       "title": "돼지 잠옷",
