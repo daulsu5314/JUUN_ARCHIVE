@@ -135,6 +135,29 @@
     {
       "type": "photo",
       "images": [
+        "img/20261225161145-1.webp",
+        "img/20261225161145-2.webp",
+        "img/20261225161145-3.webp",
+        "img/20261225161145-4.webp"
+      ],
+      "title": "26 뮤뱅 도쿄",
+      "url": "https://weverse.io/hearts2hearts/artist/3-244867525?hl=ko",
+      "source": "위버스",
+      "date": "2026.12.13",
+      "hashtags": [
+        "앞없쭌",
+        "생머리",
+        "제복",
+        "음식"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261225161145-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261225160832-1.webp",
         "img/20261225160832-2.webp",
         "img/20261225160832-3.webp",
