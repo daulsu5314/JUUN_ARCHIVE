@@ -135,6 +135,30 @@
     {
       "type": "photo",
       "images": [
+        "img/20261225152035-1.webp",
+        "img/20261225152035-2.webp",
+        "img/20261225152035-3.webp",
+        "img/20261225152035-4.webp",
+        "img/20261225152035-5.webp",
+        "img/20261225152035-6.webp"
+      ],
+      "title": "26 일본팬이벤트",
+      "url": "https://weverse.io/hearts2hearts/artist/3-244200778?hl=ko",
+      "source": "위버스",
+      "date": "2026.11.24",
+      "hashtags": [
+        "앞없쭌",
+        "아살웨",
+        "트레이닝복"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261225152035-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261225151911-1.webp"
       ],
       "title": "26 MAMA",
