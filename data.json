@@ -135,6 +135,29 @@
     {
       "type": "photo",
       "images": [
+        "img/20261225163733-1.webp"
+      ],
+      "title": "26 가요대전",
+      "url": "https://weverse.io/hearts2hearts/artist/4-245206717?hl=ko",
+      "source": "위버스",
+      "date": "2026.12.25",
+      "hashtags": [
+        "앞없쭌",
+        "로우테일",
+        "교복",
+        "셔츠",
+        "넥타이",
+        "팥빵즈",
+        "에이나"
+      ],
+      "tags": [
+        "unit"
+      ],
+      "thumb": "img/20261225163733-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261225163621-1.webp"
       ],
       "title": "26 가요대전",
