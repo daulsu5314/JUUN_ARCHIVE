@@ -135,6 +135,34 @@
     {
       "type": "photo",
       "images": [
+        "img/20261225162306-1.webp",
+        "img/20261225162306-2.webp",
+        "img/20261225162306-3.webp",
+        "img/20261225162306-4.webp"
+      ],
+      "title": "26-12-20",
+      "url": "https://weverse.io/hearts2hearts/artist/4-245035797?hl=ko",
+      "source": "위버스",
+      "date": "2026.12.20",
+      "hashtags": [
+        "생일",
+        "팥빵즈",
+        "에이나",
+        "앞없쭌",
+        "아살웨",
+        "중단발",
+        "생머리",
+        "셔츠",
+        "넥타이"
+      ],
+      "tags": [
+        "unit"
+      ],
+      "thumb": "img/20261225162306-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261225162049-1.webp"
       ],
       "title": "26-12-19",
