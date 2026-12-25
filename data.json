@@ -135,6 +135,31 @@
     {
       "type": "photo",
       "images": [
+        "img/20261225160011-1.webp",
+        "img/20261225160011-2.webp",
+        "img/20261225160011-3.webp",
+        "img/20261225160011-4.webp",
+        "img/20261225160011-5.webp",
+        "img/20261225160011-6.webp"
+      ],
+      "title": "26-12-03",
+      "url": "https://weverse.io/hearts2hearts/artist/4-244484072?hl=ko",
+      "source": "위버스",
+      "date": "2026.12.03",
+      "hashtags": [
+        "비니",
+        "안경",
+        "생일",
+        "주인장픽"
+      ],
+      "tags": [
+        "solo"
+      ],
+      "thumb": "img/20261225160011-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261225155848-1.webp",
         "img/20261225155848-2.webp",
         "img/20261225155848-3.webp"
