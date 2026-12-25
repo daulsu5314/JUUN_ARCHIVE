@@ -135,6 +135,27 @@
     {
       "type": "photo",
       "images": [
+        "img/20261225155205-1.webp"
+      ],
+      "title": "26 유니버셜",
+      "url": "https://weverse.io/hearts2hearts/artist/3-244402708?hl=ko",
+      "source": "위버스",
+      "date": "2026.11.30",
+      "hashtags": [
+        "앞없쭌",
+        "생머리",
+        "모자",
+        "팥빵즈",
+        "에이나"
+      ],
+      "tags": [
+        "unit"
+      ],
+      "thumb": "img/20261225155205-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261225155108-1.webp"
       ],
       "title": "26 유니버셜",
