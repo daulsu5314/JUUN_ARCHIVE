@@ -135,6 +135,26 @@
     {
       "type": "photo",
       "images": [
+        "img/20261226045429-1.webp"
+      ],
+      "title": "26-02-24",
+      "url": "https://weverse.io/hearts2hearts/artist/3-221348839?hl=ko",
+      "source": "위버스",
+      "date": "2026.02.24",
+      "hashtags": [
+        "TheChase",
+        "단체",
+        "밀금발",
+        "뒷모습"
+      ],
+      "tags": [
+        "group"
+      ],
+      "thumb": "img/20261226045429-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261226044125-1.webp",
         "img/20261226044125-2.webp"
       ],
