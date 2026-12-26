@@ -135,6 +135,30 @@
     {
       "type": "photo",
       "images": [
+        "img/20261226054423-1.webp",
+        "img/20261226054423-2.webp",
+        "img/20261226054423-3.webp"
+      ],
+      "title": "26-12-03",
+      "url": "https://weverse.io/hearts2hearts/artist/3-244466387?hl=ko",
+      "source": "위버스",
+      "date": "2026.12.03",
+      "hashtags": [
+        "우주즈",
+        "지우",
+        "생일",
+        "앞없쭌",
+        "아살웨",
+        "거울셀카"
+      ],
+      "tags": [
+        "unit"
+      ],
+      "thumb": "img/20261226054423-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261226054250-1.webp"
       ],
       "title": "26-11-25",
