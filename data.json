@@ -135,6 +135,24 @@
     {
       "type": "photo",
       "images": [
+        "img/20261226075252-1.webp"
+      ],
+      "title": "26-02-10",
+      "url": "https://weverse.io/hearts2hearts/artist/0-169748479?hl=ko",
+      "source": "위버스",
+      "date": "2026.02.10",
+      "hashtags": [
+        "단체",
+        "연습실"
+      ],
+      "tags": [
+        "group"
+      ],
+      "thumb": "img/20261226075252-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261226075018-1.webp",
         "img/20261226075018-2.webp",
         "img/20261226075018-3.webp"
