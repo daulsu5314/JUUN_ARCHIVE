@@ -135,6 +135,29 @@
     {
       "type": "photo",
       "images": [
+        "img/20261226053936-1.webp"
+      ],
+      "title": "26 뉴욕",
+      "url": "https://weverse.io/hearts2hearts/artist/1-180861533?hl=ko",
+      "source": "위버스",
+      "date": "2026.10.10",
+      "hashtags": [
+        "지우",
+        "스텔라",
+        "에이나",
+        "예온",
+        "반묶음",
+        "안경",
+        "앞없쭌"
+      ],
+      "tags": [
+        "unit"
+      ],
+      "thumb": "img/20261226053936-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261226053653-1.webp",
         "img/20261226053653-2.webp"
       ],
