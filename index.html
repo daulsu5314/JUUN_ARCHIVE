@@ -425,7 +425,7 @@ details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
     </div>
 
     <div id="admPanel" hidden>
-      <p class="hint">올린 사진은 깃허브 저장소에 바로 저장되고, 1~2분 뒤 사이트에 반영돼요. <button class="adm-open" id="logout">나가기</button></p>
+      <p class="hint">올린 사진과 목록은 바로 저장되고, 늦어도 1~2분 뒤 사이트에 반영돼요. <button class="adm-open" id="logout">나가기</button></p>
       <div class="aqnav" aria-label="바로가기"><button type="button" data-go="upF">새로 올리기</button><button type="button" data-go="profBox">프로필 수정</button><button type="button" data-go="lTools">올라간 목록</button></div>
 
       <details class="set box" id="ghSet">
@@ -441,11 +441,30 @@ details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
         <p class="msg" id="ghMsg"></p>
       </details>
 
+      <details class="set box" id="r2Set" style="margin-top:12px">
+        <summary>사진 저장소 연결 (Cloudflare R2)</summary>
+        <p class="hint" id="r2State"></p>
+        <div class="row">
+          <label class="fld">Worker 주소<input id="r2U" autocomplete="off" inputmode="url" placeholder="https://juun-gallery.내이름.workers.dev"></label>
+          <label class="fld">업로드 비밀키 (UPLOAD_KEY)<input type="password" id="r2K" autocomplete="off"></label>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <button class="btn ghost" id="r2Gen" type="button">새 비밀키 만들기</button>
+          <button class="btn ghost" id="r2Save" type="button">저장하고 연결 확인</button>
+        </div>
+        <p class="msg" id="r2Msg"></p>
+        <div id="r2Move" hidden>
+          <p class="hint" style="margin:0 0 10px">누르면 <b>앞으로 올리는</b> 사진·영상과 목록이 R2에 저장돼요. 지금 올라가 있는 사진·영상은 옮기거나 지우지 않고 그 자리 그대로 보여요.</p>
+          <button class="btn" id="r2Go" type="button">새 자료부터 R2에 저장하기</button>
+        </div>
+        <p class="msg" id="r2Prog"></p>
+      </details>
+
       <h4>저장소 용량</h4>
       <div class="box use" id="useBox">
         <div class="use-top"><b id="useNum">—</b><span id="useTxt">깃허브 연결 후 표시돼요</span></div>
         <div class="bar" id="useBar"><i></i></div>
-        <p class="hint" style="margin:0">Vercel로 배포해서 깃허브 저장소 기준으로 5GB까지 쓸 수 있어요(1GB까지가 가장 쾌적). 파일 하나는 100MB 이하여야 해요. 지운 파일도 기록에 남아서 용량이 줄지 않아요. 깃허브가 계산하는 값이라 몇 분 늦게 바뀔 수 있어요. <button class="adm-open" id="useRe" type="button">새로고침</button></p>
+        <p class="hint" style="margin:0"><span id="useHint">Vercel로 배포해서 깃허브 저장소 기준으로 5GB까지 쓸 수 있어요(1GB까지가 가장 쾌적). 파일 하나는 100MB 이하여야 해요. 지운 파일도 기록에 남아서 용량이 줄지 않아요. 깃허브가 계산하는 값이라 몇 분 늦게 바뀔 수 있어요.</span> <button class="adm-open" id="useRe" type="button">새로고침</button></p>
       </div>
 
       <h4>새로 올리기</h4>
@@ -649,6 +668,10 @@ const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const store = {get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 const local = {};                       // 방금 올린 파일: 사이트 반영 전까지 미리보기
 const view = p => local[p] || p;
+const mp = p => DATA.media ? DATA.media + '/' + p : p;                                  // 새로 올리는 파일의 주소 (R2 연결 전에는 깃허브 경로)
+const inR2 = p => !!DATA.media && String(p || '').startsWith(DATA.media + '/');
+const own = p => !!p && (!/^https?:/.test(p) || inR2(p));                                // 우리가 올린 파일인지
+const soon = () => DATA.media ? '사이트에 바로 반영돼요.' : '사이트에는 1~2분 뒤에 반영돼요.';
 
 const PROF0 = {photo:'', en:'JUUN', ko:'주은', team:'HEARTS2HEARTS', motto:'노력은 배신하지 않는다.', bio:'주은이 제꺼니까 넘보지마세요 (개발자)', links:[],
   rows:[['이름','김주은 (金主恩, Kim Jueun)'],['생일','2008.12.03'],['포지션','메인댄서'],['MBTI','ISFP'],['키','166cm'],['혈액형','A']].map(([k, v]) => ({k, v}))};
@@ -659,6 +682,7 @@ function normProf(p){
     bio: String(p.bio || ''), links: Array.isArray(p.links) ? p.links.map(l => ({k: String(l.k || ''), u: String(l.u || '')})) : []};
 }
 let DATA = JSON.parse(JSON.stringify(SAMPLE)); DATA.profile = normProf(null);
+const fromJson = j => ({admin: j.admin || SAMPLE.admin, media: /^https?:\/\//.test(j.media || '') ? j.media.replace(/\/+$/, '') : '', cats: Array.isArray(j.cats) ? j.cats : SAMPLE.cats, tagList: Array.isArray(j.tagList) ? j.tagList : SAMPLE.tagList.slice(), srcList: Array.isArray(j.srcList) ? j.srcList : SAMPLE.srcList.slice(), profile: normProf(j.profile), items: j.items});
 let f = 'all', tag = '', shown = [], cur = 0, lbList = [], arcShown = [], sort = 'new', vw = 'home';
 try { const s = JSON.parse(store.get('juun-filter') || '{}'); f = s.f || 'all'; } catch(e) {}
 
@@ -925,6 +949,7 @@ function enter(){
   $('#ghO').value = gh.o; $('#ghR').value = gh.r; $('#ghB').value = gh.b; $('#ghT').value = gh.t;
   $('#ghSet').open = !gh.t;
   $('#upDate').value = today();
+  r2Show();
   pfLoad();
   renderList(); renderCats(); loadUsage(); setKind(upKind); setQ(qMode);
 }
@@ -942,10 +967,19 @@ $('#ghSave').addEventListener('click', () => {
   store.set('juun-gh', JSON.stringify({o:$('#ghO').value.trim(), r:$('#ghR').value.trim(), b:$('#ghB').value.trim() || 'main', t:$('#ghT').value.trim()}));
   say('#ghMsg', '저장했어요.', 'ok'); loadUsage();
 });
-const LIMIT = 5 * 1024 * 1024 * 1024, SOFT = 1024 * 1024 * 1024;   // 깃허브 저장소: 1GB 권장, 5GB 이하 강력 권장
+const GB = 1024 * 1024 * 1024; let LIMIT = 5 * GB, SOFT = GB;   // 깃허브 저장소: 1GB 권장, 5GB 이하 강력 권장
 const mb = n => n >= 1024 * 1024 * 1024 ? (n / 1024 / 1024 / 1024).toFixed(2) + 'GB' : (n / 1024 / 1024).toFixed(n < 10 * 1024 * 1024 ? 1 : 0) + 'MB';
 let used = null;
 async function loadUsage(){
+  if (DATA.media) {                                  // R2를 쓰는 중이면 R2 용량을 보여줘요 (무료 10GB)
+    LIMIT = 10e9; SOFT = 8e9;
+    $('#useHint').textContent = '새로 올린 자료는 Cloudflare R2에 저장돼요. 이 숫자는 R2에 있는 것만 세요. 10GB까지 무료이고, 지우면 용량도 줄어요. 넘으면 요금이 나올 수 있어요.';
+    if (!r2set().k) { $('#useTxt').textContent = '사진 저장소 비밀키를 넣으면 표시돼요'; return; }
+    $('#useTxt').textContent = '확인 중…';
+    try { used = [...(await r2list()).values()].reduce((a, b) => a + b, 0); showUsage(); }
+    catch(e) { $('#useTxt').textContent = e.message; }
+    return;
+  }
   const g = gset();
   if (!g.o || !g.r || !g.t) return;
   $('#useTxt').textContent = '확인 중…';
@@ -960,8 +994,8 @@ async function loadUsage(){
 function showUsage(){
   if (used == null) return;
   const pct = Math.min(100, used / LIMIT * 100);
-  $('#useNum').textContent = `${mb(used)} / 5GB`;
-  $('#useTxt').textContent = pct >= 80 ? '거의 다 찼어요. 영상은 유튜브 링크로 넣고, 외부 저장소로 옮길 때예요.' : used >= SOFT ? `${pct.toFixed(0)}% 사용 · 1GB를 넘어서 저장소가 조금 느려질 수 있어요` : `${pct.toFixed(0)}% 사용 · 여유 ${mb(LIMIT - used)}`;
+  $('#useNum').textContent = `${mb(used)} / ${DATA.media ? '10GB' : '5GB'}`;
+  $('#useTxt').textContent = DATA.media ? `${pct.toFixed(0)}% 사용 · 여유 ${mb(Math.max(0, LIMIT - used))}${pct >= 80 ? ' · 거의 다 찼어요' : ''}` : pct >= 80 ? '거의 다 찼어요. 영상은 유튜브 링크로 넣고, 외부 저장소로 옮길 때예요.' : used >= SOFT ? `${pct.toFixed(0)}% 사용 · 1GB를 넘어서 저장소가 조금 느려질 수 있어요` : `${pct.toFixed(0)}% 사용 · 여유 ${mb(LIMIT - used)}`;
   $('#useBar').className = 'bar' + (pct >= 80 ? ' full' : used >= SOFT ? ' warn' : '');
   $('#useBar i').style.width = Math.max(pct, 1) + '%';
 }
@@ -1005,9 +1039,67 @@ async function git(path, opt = {}){
   }
   return res.json();
 }
+/* ── 외부 저장소(Cloudflare R2): 사진·영상은 여기에, 목록(data.json)은 깃허브에 ── */
+function r2set(){
+  let s = {}; try { s = JSON.parse(store.get('juun-r2') || '{}'); } catch(e) {}
+  return {u: DATA.media || s.u || '', k: s.k || ''};
+}
+async function r2(path, opt = {}){
+  const c = r2set();
+  if (!c.u || !c.k) throw new Error('사진 저장소 연결(Worker 주소, 비밀키)을 먼저 채워주세요.');
+  for (let n = 0; ; n++) {
+    let res = null;
+    try { res = await fetch(`${c.u}/${path}`, {...opt, headers: {Authorization: `Bearer ${c.k}`, ...(opt.headers || {})}, cache: 'no-store'}); } catch(e) {}
+    if (res && res.ok) return res.json();
+    if (n < 2 && (!res || res.status >= 500 || res.status === 429)) { await new Promise(r => setTimeout(r, 800 * (n + 1))); continue; }
+    if (!res) throw new Error('사진 저장소에 연결하지 못했어요. Worker 주소를 확인해 주세요.');
+    const j = await res.json().catch(() => ({}));
+    throw new Error(`사진 저장소: ${j.error || '오류 ' + res.status}`);
+  }
+}
+const MIME = {webp:'image/webp', jpg:'image/jpeg', jpeg:'image/jpeg', png:'image/png', gif:'image/gif', avif:'image/avif', svg:'image/svg+xml', mp4:'video/mp4', webm:'video/webm', mov:'video/quicktime'};
+const r2put = (path, body) => r2(path, {method: 'PUT', body, headers: {'Content-Type': MIME[path.split('.').pop().toLowerCase()] || (path.startsWith('video/') ? 'video/mp4' : 'image/jpeg')}});
+let dataTag = '', leftover = false;                  // 마지막으로 읽은 목록의 버전 (다른 기기에서 바뀐 걸 덮어쓰지 않게)
+async function r2data(body, tag){
+  const j = await r2('data.json', {method: 'PUT', body, headers: {'Content-Type': 'application/json', ...(tag ? {'If-Match': tag} : {})}});
+  dataTag = j.etag;
+}
+async function r2list(){                             // 경로 → 크기
+  const all = new Map(); let cursor = '';
+  do {
+    const j = await r2('_list' + (cursor ? '?cursor=' + encodeURIComponent(cursor) : ''));
+    j.files.forEach(([k, n]) => all.set(k, n)); cursor = j.cursor;
+  } while (cursor);
+  return all;
+}
+const unb64 = t => Uint8Array.from(atob(t), c => c.charCodeAt(0));
+
 async function flush(message){
   if (!pending.size) return;
-  const g = gset(), branch = encodeURIComponent(g.b), work = [...pending];
+  const work = [...pending];
+  leftover = false;
+  if (!DATA.media) { await commitFiles(work, message); work.forEach(([p]) => pending.delete(p)); return; }
+  const cut = p => p.slice(DATA.media.length + 1), ups = work.filter(([p, v]) => inR2(p) && !v.del), done = [];
+  try {
+    for (const [p, v] of ups) {                      // 1) 사진·영상을 R2에 먼저 올리고
+      if (ups.length > 1) say('#upMsg', `사진 저장소로 보내는 중… ${done.length + 1} / ${ups.length}`);
+      done.push(p); await r2put(cut(p), unb64(v.b64));
+    }
+    const list = pending.get('data.json');           // 2) 목록을 R2에 저장
+    if (list) await r2data(unb64(list.b64), dataTag);
+  } catch(e) {
+    for (const p of done) await r2(cut(p), {method: 'DELETE'}).catch(() => {});  // 실패하면 이번에 올린 것만 되돌리기
+    throw e;
+  }
+  const dels = work.filter(([, v]) => v.del);        // 3) 직접 삭제·교체한 파일만, 목록 저장이 끝난 뒤 정리
+  for (const [p] of dels.filter(([p]) => inR2(p))) await r2(cut(p), {method: 'DELETE'}).catch(() => { leftover = true; });
+  const old = dels.filter(([p]) => !inR2(p));
+  if (old.length) await commitFiles(old, message).catch(() => { leftover = true; });
+  work.forEach(([p]) => pending.delete(p));
+}
+async function commitFiles(work, message){
+  if (!work.length) return;
+  const g = gset(), branch = encodeURIComponent(g.b);
   const blobs = [];
   let n = 0;
   for (const [path, v] of work) {                 // 파일 내용을 먼저 깃허브에 보내 두고
@@ -1025,24 +1117,78 @@ async function flush(message){
       const have = new Set((tree.tree || []).map(t => t.path));
       entries = blobs.filter(b => b.sha !== null || have.has(b.path));
     }
-    if (!entries.length) { pending.clear(); return; }
-    const tree = await git('trees', {method: 'POST', body: JSON.stringify({base_tree: head.tree.sha, tree: entries})});
+    if (!entries.length) return;
+    let tree = head.tree;
+    for (let i = 0; i < entries.length; i += 500)   // 파일이 아주 많으면 나눠서 보내고 커밋은 한 번만
+      tree = await git('trees', {method: 'POST', body: JSON.stringify({base_tree: tree.sha, tree: entries.slice(i, i + 500)})});
     const commit = await git('commits', {method: 'POST', body: JSON.stringify({message, tree: tree.sha, parents: [ref.object.sha]})});
     try {
       await git(`refs/heads/${branch}`, {method: 'PATCH', body: JSON.stringify({sha: commit.sha})});
-      for (const [path] of work) pending.delete(path);
       return;
     } catch(e) { if (e.status !== 422 || attempt === 2) throw e; }   // 그 사이 다른 저장이 끼어들면 다시
   }
 }
+/* R2 연결 화면과 사진 옮기기 */
+function r2Show(){
+  const c = r2set();
+  $('#r2U').value = c.u; $('#r2U').readOnly = !!DATA.media; $('#r2K').value = c.k;
+  $('#r2State').textContent = DATA.media ? '연결됨 · 새로 올리는 사진과 영상은 R2에 저장돼요. 다른 기기에서 관리하려면 그 기기에도 비밀키를 넣어주세요.' : '아직 깃허브에 저장하고 있어요. 연결하면 새 사진이 배포 용량을 차지하지 않고, 올릴 때 새 배포도 생기지 않아요.';
+  $('#r2Move').hidden = !!DATA.media || !c.u || !c.k; 
+  if (DATA.media && !c.k) $('#r2Set').open = true;
+}
+$('#r2Gen').addEventListener('click', () => {
+  if (DATA.media && r2set().k) return say('#r2Msg', '이미 연결돼 있어요. 바꾸려면 Cloudflare의 UPLOAD_KEY를 먼저 바꾼 뒤 그 값을 넣어주세요.', 'err');
+  $('#r2K').value = [...crypto.getRandomValues(new Uint8Array(24))].map(x => x.toString(16).padStart(2, '0')).join('');
+  $('#r2K').type = 'text'; $('#r2K').select();
+  say('#r2Msg', '이 값을 복사해서 Cloudflare Worker의 UPLOAD_KEY에 똑같이 넣어주세요.');
+});
+$('#r2Save').addEventListener('click', async () => {
+  let u = ''; try { const x = new URL($('#r2U').value.trim()); u = x.origin; } catch(_) {}
+  const k = $('#r2K').value.trim();
+  if (!u || !k) return say('#r2Msg', 'Worker 주소(https://…)와 비밀키를 모두 넣어주세요.', 'err');
+  const before = store.get('juun-r2') || '{}';
+  store.set('juun-r2', JSON.stringify({u, k})); say('#r2Msg', '확인 중…');
+  try { const n = (await r2list()).size; $('#r2K').type = 'password'; say('#r2Msg', `연결됐어요. 지금 R2에 파일 ${n}개가 있어요.`, 'ok'); loadUsage(); }
+  catch(e) { store.set('juun-r2', before); const m = e.message; r2Show(); $('#r2U').value = u; $('#r2K').value = k; return say('#r2Msg', m, 'err'); }
+  r2Show();
+});
+let moving = false;
+addEventListener('beforeunload', e => { if (moving) e.preventDefault(); });
+$('#r2Go').addEventListener('click', async () => {
+  const lock = [...document.querySelectorAll('#admPanel button')].filter(b => !b.disabled);
+  moving = true; lock.forEach(b => b.disabled = true);
+  const keep = DATA;
+  try {
+    say('#r2Prog', '깃허브에서 최신 목록을 읽는 중…');
+    const g = gset(); if (!g.t) throw new Error('깃허브 연결 설정을 먼저 채워주세요.');
+    const r = await fetch(`https://api.github.com/repos/${encodeURIComponent(g.o)}/${encodeURIComponent(g.r)}/contents/data.json?ref=${encodeURIComponent(g.b)}`, {headers: {Authorization: `Bearer ${g.t}`, Accept: 'application/vnd.github.raw+json'}, cache: 'no-store'});
+    if (!r.ok) throw new Error(`깃허브에서 목록을 못 읽었어요 (${r.status}).`);
+    const j = await r.json();
+    if (!Array.isArray(j.items) || !j.items.length) throw new Error('깃허브의 목록이 비어 있어서 멈췄어요. 바뀐 건 없어요.');
+    if (j.media) throw new Error('이미 R2로 연결돼 있어요. 새로고침해 주세요.');
+    const u = r2set().u, next = {...j, media: u}, text = JSON.stringify(next, null, 2) + '\n';
+    say('#r2Prog', '목록을 R2에 복사하고 확인하는 중…');
+    await r2data(new Blob([text]));
+    const back = await (await fetch(`${u}/data.json`, {cache: 'no-store'})).text();
+    if (back !== text) throw new Error('R2에 저장된 목록이 원본과 달라서 멈췄어요. 사이트는 그대로예요.');
+    say('#r2Prog', '사이트에 R2 주소를 등록하는 중…');
+    await commitFiles([['data.json', {b64: await b64text(text)}]], '새 자료 저장소를 Cloudflare R2로 연결');
+    DATA = fromJson(next); loaded = true;
+    say('#r2Prog', `연결했어요. 지금 있는 게시물 ${j.items.length}개는 그대로 있고, 앞으로 올리는 자료는 R2에 저장돼요. 1~2분 뒤 새로고침해 주세요.`, 'ok');
+  } catch(e) { DATA = keep; say('#r2Prog', e.message, 'err'); }
+  lock.forEach(b => b.disabled = false); moving = false; r2Show(); render(); renderCats(); pfLoad(); loadUsage();
+});
+
 async function b64(blob){
   const u = new Uint8Array(await blob.arrayBuffer()); let s = '';
   for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000));
   return btoa(s);
 }
 const b64text = t => b64(new Blob([t]));
+let loaded = false;
 async function saveData(msg){
-  const out = {admin: DATA.admin, cats: DATA.cats, tagList: DATA.tagList, srcList: DATA.srcList, profile: DATA.profile, items: DATA.items};
+  if (!loaded) { discard(); throw new Error('최신 목록을 못 불러와서 저장을 막았어요. 새로고침한 뒤 다시 해주세요.'); }
+  const out = {admin: DATA.admin, ...(DATA.media ? {media: DATA.media} : {}), cats: DATA.cats, tagList: DATA.tagList, srcList: DATA.srcList, profile: DATA.profile, items: DATA.items};
   await put('data.json', await b64text(JSON.stringify(out, null, 2) + '\n'));
   try { await flush(msg); } catch(e) { discard(); throw e; }      // 실패하면 모아둔 것도 버려서 다음 저장에 섞이지 않게
 }
@@ -1192,7 +1338,7 @@ function warnReel(){
   const w = $('#vidWarn');
   if (upKind === 'video' && vKind === 'reel' && reel) {
     const left = used != null ? ` 남은 용량은 약 ${mb(Math.max(0, LIMIT - used))}예요.` : '';
-    w.textContent = `영상 파일은 저장소 용량을 차지하고 지워도 줄지 않아요(이 영상 ${mb(reel.file.size)}).${left}`;
+    w.textContent = `영상 파일은 저장소 용량을 차지해요(이 영상 ${mb(reel.file.size)}).${left}`;
     w.classList.add('on');
   } else w.classList.remove('on');
 }
@@ -1231,19 +1377,19 @@ $('#upF').addEventListener('submit', async e => {
           images.push(p.link);
           if (n === 0) {
             try {                                                  // 사이트가 허락하면 썸네일도 만들어요
-              const tb = await makeThumb(p.link), thumb = `img/${id}-thumb.${extOf(tb.type)}`;
+              const tb = await makeThumb(p.link), thumb = mp(`img/${id}-thumb.${extOf(tb.type)}`);
               await put(thumb, await b64(tb), `썸네일 추가 ${thumb}`);
               local[thumb] = URL.createObjectURL(tb); bytes += tb.size; base.thumb = thumb;
             } catch(_) {}
           }
           continue;
         }
-        const blob = await shrink(p.file), src = `img/${id}-${n + 1}.${extOf(blob.type)}`;
+        const blob = await shrink(p.file), src = mp(`img/${id}-${n + 1}.${extOf(blob.type)}`);
         await put(src, await b64(blob), `사진 추가 ${src}`);
         local[src] = URL.createObjectURL(blob); images.push(src); bytes += blob.size;
         if (n === 0) {                                               // 목록용 작은 썸네일 (대표 이미지)
           try {
-            const tb = await makeThumb(blob), thumb = `img/${id}-thumb.${extOf(tb.type)}`;
+            const tb = await makeThumb(blob), thumb = mp(`img/${id}-thumb.${extOf(tb.type)}`);
             await put(thumb, await b64(tb), `썸네일 추가 ${thumb}`);
             local[thumb] = URL.createObjectURL(tb); bytes += tb.size; base.thumb = thumb;
           } catch(_) {}
@@ -1256,7 +1402,7 @@ $('#upF').addEventListener('submit', async e => {
     } else {
       say('#upMsg', '영상 올리는 중…');
       const ext = (reel.file.name.split('.').pop() || 'mp4').toLowerCase().replace(/[^a-z0-9]/g, '') || 'mp4';
-      const src = `video/${id}.${ext}`, poster = `img/${id}-poster.jpg`;
+      const src = mp(`video/${id}.${ext}`), poster = mp(`img/${id}-poster.jpg`);
       await put(src, await b64(reel.file), `릴스 추가 ${src}`);
       await put(poster, await b64(reel.poster), `썸네일 추가 ${poster}`);
       local[src] = reel.url; local[poster] = URL.createObjectURL(reel.poster); bytes += reel.file.size + reel.poster.size;
@@ -1265,7 +1411,7 @@ $('#upF').addEventListener('submit', async e => {
     DATA.items.unshift(item);
     say('#upMsg', '목록 저장 중…');
     await saveData(`${base.title} 추가`);
-    say('#upMsg', `'${base.title}' 올렸어요. 사이트에는 1~2분 뒤 모두에게 보여요.`, 'ok');
+    say('#upMsg', `'${base.title}' 올렸어요. ${soon()}`, 'ok');
     resetForm();
     if (used != null) { used += bytes; showUsage(); } setTimeout(loadUsage, 4000);
   } catch(err) {
@@ -1380,12 +1526,12 @@ $('#pfSave').addEventListener('click', async () => {
   next.links.forEach(l => l.u = okUrl(l.u));
   say('#pfMsg', '저장 중…');
   try {
-    if (pfFileBlob) { const pth = `img/profile-${stamp()}.webp`; await put(pth, await b64(pfFileBlob)); local[pth] = URL.createObjectURL(pfFileBlob); next.photo = pth; }
-    if (old && old !== next.photo && /^img\/profile-/.test(old)) await remove(old);
+    if (pfFileBlob) { const pth = mp(`img/profile-${stamp()}.webp`); await put(pth, await b64(pfFileBlob)); local[pth] = URL.createObjectURL(pfFileBlob); next.photo = pth; }
+    if (old && old !== next.photo && own(old) && /(^|\/)img\/profile-/.test(old)) await remove(old);
     DATA.profile = next;
     await saveData('프로필 수정');
     pfLoad(); renderProf();
-    say('#pfMsg', '저장했어요! 사이트에는 1~2분 뒤에 반영돼요.', 'ok');
+    say('#pfMsg', '저장했어요! ' + soon(), 'ok');
   } catch(err) { DATA.profile = JSON.parse(before); say('#pfMsg', err.message, 'err'); }
 });
 
@@ -1464,13 +1610,13 @@ function renderList(){
 }
 async function commit(msg, done){
   say('#listMsg', '저장 중…');
-  try { await saveData(msg); say('#listMsg', done, 'ok'); setTimeout(loadUsage, 4000); return true; }
+  try { await saveData(msg); say('#listMsg', done + (leftover ? ' (목록에서는 빠졌지만 저장소에 파일이 남았을 수 있어요.)' : ''), 'ok'); setTimeout(loadUsage, 4000); return true; }
   catch(err) { say('#listMsg', err.message, 'err'); return false; }
 }
 async function dropFiles(gone){
   for (const it of gone)
     for (const p of new Set([...imgs(it), it.src, it.poster, it.thumb]))
-      if (p && !/^https?:/.test(p) && !DATA.items.some(x => imgs(x).includes(p) || x.src === p || x.poster === p || x.thumb === p)) await remove(p, `${p} 삭제`);
+      if (own(p) && !DATA.items.some(x => imgs(x).includes(p) || x.src === p || x.poster === p || x.thumb === p)) await remove(p, `${p} 삭제`);
 }
 ['#lQ', '#lSort'].forEach(id => $(id).addEventListener('input', () => { lPage = 0; renderList(); }));
 $('#lCatTabs').addEventListener('click', e => { const b = e.target.closest('[data-lc]'); if (b) { lCat = b.dataset.lc; lPage = 0; renderList(); } });
@@ -1574,7 +1720,7 @@ $('#edF').addEventListener('submit', async e => {
   if (edPoster && edPosterTouched) {
     try {
       say('#edMsg', '썸네일 올리는 중…');
-      const pth = `img/${stamp()}-poster.jpg`;
+      const pth = mp(`img/${stamp()}-poster.jpg`);
       await put(pth, await b64(edPoster), `릴스 썸네일 변경 ${pth}`);
       local[pth] = URL.createObjectURL(edPoster); it.poster = pth;
     } catch(err) { discard(); say('#edMsg', err.message, 'err'); return; }
@@ -1584,14 +1730,14 @@ $('#edF').addEventListener('submit', async e => {
     delete it.thumb;
     try {
       say('#edMsg', '대표 썸네일 만드는 중…');
-      const tb = await makeThumb(view(it.images[0])), thumb = `img/${stamp()}-thumb.${extOf(tb.type)}`;
+      const tb = await makeThumb(view(it.images[0])), thumb = mp(`img/${stamp()}-thumb.${extOf(tb.type)}`);
       await put(thumb, await b64(tb), `썸네일 추가 ${thumb}`);
       local[thumb] = URL.createObjectURL(tb); it.thumb = thumb;
     } catch(_) {}
   }
   const btn = $('#edSave'); btn.disabled = true; say('#edMsg', '저장 중…');
   if (oldThumb && oldThumb !== it.thumb) await remove(oldThumb);
-  if (oldPoster && oldPoster !== it.poster && !/^https?:/.test(oldPoster)) await remove(oldPoster);
+  if (oldPoster && oldPoster !== it.poster && own(oldPoster)) await remove(oldPoster);
   try {
     await saveData(`${it.title} 수정`); $('#edDlg').close(); say('#listMsg', `'${it.title}'을(를) 고쳤어요.`, 'ok');
   }
@@ -1652,11 +1798,25 @@ function fit(){
 const fitObs = new ResizeObserver(fit); fitObs.observe(hin);
 if (document.fonts) document.fonts.ready.then(fit);
 
-/* 시작: data.json 읽기 */
+/* 시작: data.json 읽기 (R2가 연결돼 있으면 최신 목록은 R2에서) */
+async function loadData(){
+  const r = await fetch('data.json?t=' + Date.now(), {cache: 'no-store'});
+  if (r.status === 404) { loaded = true; return null; }
+  if (!r.ok) return null;
+  const j = await r.json();
+  if (!Array.isArray(j.items)) return null;
+  const media = fromJson(j).media;
+  if (!media) { loaded = true; return j; }
+  try {
+    const q = await fetch(media + '/data.json', {cache: 'no-cache'});
+    if (!q.ok) throw 0;
+    const k = await q.json(); if (!Array.isArray(k.items)) throw 0;
+    dataTag = q.headers.get('ETag') || ''; loaded = true; return {...k, media};
+  } catch(_) { return j; }                          // R2가 잠깐 안 되면 기존 목록이라도 보여주기 (이때는 저장 막음)
+}
 render();
-fetch('data.json?t=' + Date.now(), {cache: 'no-store'})
-  .then(r => r.ok ? r.json() : Promise.reject())
-  .then(j => { if (j && Array.isArray(j.items)) { DATA = {admin: j.admin || SAMPLE.admin, cats: Array.isArray(j.cats) ? j.cats : SAMPLE.cats, tagList: Array.isArray(j.tagList) ? j.tagList : SAMPLE.tagList.slice(), srcList: Array.isArray(j.srcList) ? j.srcList : SAMPLE.srcList.slice(), profile: normProf(j.profile), items: j.items}; upSrc.render(); upTags.render(); render(); renderProf(); pfLoad(); } })
+loadData()
+  .then(j => { if (j) { DATA = fromJson(j); upSrc.render(); upTags.render(); render(); renderProf(); pfLoad(); } })
   .catch(() => {})
   .finally(() => { let s = null; try { s = sessionStorage.getItem('juun-admin'); } catch(_) {} if (s) { $('#adm').classList.add('on'); enter(); } });
 }
