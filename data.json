@@ -135,6 +135,27 @@
     {
       "type": "photo",
       "images": [
+        "img/20261226065002-1.webp"
+      ],
+      "title": "26 경희대",
+      "url": "https://weverse.io/hearts2hearts/artist/3-241333924?hl=ko",
+      "source": "위버스",
+      "date": "2026.09.14",
+      "hashtags": [
+        "팥빵즈",
+        "에이나",
+        "앞없쭌",
+        "생머리",
+        "거울셀카"
+      ],
+      "tags": [
+        "unit"
+      ],
+      "thumb": "img/20261226065002-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261226064543-1.webp"
       ],
       "title": "26-07-16",
