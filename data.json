@@ -135,6 +135,24 @@
     {
       "type": "photo",
       "images": [
+        "img/20261226070220-1.webp"
+      ],
+      "title": "26 연고제",
+      "url": "https://weverse.io/hearts2hearts/artist/4-243201827?hl=ko",
+      "source": "위버스",
+      "date": "2026.10.29",
+      "hashtags": [
+        "지우",
+        "에이나"
+      ],
+      "tags": [
+        "unit"
+      ],
+      "thumb": "img/20261226070220-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261226065844-1.webp"
       ],
       "title": "26-12-03",
