@@ -135,6 +135,23 @@
     {
       "type": "photo",
       "images": [
+        "img/20261226063154-1.webp"
+      ],
+      "title": "25-12-21",
+      "url": "https://weverse.io/hearts2hearts/artist/3-216433288?hl=ko",
+      "source": "위버스",
+      "date": "2025.12.21",
+      "hashtags": [
+        "단체"
+      ],
+      "tags": [
+        "group"
+      ],
+      "thumb": "img/20261226063154-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261226062830-1.webp",
         "img/20261226062830-2.webp"
       ],
