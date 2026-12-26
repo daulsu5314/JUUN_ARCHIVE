@@ -135,6 +135,24 @@
     {
       "type": "photo",
       "images": [
+        "img/20261226063803-1.webp"
+      ],
+      "title": "26-03-14",
+      "url": "https://weverse.io/hearts2hearts/artist/2-171243377?hl=ko",
+      "source": "위버스",
+      "date": "2026.03.14",
+      "hashtags": [
+        "단체",
+        "RUDE!"
+      ],
+      "tags": [
+        "group"
+      ],
+      "thumb": "img/20261226063803-thumb.webp"
+    },
+    {
+      "type": "photo",
+      "images": [
         "img/20261226063154-1.webp"
       ],
       "title": "25-12-21",
