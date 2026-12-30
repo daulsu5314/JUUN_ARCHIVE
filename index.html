@@ -225,8 +225,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .calh button{width:44px;height:44px;border-radius:50%;font-size:22px;color:var(--ink)}
 .calh button:hover:not(:disabled){background:var(--card)}.calh button:disabled{opacity:.25;cursor:default}
 .months{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
-.months button{border-radius:12px;min-height:52px;font-size:15px;font-weight:600;color:var(--ink);background:var(--glow)}
-.months button:disabled{background:transparent}.months button:disabled,.days button:disabled{opacity:.35;cursor:default}
+.months button{border-radius:12px;min-height:52px;font-size:15px;font-weight:600;color:var(--ink)}
+.months button:hover:not(:disabled):not([aria-pressed=true]){background:var(--card)}
+.months button:disabled,.days button:disabled{opacity:.35;cursor:default}
 .months button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;text-align:center}
 .days span{font-size:12px;color:var(--mute);padding:4px 0 6px}
