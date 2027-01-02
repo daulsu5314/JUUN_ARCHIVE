@@ -212,14 +212,51 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .fcam:hover img{transform:scale(1.04)}
 .fcam b{display:block;font-size:16px;line-height:1.35;margin-top:10px}
 .fcam small{display:block;font-size:14px;color:var(--mute)}
-.agrid.talk{display:block;max-width:680px;margin:0 auto}
-.tday{display:block;text-align:center;font:700 14px/1 "Inter Tight",Pretendard,sans-serif;color:var(--sub);margin:44px 0 22px}
-.tday:first-child{margin-top:12px}
-.tk{margin:0 0 20px}
-.tk .tc{margin:0 0 8px;padding-left:12px;border-left:2px solid var(--line);font-size:14px;color:var(--mute);white-space:pre-line;overflow-wrap:anywhere}
-.tk .tb{display:inline-block;margin:0;max-width:100%;background:var(--glow);border-radius:4px 20px 20px 20px;padding:14px 20px;font-size:18px;line-height:1.6;white-space:pre-line;overflow-wrap:anywhere}
-.tk .tm{display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px;margin-top:4px;font-size:13px;color:var(--mute);min-height:20px}
-.tk .tm button,.tk .tm a{color:var(--sub);font-size:13px;padding:6px 0}.tk .tm a{text-decoration:underline}
+/* TALK: 왼쪽에서 이야깃거리를 고르고, 오른쪽에서 댓글을 쭉 읽어요 */
+[data-pg=talk] #arc .awrap,body:not([data-pg=talk]) .tkv{display:none}
+[data-pg=talk] .abar{background:var(--hero)}
+.tkv,.adm .agrid.talk{--tkg:light-dark(#686579,#a9adc4);--tkb:light-dark(#fff,#232c50)}
+.adm .agrid.talk{background:light-dark(#f4f2fc,#151c38);border-radius:12px;padding:0 16px}.adm .agrid.talk:empty{display:none}
+.tkv{display:grid;grid-template-columns:clamp(300px,29vw,420px) minmax(0,1fr);min-height:calc(100dvh - var(--ab,77px))}
+.tks{background:var(--bg);border-right:1px solid var(--line)}
+.tksi{position:sticky;top:var(--ab,77px);max-height:calc(100dvh - var(--ab,77px));overflow-y:auto;padding:32px 20px 24px max(20px,calc((100vw - var(--max))/2 - 18px))}
+.tkh{display:flex;align-items:baseline;gap:12px;padding:0 18px}
+.tks h2{font:800 40px/1 "Inter Tight",Pretendard,sans-serif;letter-spacing:-.04em;margin:0}
+.tkh span{font-size:15px;color:var(--tkg)}
+.tkt{padding:20px 0 14px}
+.tkt input{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid color-mix(in srgb,var(--ink) 32%,transparent);border-radius:99px;padding:10px 18px;min-height:46px}
+.tkt input::placeholder{color:var(--tkg)}
+.tkl button{display:flex;justify-content:space-between;align-items:baseline;gap:10px;width:100%;min-height:46px;padding:11px 18px;border-radius:12px;text-align:left;font-size:16px;color:light-dark(#4c4a60,#c9ccdb)}
+.tkl button:hover{background:light-dark(#f4f2fc,#1f2745)}
+.tkl button[aria-pressed=true]{background:light-dark(#e3dcfa,#2a2350);color:var(--ink);font-weight:800}
+.tkl small{font-size:13px;font-weight:400;color:var(--sub);font-variant-numeric:tabular-nums}
+.tkr{background:light-dark(#f4f2fc,#151c38);padding:18px 30px 60px}
+.tkr>*{max-width:720px;margin-left:auto;margin-right:auto}
+.tko{display:flex;justify-content:flex-end;align-items:center;gap:18px;font-size:14px;color:var(--tkg)}
+.tko button{min-height:40px;color:var(--tkg)}.tko button[aria-pressed=true]{color:var(--ink);font-weight:700}
+.tkv .empty{margin-top:30px;border:0;padding:60px 0}
+.agrid.talk{display:block}
+.tlog{padding:22px 0 0}
+.tg{padding:0 0 54px}
+.tg p{margin:0;white-space:pre-line;word-break:keep-all;overflow-wrap:anywhere}
+.tg .tc{width:fit-content;max-width:min(78%,520px);margin:0 0 14px auto;padding:10px 15px;border-radius:12px;background:var(--tkb);font-size:15px;line-height:1.5;color:light-dark(#4c4c57,#c9ccdb)}
+.tj{display:grid;grid-template-columns:42px minmax(0,1fr);gap:10px}
+.tj>span{width:42px;height:42px;border-radius:50%;background:var(--card) var(--ava) var(--avp,62% 11%)/var(--avs,200%) no-repeat}
+.tj .tb{width:fit-content;max-width:min(88%,560px);margin:0 0 8px;padding:10px 16px;border-radius:12px;background:light-dark(#1b2f66,#b9a6f0);color:light-dark(#fff,#0e1428);font-size:18px;font-weight:500;line-height:1.5}
+.tj .tb:first-child{border-top-left-radius:3px}
+.tj .tb.em{padding:0;background:none;font-size:40px;line-height:1.2}
+.tg mark{background:#ffe38a;color:#1b2f66}
+.tj .tm{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px;font-size:12.5px;color:var(--tkg);min-height:22px}
+.tj .tm button,.tj .tm a{color:inherit;font-size:12.5px;padding:4px 0}.tj .tm button:hover,.tj .tm a{text-decoration:underline}
+@media(max-width:900px){
+ .tkv{display:block;min-height:0}
+ .tks{border-right:0}.tksi{position:static;max-height:none;overflow:visible;padding:22px var(--pad) 12px}
+ .tkh{padding:0}.tks h2{font-size:32px}.tkt{padding:14px 0 10px}
+ .tkl{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin:0 calc(-1*var(--pad));padding:0 calc(var(--pad) - 8px)}
+ .tkl button{flex:none;width:auto;min-height:44px;gap:6px;padding:9px 13px;white-space:nowrap}
+ .tkr{padding:8px var(--pad) 40px;min-height:60vh}
+ .tg{padding-bottom:42px}.tg .tc{font-size:14.5px;max-width:82%}.tj{grid-template-columns:36px minmax(0,1fr);gap:8px}.tj>span{width:36px;height:36px}.tj .tb{font-size:16.5px;max-width:94%}
+}
 .edd .row[hidden]{display:none}
 .fld textarea{font:inherit;font-size:16px;font-weight:400;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:96px;width:100%;resize:vertical}
 #upF .row[hidden],#upF .fld[hidden]{display:none}
@@ -331,6 +368,17 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     </nav>
     <div class="aright"><a class="back" href="#">← 메인</a></div>
   </div></div>
+  <div class="tkv">
+    <div class="tks"><div class="tksi">
+      <div class="tkh"><h2>TALK</h2><span id="tkN"></span></div>
+      <div class="tkt"><input type="search" id="tkQ" placeholder="주은이가 한 말 찾기" aria-label="댓글 찾기 (내용이나 날짜)" autocomplete="off"></div>
+      <nav class="tkl" id="tkl" aria-label="이야깃거리"></nav>
+    </div></div>
+    <section class="tkr" aria-label="주은이 댓글">
+      <div class="tko" id="tkO"></div>
+      <div id="tkc"></div>
+    </section>
+  </div>
   <div class="awrap">
     <div class="atitle"><h2 id="arcT">PHOTO</h2><p id="arcS"></p></div>
     <nav class="subs" id="subs" aria-label="세부 분류"></nav>
@@ -391,6 +439,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .aqnav button{font-size:14px;font-weight:700;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:10px 16px;min-height:42px}
 .aqnav button:hover{background:var(--card)}
 #profBox>summary{font-size:17px}
+.avbox{display:flex;flex-wrap:wrap;align-items:center;gap:18px}.avbox canvas{width:128px;height:128px;border-radius:50%;background:var(--card);flex:none}.avbox canvas.on{cursor:grab;touch-action:none}.avbox>div{display:flex;flex-wrap:wrap;gap:8px;flex:1 1 240px}.avbox .fld{flex:1 1 100%}.avbox [hidden]{display:none}.avbox input[type=range]{padding:0;border:0;accent-color:var(--ink)}
 .pedit .sub2{font-size:14px;font-weight:700;margin:18px 0 8px}
 </style>
 <section id="prof" aria-label="프로필">
@@ -689,6 +738,11 @@ details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
         <div class="ppv"><img id="pfPrev" alt=""><div style="display:grid;gap:8px">
           <label class="btn ghost" style="cursor:pointer;display:inline-flex;align-items:center">프로필 사진 고르기<input type="file" id="pfFile" accept="image/*" hidden></label>
           <button type="button" class="btn ghost" id="pfReset">메인 사진으로 되돌리기</button></div></div>
+        <p class="sub2">TALK 프사 <small style="font-weight:400;color:var(--mute)">(주은이 댓글 옆 동그란 사진)</small></p>
+        <div class="avbox"><canvas id="avCv" width="256" height="256" aria-label="TALK 프사 미리보기"></canvas><div>
+          <label class="btn ghost" style="cursor:pointer;display:inline-flex;align-items:center">프사 고르기<input type="file" id="avFile" accept="image/*" hidden></label>
+          <button type="button" class="btn ghost" id="avReset">프로필 사진 쓰기</button>
+          <label class="fld" id="avZw" hidden>크기 <small style="font-weight:400;color:var(--mute)">(사진을 끌어서 위치를 맞춰요)</small><input type="range" id="avZ" min="1" max="5" step="0.01" value="1"></label></div></div>
         <div class="row">
           <label class="fld">영문 이름 (크게)<input id="pfEn" maxlength="24" placeholder="JUUN"></label>
           <label class="fld">한글 이름<input id="pfKo" maxlength="40" placeholder="주은"></label>
@@ -848,7 +902,7 @@ const PROF0 = {photo:'', en:'JUUN', ko:'주은', team:'HEARTS2HEARTS', motto:'�
   rows:[['이름','김주은 (金主恩, Kim Jueun)'],['생일','2008.12.03'],['포지션','메인댄서'],['MBTI','ISFP'],['키','166cm'],['혈액형','A']].map(([k, v]) => ({k, v}))};
 function normProf(p){
   if (!p || typeof p !== 'object') return JSON.parse(JSON.stringify(PROF0));
-  return {photo: typeof p.photo === 'string' ? p.photo : '', en: p.en ?? PROF0.en, ko: p.ko ?? PROF0.ko, team: String(p.team ?? PROF0.team), motto: String(p.motto ?? ''),
+  return {photo: typeof p.photo === 'string' ? p.photo : '', ava: typeof p.ava === 'string' ? p.ava : '', en: p.en ?? PROF0.en, ko: p.ko ?? PROF0.ko, team: String(p.team ?? PROF0.team), motto: String(p.motto ?? ''),
     rows: Array.isArray(p.rows) ? p.rows.map(r => ({k: String(r.k || ''), v: String(r.v || '')})) : PROF0.rows.map(r => ({...r})),
     bio: String(p.bio || ''), links: Array.isArray(p.links) ? p.links.map(l => ({k: String(l.k || ''), u: String(l.u || '')})) : []};
 }
@@ -944,7 +998,7 @@ function renderHomeTalk(){
   const all = DATA.talk ? DATA.talk.pick || [] : talksIn(), el = $('#homeTalk');
   if (!talkPick || !all.some(it => it.text === talkPick.text)) talkPick = all[Math.floor(Math.random() * all.length)] || null;
   el.hidden = !talkPick;
-  el.innerHTML = talkPick ? `<a class="hq" href="#talk"><q>${esc(talkPick.text)}</q><span>${esc(talkPick.date || '')}</span><span style="text-decoration:underline;margin-top:6px">댓글 더 보기</span></a>` : '';
+  el.innerHTML = talkPick ? `<a class="hq" href="#talk${talkPick.date ? '-' + esc(talkPick.date) : ''}"><q>${esc(talkPick.text)}</q><span>${esc(talkPick.date || '')}</span><span style="text-decoration:underline;margin-top:6px">댓글 더 보기</span></a>` : '';
 }
 
 let si = 0;
@@ -1093,30 +1147,102 @@ function fancamHTML(part, start, all){                             // 곡마다 
       <b>${esc(group || sub ? it.stage || it.title : it.title)}</b><small>${esc(it.date || '날짜 미등록')}</small></button>`).join('');
 }
 const isGrouped = l => { const n = new Set(l.map(it => it.song || '')).size; return vw === 'fancam' && !sub && n > 1 && l.length >= n * 2; };
-function talkHTML(part){
-  return part.map((it, i) => `${!i || part[i - 1].date !== it.date ? `<time class="tday">${esc(it.date || '날짜 미등록')}</time>` : ''}
-    <article class="tk">${it.ctx && !(i && part[i - 1].ctx === it.ctx && part[i - 1].date === it.date) ? `<p class="tc">${esc(it.ctx)}</p>` : ''}<p class="tb">${esc(it.text)}</p>
-      <div class="tm">${it.time ? `<span>${esc(it.time)}</span>` : ''}${it.tr ? '<span>위버스 번역</span>' : ''}${(it.hashtags || []).map(h => `<button type="button" data-tt="${esc(h)}">#${esc(h)}</button>`).join('')}${okUrl(it.url || '') ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">위버스에서 보기</a>` : ''}</div></article>`).join('');
+/* ── TALK: 이야깃거리로 골라 읽기 ──
+   이름과 찾을 낱말이에요. 줄을 더하거나 낱말을 바꾸면 그대로 바뀌어요 */
+const TOPICS = [
+  ['길게 쓴 댓글', null],
+  ['멤버들', /이안|에이나|유나|노숭|숭이|지우|카르멘|르멘|스텔라|텔라|유하|예온|멤버/],
+  ['먹는 얘기', /(^|[^까])먹|맛있|떡볶이|불닭|라면|아이스크림|치킨|메추|간식|배고|케이크/],
+  ['사랑해, 뽀뽀', /사랑해|뽀뽀|쪽쪽|💋|결혼|사귀|좋아해/],
+  ['무대와 춤', /무대|춤|안무|직캠|연습|챌린지|콘서트|팬미팅/],
+  ['머리와 옷', /머리|금발|단발|염색|헤어|옷|코디|치마|셔츠/],
+  ['응원과 고민', /힘들|응원|화이팅|파이팅|힘내|지쳐|고민|우울/],
+  ['학교와 시험', /학교|시험|공부|수능|개학|방학|숙제|출근|회사/],
+  ['노래 추천', /노추|노래|음악|플리/],
+  ['프사와 닉네임', /프사|프로필|닉네임|닉넴/],
+  ['주은오빠', /오빠/],
+  ['하늘이와 강아지', /하늘이|강아지|댕댕/],
+  ['생일', /생일|생축/]
+];
+const onTopic = (c, n) => TOPICS[n][1] ? c.some(it => TOPICS[n][1].test(it.text + ' ' + (it.ctx || ''))) : c.some(it => it.text.length >= 40);
+const onlyEmoji = s => s.length <= 16 && /^[\p{Extended_Pictographic}\u{1F3FB}-\u{1F3FF}\uFE0F\u200D\s]+$/u.test(s);
+function groupTalks(list){                                         // 같은 글에 이어 단 댓글은 한 묶음으로
+  const out = [];
+  list.forEach(it => { const c = out[out.length - 1]; if (c && it.ctx && c[0].ctx === it.ctx && c[0].date === it.date) c.push(it); else out.push([it]); });
+  return out;
 }
+function markT(s, words){                                          // 찾은 낱말에 표시
+  if (!words || !words.length) return esc(s);
+  const re = new RegExp('(' + words.map(w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')', 'gi');
+  return s.split(re).map((x, i) => i % 2 ? `<mark>${esc(x)}</mark>` : esc(x)).join('');
+}
+const groupHTML = (c, words) => {
+  const f = c[0], tags = [...new Set(c.flatMap(it => it.hashtags || []))], link = c.map(it => okUrl(it.url || '')).find(Boolean);
+  return `<article class="tg">${f.ctx ? `<p class="tc">${markT(f.ctx, words)}</p>` : ''}<div class="tj"><span aria-hidden="true"></span><div>${c.map(it => `<p class="tb${onlyEmoji(it.text) ? ' em' : ''}">${markT(it.text, words)}</p>`).join('')}<div class="tm">${f.date ? `<button type="button" data-on="${esc(f.date)}" title="이날 댓글 모두 보기">${esc(f.date)}${f.time ? ' ' + esc(f.time) : ''}</button>` : ''}${c.some(it => it.tr) ? '<span>위버스 번역</span>' : ''}${tags.map(h => `<button type="button" data-tt="${esc(h)}">#${esc(h)}</button>`).join('')}${link ? `<a href="${esc(link)}" target="_blank" rel="noopener">위버스에서 보기</a>` : ''}</div></div></div></article>`;
+};
+const talkHTML = list => list.length ? `<div class="tlog">${groupTalks(list).map(c => groupHTML(c)).join('')}</div>` : '';
+const TK_MAX = 40;
+let tkTopic = -1, tkOrder = 'new', tkShow = TK_MAX, tkKey = '', tkList = [];
+function renderTalk(){
+  const own1 = DATA.profile.ava, ava = own1 ? view(own1) : DATA.profile.photo ? view(DATA.profile.photo) : '';   // TALK 프사: 따로 정한 게 없으면 프로필 사진
+  document.body.style.setProperty('--avp', own1 ? '50% 50%' : '62% 11%'); document.body.style.setProperty('--avs', own1 ? 'cover' : '200%');
+  document.body.style.setProperty('--ava', ava ? `url("${ava.replace(/["\\\n]/g, '')}")` : 'none');
+  document.body.style.setProperty('--ab', ($('.abar').offsetHeight || 77) + 'px');
+  document.querySelectorAll('.atabs a[data-t]').forEach(a => { a.href = '#' + a.dataset.t; a.setAttribute('aria-current', a.dataset.t === 'talk' ? 'page' : 'false'); });
+  const box = $('#tkc'), msg = s => { box.innerHTML = `<div class="empty">${s}</div>`; };
+  if (sub) { $('#tkQ').value = sub; sub = ''; tkTopic = -1; history.replaceState(null, '', '#talk'); }       // #talk-2026.12.29 처럼 들어오면 그날 댓글
+  if (!booted || !talkReady()) {                                   // 댓글은 TALK를 열었을 때 불러와요
+    if (booted && !talkFail && !talkJob) loadTalks().catch(() => {}).then(() => render());
+    $('#tkO').innerHTML = $('#tkl').innerHTML = ''; $('#tkN').textContent = DATA.talk ? `${DATA.talk.n.toLocaleString()}개` : ''; tkKey = '';
+    return msg(talkFail ? '댓글을 불러오지 못했어요.<div class="more" style="margin-top:16px"><button type="button" data-retalk>다시 불러오기</button></div>' : '댓글을 불러오는 중…');
+  }
+  const all = talksIn(), q = $('#tkQ').value.trim(), toks = parseQ(q), count = l => l.reduce((n, c) => n + c.length, 0);
+  let list = groupTalks(all.map((it, i) => [it, i]).sort((a, b) => (a[0].date || '').localeCompare(b[0].date || '') || (a[0].time || '').localeCompare(b[0].time || '') || a[1] - b[1]).map(x => x[0]));
+  if (q) list = list.filter(c => c.some(it => hit(it, toks)));
+  const sums = TOPICS.map((_, n) => count(list.filter(c => onTopic(c, n))));
+  $('#tkl').innerHTML = [['전체', -1, count(list)], ...TOPICS.map((x, n) => [x[0], n, sums[n]])].filter(x => x[1] < 0 || x[2] || x[1] === tkTopic)
+    .map(([name, n, c]) => `<button type="button" data-topic="${n}" aria-pressed="${n === tkTopic}">${esc(name)} <small>${c.toLocaleString()}</small></button>`).join('');
+  if (tkTopic >= 0) list = list.filter(c => onTopic(c, tkTopic));
+  const key = [q, tkTopic, tkOrder, all.length].join('|');
+  if (key !== tkKey) {
+    tkKey = key; tkShow = TK_MAX;
+    if (tkOrder === 'new') list.reverse();
+    if (tkOrder === 'mix') for (let i = list.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [list[i], list[j]] = [list[j], list[i]]; }
+    tkList = list;
+  }
+  $('#tkN').textContent = `${count(tkList).toLocaleString()}개`;
+  $('#tkO').innerHTML = [['new', '최신순'], ['old', '과거순'], ['mix', '섞어보기']].map(([k, n]) => `<button type="button" data-order="${k}" aria-pressed="${k === tkOrder}">${n}</button>`).join('');
+  if (!tkList.length) return msg(all.length ? '그런 말은 아직 없어요. 다른 말로 찾아보세요.' : '아직 올라온 댓글이 없어요.');
+  const words = toks.filter(k => k.t && !k.d).map(k => k.t);
+  box.innerHTML = `<div class="tlog">${tkList.slice(0, tkShow).map(c => groupHTML(c, words)).join('')}</div>` + (tkList.length > tkShow ? '<div class="more"><button type="button" data-moretalk>더 보기</button></div>' : '');
+}
+const talkTop = () => { const y = $(innerWidth <= 900 ? '.tkr' : '.tkv').offsetTop - $('.abar').offsetHeight; if (scrollY > y) scrollTo(0, y); };
+$('.tkv').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const d = b.dataset;
+  if ('moretalk' in d) { tkShow += TK_MAX; return renderTalk(); }
+  if ('retalk' in d) { talkFail = false; return renderTalk(); }
+  if (d.topic) tkTopic = +d.topic;
+  else if (d.order) { tkOrder = d.order; tkKey = ''; }
+  else if (d.on || d.tt) { $('#tkQ').value = d.on || '#' + d.tt; tkTopic = -1; if (d.on && tkOrder === 'mix') tkOrder = 'old'; }
+  else return;
+  renderTalk(); talkTop();
+  if (d.topic && innerWidth <= 900) $('#tkl').querySelector('[aria-pressed=true]').scrollIntoView({inline: 'center', block: 'nearest'});
+});
+$('#tkQ').addEventListener('input', renderTalk);
+addEventListener('resize', () => { if (vw === 'talk') document.body.style.setProperty('--ab', $('.abar').offsetHeight + 'px'); });
 function renderArc(){
   if (!PAGES[vw]) return;
-  if (vw === 'talk' && (!booted || !talkReady())) {                // 댓글은 TALK를 열었을 때 불러와요
-    if (booted && !talkFail && !talkJob) loadTalks().catch(() => {}).then(() => render());
-    $('#arcS').textContent = `댓글${DATA.talk ? ` · ${DATA.talk.n}개` : ''}`; $('#subs').innerHTML = $('#arcPager').innerHTML = '';
-    document.querySelectorAll('.atabs a[data-t]').forEach(a => { a.href = '#' + a.dataset.t; a.setAttribute('aria-current', a.dataset.t === vw ? 'page' : 'false'); });
-    $('#agrid').className = 'agrid talk';
-    $('#agrid').innerHTML = `<div class="empty">${talkFail ? '댓글을 불러오지 못했어요.<div class="more" style="margin-top:16px"><button type="button" data-retalk>다시 불러오기</button></div>' : '댓글을 불러오는 중…'}</div>`;
-    return;
-  }
+  if (vw === 'talk') return renderTalk();
   const subs = subsOf(vw);
   if (sub && !subs.some(c => c.id === sub)) sub = '';
   const q = $('#arcQ').value.trim().toLowerCase(), toks = parseQ(q);
   const base = DATA.items.filter(it => it.type === vw && (!sub || (vw === 'fancam' ? it.song === sub : (it.tags || []).includes(sub))) && hit(it, toks));
   let list = base.filter(inDate);
   renderFilters(base);
-  if (vw === 'talk' || vw === 'fancam') {                          // 댓글·직캠은 날짜순 (하루 안의 댓글은 시간순)
+  if (vw === 'fancam') {                                           // 직캠은 날짜순
     const dir = sort === 'old' ? 1 : -1;
-    list = list.slice().sort((a, b) => { const x = dnum(a), y = dnum(b); return !x !== !y ? (x ? -1 : 1) : dir * x.localeCompare(y) || (vw === 'talk' ? (a.time || '').localeCompare(b.time || '') : 0); });
+    list = list.slice().sort((a, b) => { const x = dnum(a), y = dnum(b); return !x !== !y ? (x ? -1 : 1) : dir * x.localeCompare(y); });
     if (isGrouped(list)) { const order = [...new Set(list.map(it => it.song || ''))].sort((a, b) => !a - !b); list = order.flatMap(s => list.filter(it => (it.song || '') === s)); }
   } else if (sort === 'old') list = list.slice().reverse();
   arcShown = list;
@@ -1124,7 +1250,7 @@ function renderArc(){
   const pages = Math.max(1, Math.ceil(list.length / APER)); if (arcP > pages) arcP = pages;
   const start = (arcP - 1) * APER;
   $('#arcS').textContent = `${PAGES[vw][1]}${sub ? ' · ' + (subs.find(c => c.id === sub) || {}).name : ''} · ${list.length}개`;
-  $('#arcQ').placeholder = vw === 'talk' ? '댓글 내용, 날짜로 찾기' : vw === 'fancam' ? '곡, 방송, 날짜로 찾기' : '검색 (260101, #우주즈, 위버스)';
+  $('#arcQ').placeholder = vw === 'fancam' ? '곡, 방송, 날짜로 찾기' : '검색 (260101, #우주즈, 위버스)';
   $('#subs').innerHTML = !subs.length ? '' : (vw === 'fancam' ? [{id:'', name:'ALL'}, ...subs] : [...subs, {id:'', name:'ALL'}]).map(c =>
     `<a href="#${vw}${c.id ? '-' + esc(encodeURIComponent(c.id)) : ''}" aria-current="${c.id === sub}">${esc(c.name)}</a>`).join('');
   document.querySelectorAll('.atabs a[data-t]').forEach(a => {
@@ -1134,7 +1260,7 @@ function renderArc(){
   document.querySelectorAll('.sort button').forEach(b => b.setAttribute('aria-pressed', b.dataset.sort === sort));
   $('#arcPager').innerHTML = pagerHTML(arcP, pages);
   $('#agrid').className = 'agrid ' + vw;
-  $('#agrid').innerHTML = list.length && vw === 'fancam' ? fancamHTML(list.slice(start, start + APER), start, list) : list.length && vw === 'talk' ? talkHTML(list.slice(start, start + APER)) : list.length ? list.slice(start, start + APER).map((it, i) => `
+  $('#agrid').innerHTML = list.length && vw === 'fancam' ? fancamHTML(list.slice(start, start + APER), start, list) : list.length ? list.slice(start, start + APER).map((it, i) => `
     <button class="tile" data-i="${start + i}" aria-label="${esc(it.title)} 크게 보기">
       <img src="${esc(thumbOf(it))}" alt="" loading="lazy">
       ${it.type === 'video' ? `<span class="play">${arrow}</span>` : ''}${badgeOf(it)}
@@ -1145,10 +1271,11 @@ function renderArc(){
 function route(){
   let [h, s2 = ''] = location.hash.slice(1).split(/-(.+)/); try { s2 = decodeURIComponent(s2); } catch(_) {}
   const next = h === 'profile' ? 'profile' : PAGES[h] ? h : 'home';
-  if (next !== vw) { $('#arcQ').value = ''; clearF(); F.panel = ''; F.y = 0; }
+  if (next !== vw) { $('#arcQ').value = $('#tkQ').value = ''; tkTopic = -1; clearF(); F.panel = ''; F.y = 0; }
   if (pendingQ) { $('#arcQ').value = pendingQ; pendingQ = ''; }
   const moved = next !== vw || s2 !== sub;
   vw = next; sub = s2;
+  document.body.dataset.pg = vw;
   document.body.dataset.view = vw === 'home' ? 'home' : vw === 'profile' ? 'prof' : 'arc';
   document.querySelectorAll('.atabs a[data-pf]').forEach(a => a.setAttribute('aria-current', vw === 'profile' ? 'page' : 'false'));
   if (vw === 'profile') { document.title = 'PROFILE · JUUN.ZIP'; renderProf(); document.querySelectorAll('.atabs a[data-t]').forEach(a => { a.href = '#' + a.dataset.t; a.setAttribute('aria-current', 'false'); }); }
@@ -1203,7 +1330,7 @@ $('#fpanel').addEventListener('click', e => {
   renderArc();
 });
 document.querySelectorAll('.sort button').forEach(b => b.addEventListener('click', () => { sort = b.dataset.sort; renderArc(); }));
-$('#agrid').addEventListener('click', e => { if (e.target.closest('[data-retalk]')) { talkFail = false; return renderArc(); } const g = e.target.closest('[data-tt]'); if (g) { $('#arcQ').value = '#' + g.dataset.tt; renderArc(); return window.scrollTo(0, 0); }
+$('#agrid').addEventListener('click', e => { const g = e.target.closest('[data-tt]'); if (g) { $('#arcQ').value = '#' + g.dataset.tt; renderArc(); return window.scrollTo(0, 0); }
   const c = e.target.closest('.tile, .fcam'); if (c) open(+c.dataset.i, arcShown); });
 
 /* ───────── PROFILE ───────── */
@@ -1997,6 +2124,34 @@ const edTags = makePicker($('#edTagPick'),  {multi: true,  getList: () => DATA.t
 
 /* 프로필 편집 */
 let pfFileBlob = null, pfPhoto = '';
+/* TALK 프사: 사진을 고르고 끌어서 위치, 슬라이더로 크기를 맞춰요 */
+const AV = {img: null, x: .5, y: .5, z: 1, path: '', job: 0};           // img = 새로 고른 사진
+const avBox = () => { const s = Math.min(AV.img.width, AV.img.height) / AV.z, h = s / 2; AV.x = Math.min(AV.img.width - h, Math.max(h, AV.x)); AV.y = Math.min(AV.img.height - h, Math.max(h, AV.y)); return [AV.x - h, AV.y - h, s]; };
+function avDraw(){
+  const c = $('#avCv'), g = c.getContext('2d'); g.clearRect(0, 0, 256, 256); g.imageSmoothingQuality = 'high';
+  c.classList.toggle('on', !!AV.img); $('#avZw').hidden = !AV.img;
+  if (AV.img) { const [x, y, s] = avBox(); g.drawImage(AV.img, x, y, s, s, 0, 0, 256, 256); return; }
+  const src = AV.path || pfPhoto, n = ++AV.job; if (!src) return;       // 지금 쓰는 프사 보여주기
+  const im = new Image(); im.onload = () => {
+    if (n !== AV.job || AV.img) return;
+    const w = im.naturalWidth, h = im.naturalHeight;
+    if (AV.path) { const s = Math.min(w, h); g.drawImage(im, (w - s) / 2, (h - s) / 2, s, s, 0, 0, 256, 256); }
+    else { const s = w / 2, y = Math.max(0, (h - s) * .11); g.drawImage(im, s * .62, y, s, s, 0, 0, 256, 256); }
+  }; im.src = view(src);
+}
+$('#avFile').addEventListener('change', async e => {
+  const file = e.target.files[0]; e.target.value = ''; if (!file) return;
+  try { AV.img = await createImageBitmap(file); AV.x = AV.img.width / 2; AV.y = AV.img.height / 2; AV.z = 1; $('#avZ').value = 1; avDraw(); say('#pfMsg', '프사를 맞춘 뒤 "프로필 저장"을 눌러주세요.'); }
+  catch(_) { say('#pfMsg', '이 사진은 읽을 수 없어요. JPG나 PNG로 다시 골라주세요.', 'err'); }
+});
+$('#avZ').addEventListener('input', e => { AV.z = +e.target.value; if (AV.img) avDraw(); });
+$('#avReset').addEventListener('click', () => { AV.img = null; AV.path = ''; avDraw(); say('#pfMsg', 'TALK 프사로 프로필 사진을 쓰도록 바꿨어요. "프로필 저장"을 눌러주세요.'); });
+{
+  const c = $('#avCv'); let at = null;
+  c.addEventListener('pointerdown', e => { if (!AV.img) return; at = [e.clientX, e.clientY]; c.setPointerCapture(e.pointerId); });
+  c.addEventListener('pointermove', e => { if (!at || !AV.img) return; const k = avBox()[2] / c.clientWidth; AV.x -= (e.clientX - at[0]) * k; AV.y -= (e.clientY - at[1]) * k; at = [e.clientX, e.clientY]; avDraw(); });
+  ['pointerup', 'pointercancel'].forEach(n => c.addEventListener(n, () => { at = null; }));
+}
 function pfRowsHTML(list, a, b, pa, pb){
   return list.map((r, n) => `<div class="prow2"><input data-k="${n}" value="${esc(r[a])}" placeholder="${pa}" maxlength="30"><input data-v="${n}" value="${esc(r[b])}" placeholder="${pb}" maxlength="300"><button type="button" class="ib2" data-x="${n}" aria-label="빼기">✕</button></div>`).join('');
 }
@@ -2009,7 +2164,7 @@ function pfDraw(rows, links){
   $('#pfLinks').innerHTML = pfRowsHTML(links, 'k', 'u', '예: Instagram', 'https://…');
 }
 function pfLoad(){
-  const P = DATA.profile; pfFileBlob = null; pfPhoto = P.photo;
+  const P = DATA.profile; pfFileBlob = null; pfPhoto = P.photo; AV.img = null; AV.path = P.ava || ''; avDraw();
   $('#pfEn').value = P.en; $('#pfKo').value = P.ko; $('#pfTeam').value = P.team; $('#pfMotto').value = P.motto; $('#pfBio').value = P.bio;
   $('#pfPrev').src = P.photo ? view(P.photo) : 'img/cutout.webp';
   pfDraw(P.rows, P.links);
@@ -2029,7 +2184,7 @@ $('#pfFile').addEventListener('change', async e => {
 $('#pfReset').addEventListener('click', () => { pfFileBlob = null; pfPhoto = ''; $('#pfPrev').src = 'img/cutout.webp'; say('#pfMsg', '메인 사진을 쓰도록 바꿨어요. "프로필 저장"을 눌러주세요.'); });
 $('#pfSave').addEventListener('click', async () => {
   const before = JSON.stringify(DATA.profile), old = DATA.profile.photo, c = pfRead();
-  const next = {photo: pfPhoto, en: $('#pfEn').value.trim(), ko: $('#pfKo').value.trim(), team: $('#pfTeam').value.trim(), motto: $('#pfMotto').value.trim(), bio: $('#pfBio').value.replace(/\s+$/, ''),
+  const oldAva = DATA.profile.ava, next = {photo: pfPhoto, ava: AV.path, en: $('#pfEn').value.trim(), ko: $('#pfKo').value.trim(), team: $('#pfTeam').value.trim(), motto: $('#pfMotto').value.trim(), bio: $('#pfBio').value.replace(/\s+$/, ''),
     rows: c.rows.map(r => ({k: r.k.trim(), v: r.v.trim()})).filter(r => r.k),
     links: c.links.map(l => ({k: l.k.trim(), u: l.u.trim()})).filter(l => l.k || l.u)};
   const bad = next.links.find(l => l.u && !okUrl(l.u)); if (bad) return say('#pfMsg', `링크 주소가 이상해요: ${bad.u} (https:// 로 시작해야 해요)`, 'err');
@@ -2037,10 +2192,15 @@ $('#pfSave').addEventListener('click', async () => {
   say('#pfMsg', '저장 중…');
   try {
     if (pfFileBlob) { const pth = mp(`img/profile-${stamp()}.webp`); await put(pth, await b64(pfFileBlob)); local[pth] = URL.createObjectURL(pfFileBlob); next.photo = pth; }
+    if (AV.img) {
+      const b = await new Promise((ok, no) => $('#avCv').toBlob(x => x ? ok(x) : no(new Error('프사를 만들지 못했어요. 다른 사진으로 해주세요.')), 'image/webp', .9)), pth = mp(`img/profile-ava-${stamp()}.${extOf(b.type)}`);
+      await put(pth, await b64(b)); local[pth] = URL.createObjectURL(b); next.ava = pth;
+    }
+    if (oldAva && oldAva !== next.ava && own(oldAva)) await remove(oldAva);
     if (old && old !== next.photo && own(old) && /(^|\/)img\/profile-/.test(old)) await remove(old);
     DATA.profile = next;
     await saveData('프로필 수정');
-    pfLoad(); renderProf();
+    pfLoad(); renderProf(); if (vw === 'talk') renderTalk();
     say('#pfMsg', '저장했어요! ' + soon(), 'ok');
   } catch(err) { DATA.profile = JSON.parse(before); say('#pfMsg', err.message, 'err'); }
 });
