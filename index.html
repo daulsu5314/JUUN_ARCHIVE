@@ -21,7 +21,11 @@
 <link rel="icon" type="image/png" sizes="180x180" href="juunzip-icon.png">
 <link rel="apple-touch-icon" href="juunzip-icon.png">
 <meta name="claude:search" content="A personal photo and video archive page for JUUN. A big bold JUUN wordmark sits behind a cut-out photo with a thin lavender orbit, followed by a Recent Updates grid you can filter by photo, video, solo and unit, with a full-screen viewer. Navy and lavender on white, like a fan archive or idol photo gallery.">
-<script>document.documentElement.dataset.theme='light';try{if(localStorage.getItem('juun-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<script>document.documentElement.dataset.theme='light';try{if(localStorage.getItem('juun-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}
+/* 오프닝 모션: 메인으로 처음 들어왔을 때 한 번만. 다시 보려면 주소 뒤에 ?intro 를 붙이세요 */
+try{var fi=/[?&]intro\b/.test(location.search);
+if(fi||(location.hash.length<2&&!sessionStorage.getItem('juun-intro')&&!matchMedia('(prefers-reduced-motion:reduce)').matches)){
+document.documentElement.dataset.intro='on';setTimeout(function(){var d=document.documentElement;if(d.dataset.intro==='on')delete d.dataset.intro},10000)}}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,500;0,700;0,800;1,800&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
@@ -49,6 +53,41 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 </style>
 </head>
 <body data-view="home">
+
+<!-- 오프닝 모션: 설계도가 그려지고 집이 지어진 뒤 메인 화면으로 이어져요 -->
+<style>
+.intro{display:none;position:fixed;inset:0;z-index:90;background:var(--hero);overflow:hidden;cursor:pointer}
+[data-intro] .intro{display:block}
+[data-intro=out] .intro{opacity:0;transition:opacity .45s;pointer-events:none}
+.ipaper{--g1:light-dark(#d8d9ee,#4560a8);--g2:light-dark(#ebebf6,#24407f);position:absolute;inset:0;background:linear-gradient(var(--g1) 1px,transparent 1px) 0 0/120px 120px,linear-gradient(90deg,var(--g1) 1px,transparent 1px) 0 0/120px 120px,linear-gradient(var(--g2) 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,var(--g2) 1px,transparent 1px) 0 0/24px 24px,light-dark(#f8f8fb,#17316f);animation:ipaper 3.9s linear both}
+.intro svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;fill:none;stroke:var(--ink);stroke-linejoin:round}
+.intro text{font-family:"Inter Tight",Pretendard,sans-serif}
+.iw{font-weight:800;letter-spacing:-.065em}
+.ifill{fill:var(--ink);stroke:none;animation:iink .9s 2.15s cubic-bezier(.6,0,.2,1) both}
+.izoom{animation:izoom 1s 3s cubic-bezier(.6,0,.15,1) both}
+.ifly{animation:ifly 1s 3s cubic-bezier(.6,0,.15,1) both}
+.iguide{stroke:var(--lav);animation:igone .5s 2.9s both}
+.ilabel{fill:var(--sub);stroke:none;font-weight:700;animation:ishow .4s 1.9s both}
+.idraw{stroke-dasharray:var(--n);animation:idraw var(--d) var(--w) cubic-bezier(.4,.3,.2,1) both}
+@keyframes ipaper{0%{opacity:0}12%,68%{opacity:1}100%{opacity:0}}
+@keyframes idraw{from{stroke-dashoffset:var(--n)}to{stroke-dashoffset:0}}
+@keyframes iink{from{clip-path:inset(100% -5% 0)}to{clip-path:inset(0 -5% 0)}}
+@keyframes izoom{from{transform:translate(var(--sx),var(--sy)) scale(var(--ss))}to{transform:none}}
+@keyframes ifly{0%{transform:translate(var(--sx),var(--sy)) scale(var(--ss));opacity:1}85%{opacity:1}100%{transform:translate(var(--ex),var(--ey)) scale(var(--es));opacity:0}}
+@keyframes igone{to{opacity:0}}
+@keyframes ishow{from{opacity:0}}
+@keyframes iland{0%{opacity:0;transform:scale(.7)}60%{opacity:1;transform:scale(1.12)}}
+@keyframes ipop{from{opacity:0;transform:scale(0) rotate(-90deg)}}
+[data-intro=on] .stage{animation:none!important;opacity:0}
+[data-intro=out] .top .lgi{animation:iland .55s both}
+[data-intro=out] .top .logo{animation:ishow .35s both}
+[data-intro=out] .hero .nav{animation:ishow .5s .25s both}
+[data-intro=out] .go{animation:ishow .5s .45s both}
+[data-intro=out] .glow{animation:ishow .9s both}
+[data-intro=out] .orb ellipse{--n:3200;stroke-dasharray:3200;animation:idraw 1.5s .5s cubic-bezier(.4,.2,.3,1) both}
+[data-intro=out] .orb .spark{transform-box:fill-box;transform-origin:center;animation:ipop .5s 1.3s both}
+</style>
+<div class="intro" id="intro" aria-hidden="true"></div>
 
 <style>
 .hero{position:relative;height:clamp(620px,100vh,1100px);height:clamp(620px,100svh,1100px);background:var(--hero);overflow:hidden}
@@ -1961,6 +2000,70 @@ function fit(){
 }
 const fitObs = new ResizeObserver(fit); fitObs.observe(hin);
 if (document.fonts) document.fonts.ready.then(fit);
+
+/* ───────── 오프닝 모션 ───────── */
+{
+  const root = document.documentElement, box = $('#intro'), skipOn = ['wheel', 'touchmove', 'keydown', 'resize'];
+  const stop = () => {                               // 누르거나 스크롤하면 바로 메인으로
+    skipOn.forEach(n => removeEventListener(n, stop)); box.innerHTML = ''; delete root.dataset.intro;
+  };
+  const finish = () => {
+    if (root.dataset.intro !== 'on') return;
+    skipOn.forEach(n => removeEventListener(n, stop));
+    root.dataset.intro = 'out';
+    setTimeout(() => { box.innerHTML = ''; }, 500);
+    setTimeout(() => { delete root.dataset.intro; }, 2600);
+  };
+  const build = () => {
+    if (root.dataset.intro !== 'on') return;
+    if (vw !== 'home' || scrollY > 40) return stop();
+    fit();
+    const iw = root.clientWidth, ih = innerHeight, fs = parseFloat(getComputedStyle(word).fontSize);
+    const rg = document.createRange(); rg.selectNodeContents(word);
+    const tr = rg.getBoundingClientRect(), mk = document.createElement('span');
+    mk.style.cssText = 'display:inline-block;width:0;height:0'; word.append(mk);
+    const B = mk.getBoundingClientRect().bottom; mk.remove();                       // 글자 밑선
+    const L = tr.left, R = tr.right + fs * .02, T = B - fs * .727, cx = (L + R) / 2, u = (R - L) / 1100;
+    const ss = Math.min(.9, iw * .9 / (1256 * u), ih * .8 / (830 * u));             // 처음엔 집 전체가 보이게 작게
+    const sx = iw / 2 - (cx - 12 * u) * ss, sy = ih * .47 - (T + B) / 2 * ss + 130 * u * ss;
+    const lg = $('.top .lgi').getBoundingClientRect(), es = lg.width * .68 / (1240 * u);   // 지붕이 날아갈 로고 자리
+    const ex = lg.left + lg.width * .496 - cx * es, ey = lg.top + lg.height * .36 - (T - 161 * u) * es;
+    const X = n => (cx + n * u).toFixed(1), Y = n => (T + n * u).toFixed(1), V = n => (B + n * u).toFixed(1);
+    const fat = n => (n * Math.max(u, .5)).toFixed(2), lab = Math.max(25 * u, 12.5 / ss).toFixed(1);
+    const line = (d, n, dur, wait, w) => `<path class="idraw" style="--n:${Math.ceil(n * u)};--d:${dur}s;--w:${wait}s;stroke-width:${fat(w)}" d="${d}"/>`;
+    const tall = ((DATA.profile.rows.find(r => r.k.trim() === '키') || {}).v || '').trim();
+    const teeth = Array.from({length: 10}, (_, i) => `M${X(i % 2 ? -12 : -6)} ${Y(-149 + i * 14)}h${18 * u}`).join('');
+    const far = Math.ceil(iw / ss / u + 400), type = `class="iw" x="${L}" y="${B}" style="font-size:${fs}px`;
+    box.innerHTML = `<div class="ipaper"></div><svg style="--sx:${sx}px;--sy:${sy}px;--ss:${ss};--ex:${ex}px;--ey:${ey}px;--es:${es}">
+      <g class="izoom">
+        <g class="iguide">
+          ${line(`M${X(-far / 2)} ${T}H${X(far / 2)}`, far, .8, .15, 2)}${line(`M${X(far / 2)} ${B}H${X(-far / 2)}`, far, .8, .3, 2)}
+          ${line(`M${L} ${Y(-380)}V${V(150)}M${R} ${Y(-380)}V${V(150)}`, 900, .7, .4, 2)}
+          ${line(`M${X(-560)} ${V(94)}L${X(-540)} ${V(74)}M${X(-550)} ${V(84)}H${X(550)}M${X(540)} ${V(94)}L${X(560)} ${V(74)}`, 1110, .7, 1.5, 2)}
+          ${line(`M${X(-630)} ${Y(10)}L${X(-610)} ${Y(-10)}M${X(-620)} ${T}V${B}M${X(-630)} ${V(10)}L${X(-610)} ${V(-10)}`, 360, .6, 1.4, 2)}
+          <g class="ilabel" style="font-size:${lab}px"><text x="${cx}" y="${B + 92 * u + +lab * 1.15}" text-anchor="middle">쭌집 정면도</text>
+          ${tall ? `<text transform="translate(${cx - 620 * u - lab * .5} ${(T + B) / 2}) rotate(-90)" text-anchor="middle">${u > .5 ? '집주인 ' : ''}키 ${esc(tall)}</text>` : ''}</g>
+        </g>
+        <text ${type};fill:none;stroke-width:${fat(3)};--n:${Math.ceil(fs * 5.7)}px;--d:1.7s;--w:.5s" ><tspan>JUUN</tspan></text>
+        <text ${type}" data-fill>JUUN</text>
+      </g>
+      <g class="ifly">
+        ${line(`M${X(-620)} ${Y(-23)}L${cx} ${Y(-301)}L${X(620)} ${Y(-23)}V${Y(-57)}L${cx} ${Y(-335)}L${X(-620)} ${Y(-57)}Z`, 2820, 1.1, 1.15, 5)}
+        ${line(`M${X(285)} ${Y(-207)}V${Y(-321)}H${X(360)}V${Y(-174)}M${X(272)} ${Y(-321)}H${X(373)}V${Y(-341)}H${X(272)}Z`, 520, .6, 1.8, 5)}
+        ${line(`M${X(-16)} ${Y(-243)}H${X(16)}L${X(28)} ${Y(-181)}Q${X(28)} ${Y(-161)} ${cx} ${Y(-161)}T${X(-28)} ${Y(-181)}ZM${X(-10)} ${Y(-199)}H${X(10)}V${Y(-179)}H${X(-10)}Z`, 420, .6, 1.9, 5)}
+        ${line(teeth, 400, .5, 2.2, 7)}
+      </g></svg>`;
+    const [a, b] = box.querySelectorAll('.iw'); a.classList.add('idraw'); b.classList.add('ifill');
+    box.querySelector('.izoom').addEventListener('animationend', e => { if (e.animationName === 'izoom') finish(); });
+    try { sessionStorage.setItem('juun-intro', '1'); } catch(_) {}
+    skipOn.forEach(n => addEventListener(n, stop, {passive: true}));
+  };
+  if (root.dataset.intro === 'on') {
+    box.addEventListener('click', stop);
+    const font = document.fonts ? document.fonts.load('800 100px "Inter Tight"', 'JUN').catch(() => {}) : null;
+    Promise.race([font, new Promise(r => setTimeout(r, 2000))]).then(() => requestAnimationFrame(() => { try { build(); } catch(e) { stop(); } })).catch(stop);
+  }
+}
 
 /* 시작: data.json 읽기 (R2가 연결돼 있으면 최신 목록은 R2에서) */
 async function loadData(){
