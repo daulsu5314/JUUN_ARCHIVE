@@ -95,7 +95,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .logo{font:italic 800 clamp(24px,2.6vw,34px)/1 "Inter Tight",sans-serif;letter-spacing:-.06em;white-space:nowrap}
 .top .logo,.ain .logo{display:inline-flex;align-items:center;gap:.28em}
 .lgi{width:1.93em;height:1.4em;flex:none;display:block;overflow:visible}
-@media(max-width:480px){.top .logo{font-size:clamp(17px,5vw,22px);gap:.2em}.top .lgi{width:1.65em;height:1.2em}}
+@media(max-width:480px){.top .logo,.ain .logo{font-size:clamp(17px,5vw,22px);gap:.2em}.top .lgi,.ain .lgi{width:1.65em;height:1.2em}}
 .nav{display:flex;flex-wrap:wrap;align-items:center;gap:clamp(12px,2.2vw,32px)}
 .nav a{font:700 clamp(13px,1.1vw,15px)/1 "Inter Tight",sans-serif;padding:14px 0;position:relative}
 .nav a::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:2px;background:var(--lav);transform:scaleX(0);transition:transform .25s}
@@ -216,7 +216,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 [data-pg=talk] #arc .awrap,body:not([data-pg=talk]) .tkv{display:none}
 .tkv,.adm .agrid.talk{--tkg:light-dark(#686579,#a9adc4);--tkb:light-dark(#fff,#232c50)}
 .adm .agrid.talk{background:light-dark(#f4f2fc,#151c38);border-radius:12px;padding:0 16px}.adm .agrid.talk:empty{display:none}
-.tkv{--tkp:max(20px,calc((100vw - var(--max))/2 - 18px));display:grid;grid-template-columns:calc(var(--tkp) + clamp(270px,24vw,340px)) minmax(0,1fr);min-height:calc(100dvh - var(--ab,77px))}
+.tkv{--tkp:max(calc(var(--pad) - 18px),calc((100vw - var(--max))/2 - 18px));display:grid;grid-template-columns:calc(var(--tkp) + clamp(270px,24vw,340px)) minmax(0,1fr);min-height:calc(100dvh - var(--ab,77px))}
 .tks{background:var(--bg);border-right:1px solid var(--line)}
 .tksi{position:sticky;top:var(--ab,77px);max-height:calc(100dvh - var(--ab,77px));overflow-y:auto;scrollbar-width:none;padding:32px 20px 24px var(--tkp)}
 .tkh{display:flex;align-items:baseline;gap:12px;padding:0 18px;white-space:nowrap}
@@ -261,18 +261,15 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
  .tkr{padding:8px var(--pad) 40px;min-height:60vh}
  .tg{padding-bottom:42px}.tg .tc{font-size:14.5px;max-width:82%}.tj{grid-template-columns:36px minmax(0,1fr);gap:8px}.tj>span{width:36px;height:36px}.tj .tb{font-size:16.5px;max-width:94%}
 }
-.edd .row[hidden]{display:none}
+.edd .row[hidden],.edd .fld[hidden]{display:none}
 .fld textarea{font:inherit;font-size:16px;font-weight:400;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:96px;width:100%;resize:vertical}
 #upF .row[hidden],#upF .fld[hidden]{display:none}
 @media(max-width:900px){
- #arc .ain{grid-template-columns:1fr auto;padding:12px 0 0;gap:4px 12px}
- #arc .atabs{grid-column:1/-1;grid-row:2;overflow-x:auto}
 }
 @media(max-width:700px){
- .top{flex-wrap:wrap;gap:2px 12px}.nav{display:contents}
+ .top,.ain{flex-wrap:wrap;gap:2px 12px}.nav{display:contents}
  .navl{order:3;width:100%;justify-content:space-between;gap:0}
  .word{top:26cqh}
- #arc .atabs{justify-content:space-between;gap:0;margin:0 -7px}#arc .atabs a{padding:13px 7px;font-size:14px}#arc .atabs a[aria-current=page]::after{left:7px;right:7px}
 }
 </style>
 <section class="band" id="homeTalk" aria-label="주은이 한마디" hidden></section>
@@ -283,13 +280,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 [data-view=prof] .hero,[data-view=prof] #updates,[data-view=prof] #arc .awrap{display:none}
 [data-view=home] #prof,[data-view=arc] #prof{display:none}
 .abar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.ain{width:min(100% - 2*var(--pad),var(--max));margin:0 auto;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;min-height:76px}
-.atabs{display:flex;gap:6px}
-.atabs a{position:relative;font:700 16px/1 "Inter Tight",sans-serif;padding:16px 18px;color:var(--mute);white-space:nowrap}
-.atabs a:hover{color:var(--ink)}
+.ain{width:min(100% - 2*var(--pad),var(--max));margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:2px 16px;padding:clamp(16px,2.4vw,28px) 0}
 .atabs a:focus:not(:focus-visible){outline:none}
-.atabs a[aria-current=page]{color:var(--ink)}
-.atabs a[aria-current=page]::after{content:"";position:absolute;left:18px;right:18px;bottom:6px;height:2px;border-radius:2px;background:var(--lav)}
+.nav.atabs a[aria-current=page]::after{transform:scaleX(1)}
 .subs{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 8px;margin:0 0 clamp(28px,4vw,44px)}
 .subs a{font:500 16px/1 "Inter Tight",Pretendard,sans-serif;color:var(--sub);padding:11px 14px;border-radius:99px;white-space:nowrap}
 .subs a:hover{background:var(--card)}
@@ -314,10 +307,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 @media(max-width:1000px){.agrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:700px){
  .agrid{grid-template-columns:repeat(2,minmax(0,1fr))}
- .ain{grid-template-columns:1fr auto;padding:12px 0 0;gap:4px 12px}
- .atabs{grid-column:1/-1;grid-row:2;overflow-x:auto;padding-bottom:10px}
- .atabs a{padding:13px 14px;font-size:15px}
- .atabs a[aria-current=page]::after{left:14px;right:14px}
 }
 .tile{position:relative;display:block;width:100%;padding:0;aspect-ratio:3/4;border-radius:10px;overflow:hidden;background:var(--card)}
 .tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
@@ -367,10 +356,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 <section id="arc" aria-label="아카이브">
   <div class="abar"><div class="ain">
     <a class="logo" href="#" aria-label="JUUN.ZIP 처음으로"><svg class="lgi" aria-hidden="true"><use href="#zipmark"/></svg>JUUN.ZIP</a>
-    <nav class="atabs" aria-label="분류">
-      <a href="#photo" data-t="photo">PHOTO</a><a href="#video" data-t="video">VIDEO</a><a href="#fancam" data-t="fancam">FANCAM</a><a href="#talk" data-t="talk">TALK</a><a href="#profile" data-pf>PROFILE</a>
+    <nav class="nav en atabs" aria-label="분류"><span class="navl">
+      <a href="#photo" data-t="photo">PHOTO</a><a href="#video" data-t="video">VIDEO</a><a href="#fancam" data-t="fancam">FANCAM</a><a href="#talk" data-t="talk">TALK</a><a href="#profile" data-pf>PROFILE</a></span>
     </nav>
-    <div class="aright"><a class="back" href="#">← 메인</a></div>
   </div></div>
   <div class="tkv">
     <div class="tks"><div class="tksi">
@@ -699,9 +687,10 @@ details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
             <label class="fld">곡 이름<input id="fcSong" list="fcSongs" maxlength="60" autocomplete="off"></label>
             <label class="fld">방송·행사 이름<input id="fcStage" list="fcStages" maxlength="60" placeholder="예: 뮤직뱅크" autocomplete="off"></label>
           </div>
-          <datalist id="fcSongs"></datalist><datalist id="fcStages"></datalist>
+          <label class="fld" style="margin-top:12px">FANCAM 분류 <input id="fcGrp" list="fcGrps" maxlength="60" placeholder="비우면 곡 이름으로 묶여요 (예: cover)" autocomplete="off"></label>
+          <datalist id="fcSongs"></datalist><datalist id="fcStages"></datalist><datalist id="fcGrps"></datalist>
           <details class="set"><summary>여러 개 한 번에 올리기</summary>
-            <p class="hint" style="margin:0 0 8px">한 줄에 하나씩 <b>링크, 곡, 방송, 날짜</b> 순서로 적어요. 엑셀이나 시트에서 네 칸을 복사해 붙여도 돼요. 여기에 적으면 위 칸은 무시돼요.</p>
+            <p class="hint" style="margin:0 0 8px">한 줄에 하나씩 <b>링크, 곡, 방송, 날짜, 분류</b> 순서로 적어요(분류는 비워도 돼요). 엑셀이나 시트에서 네 칸을 복사해 붙이거나, <b>곡 이름 → 방송 → 링크</b>를 줄줄이 적은 메모를 그대로 붙여도 돼요(곡은 빈 줄로 나눠요). 이미 올린 링크는 알아서 빼요. 여기에 적으면 위 칸은 무시돼요.</p>
             <label class="fld"><textarea id="fcBulk" aria-label="직캠 여러 개" placeholder="https://youtu.be/…, 곡 이름, 뮤직뱅크, 260102"></textarea></label>
           </details>
         </div>
@@ -832,6 +821,7 @@ details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
       <label class="fld">분류<select id="edC"></select></label>
     </div>
     <div class="row" id="edFan" hidden><label class="fld">곡 이름<input id="edSong" list="fcSongs" maxlength="60"></label><label class="fld">방송·행사 이름<input id="edStage" list="fcStages" maxlength="60"></label></div>
+    <label class="fld" id="edGrpF" style="margin-top:4px" hidden>FANCAM 분류 <input id="edGrp" list="fcGrps" maxlength="60" placeholder="비우면 곡 이름으로 묶여요 (예: cover)" autocomplete="off"></label>
     <div id="edTalk" hidden><label class="fld">주은이 댓글<textarea id="edText" maxlength="1000"></textarea></label><div class="row" style="margin-top:12px"><label class="fld">어떤 글에 단 댓글인지<input id="edCtx" maxlength="120"></label><label class="fld">시간<input type="time" id="edTime"></label></div></div>
     <label class="fld" style="margin-top:4px">링크<input id="edU" placeholder="https://…" inputmode="url"></label>
     <div class="fld pf"><span>출처</span><div class="picks" id="edSrcPick"></div></div>
@@ -911,7 +901,12 @@ function normProf(p){
     bio: String(p.bio || ''), links: Array.isArray(p.links) ? p.links.map(l => ({k: String(l.k || ''), u: String(l.u || '')})) : []};
 }
 let DATA = JSON.parse(JSON.stringify(SAMPLE)); DATA.profile = normProf(null);
-const fromJson = j => ({admin: j.admin || SAMPLE.admin, media: /^https?:\/\//.test(j.media || '') ? j.media.replace(/\/+$/, '') : '', cats: Array.isArray(j.cats) ? j.cats : SAMPLE.cats, tagList: Array.isArray(j.tagList) ? j.tagList : SAMPLE.tagList.slice(), srcList: Array.isArray(j.srcList) ? j.srcList : SAMPLE.srcList.slice(), profile: normProf(j.profile), items: j.items, talk: j.talk && j.media && String(j.talk.src).startsWith(j.media.replace(/\/+$/, '') + '/') ? j.talk : null});
+// FANCAM 분류(grp)는 곡 이름과 따로 저장해요. 예전에 곡 이름을 cover로 바꿔 둔 커버 무대는 원래 곡 이름을 되살려요
+const grpOf = it => it.grp || it.song || '';
+const COVERS = {eKKHaddvO_o: '으르렁', LPtD4B2v_kE: 'Anymotion', olAXESh891o: '소원을 말해봐'};
+const fixCover = D => { (D.items || []).forEach(it => { const s = it.type === 'fancam' && COVERS[((it.link || '').match(/([\w-]{11})(?:[?&].*)?$/) || [])[1]]; if (!s || 'grp' in it) return; it.grp = 'cover'; it.title = (it.title || '').replace(/^cover(?=\s|$)/i, s); if (/^cover$/i.test(it.song || '')) it.song = s; }); return D; };
+const fromJson = j => fixCover(fromRaw(j));
+const fromRaw = j => ({admin: j.admin || SAMPLE.admin, media: /^https?:\/\//.test(j.media || '') ? j.media.replace(/\/+$/, '') : '', cats: Array.isArray(j.cats) ? j.cats : SAMPLE.cats, tagList: Array.isArray(j.tagList) ? j.tagList : SAMPLE.tagList.slice(), srcList: Array.isArray(j.srcList) ? j.srcList : SAMPLE.srcList.slice(), profile: normProf(j.profile), items: j.items, talk: j.talk && j.media && String(j.talk.src).startsWith(j.media.replace(/\/+$/, '') + '/') ? j.talk : null});
 let f = 'all', tag = '', shown = [], cur = 0, lbList = [], arcShown = [], sort = 'new', vw = 'home';
 try { const s = JSON.parse(store.get('juun-filter') || '{}'); f = s.f || 'all'; } catch(e) {}
 
@@ -1094,7 +1089,7 @@ function parseQ(q){
 }
 function hit(it, toks){                                           // 적은 조건을 모두 만족하는지
   const key = dnum(it), tags = (it.hashtags || []).map(h => h.toLowerCase());
-  const text = [it.title, it.text, it.ctx, it.song, it.stage, it.note, it.source, it.tr ? '위버스 번역' : '', catOf(it), ...tags].join(' ').toLowerCase();
+  const text = [it.title, it.text, it.ctx, it.song, it.stage, it.grp, it.note, it.source, it.tr ? '위버스 번역' : '', catOf(it), ...tags].join(' ').toLowerCase();
   return toks.every(k => {
     if (k.tag) return tags.some(h => k.exact ? h === k.tag : h.includes(k.tag));
     if (k.d) return k.d.some(x => x.md ? key.slice(4).startsWith(x.md) : key >= x.lo && key <= x.hi) || text.includes(k.t);
@@ -1138,19 +1133,24 @@ function renderFilters(base){
       </div></div>`;
   if (act) { const b = [...el.querySelectorAll('[data-k]')].find(x => x.dataset.k === act); if (b) b.focus({preventScroll: true}); }
 }
-const songsOf = () => [...new Set(DATA.items.filter(it => it.type === 'fancam' && it.song).slice().sort((a, b) => dnum(b).localeCompare(dnum(a))).map(it => it.song))];
+// 곡 순서: 처음 무대에 선 날짜순(활동곡 순), 커버 무대는 뒤로, 'cover'는 맨 끝
+const coverRank = s => /^\s*(cover|커버)/i.test(s) ? 2 : /cover|커버|^(소원을 말해봐|Anymotion|으르렁)/i.test(s) ? 1 : 0;
+const songsOf = () => {
+  const first = {}; DATA.items.forEach(it => { if (it.type !== 'fancam' || !grpOf(it)) return; const d = dnum(it) || '99999999', g = grpOf(it); if (!first[g] || d < first[g]) first[g] = d; });
+  return Object.keys(first).sort((a, b) => coverRank(a) - coverRank(b) || first[a].localeCompare(first[b]));
+};
 const subsOf = t => t === 'fancam' ? songsOf().map(s => ({id: s, name: s})) : t === 'talk' ? [] : DATA.cats;
 const ytImg = it => { const id = ytId(it.link); return id ? `src="https://i.ytimg.com/vi/${id}/maxresdefault.jpg" data-low="https://i.ytimg.com/vi/${id}/hqdefault.jpg"` : `src="${esc(thumbOf(it))}"`; };
 /* 큰 썸네일이 없는 영상은 작은 썸네일로 */
 const lowImg = e => { const g = e.target; if (g.dataset && g.dataset.low && (e.type === 'error' || g.naturalWidth <= 120)) { g.src = g.dataset.low; delete g.dataset.low; } };
 ['load', 'error'].forEach(n => document.addEventListener(n, lowImg, true));
 function fancamHTML(part, start, all){                             // 곡마다 평균 2개가 넘게 쌓이면 곡별로 묶어요
-  const group = isGrouped(all), cnt = {}; all.forEach(it => cnt[it.song || ''] = (cnt[it.song || ''] || 0) + 1);
-  return part.map((it, i) => `${group && (!i || part[i - 1].song !== it.song) ? `<div class="fsong"><h3>${esc(it.song || '그 외')}</h3>${it.song ? `<a href="#fancam-${esc(encodeURIComponent(it.song))}">직캠 ${cnt[it.song]}개</a>` : ''}</div>` : ''}
+  const group = isGrouped(all), cnt = {}; all.forEach(it => cnt[grpOf(it)] = (cnt[grpOf(it)] || 0) + 1);
+  return part.map((it, i) => `${group && (!i || grpOf(part[i - 1]) !== grpOf(it)) ? `<div class="fsong"><h3>${esc(grpOf(it) || '그 외')}</h3>${grpOf(it) ? `<a href="#fancam-${esc(encodeURIComponent(grpOf(it)))}">직캠 ${cnt[grpOf(it)]}개</a>` : ''}</div>` : ''}
     <button class="fcam" data-i="${start + i}" aria-label="${esc(it.title)} 직캠 보기"><span class="ft"><img ${ytImg(it)} alt="" loading="lazy"><span class="play">${arrow}</span></span>
-      <b>${esc(group || sub ? it.stage || it.title : it.title)}</b><small>${esc(it.date || '날짜 미등록')}</small></button>`).join('');
+      <b>${esc(group || sub ? (it.grp && it.grp !== it.song ? [it.song, it.stage].filter(Boolean).join(' · ') : it.stage) || it.title : it.title)}</b><small>${esc(it.date || '날짜 미등록')}</small></button>`).join('');
 }
-const isGrouped = l => { const n = new Set(l.map(it => it.song || '')).size; return vw === 'fancam' && !sub && n > 1 && l.length >= n * 2; };
+const isGrouped = l => { const n = new Set(l.map(grpOf)).size; return vw === 'fancam' && !sub && n > 1 && l.length >= n * 2; };
 /* ── TALK: 달을 골라 읽기 ── */
 const onlyEmoji = s => s.length <= 16 && /^[\p{Extended_Pictographic}\u{1F3FB}-\u{1F3FF}\uFE0F\u200D\s]+$/u.test(s);
 function groupTalks(list){                                         // 같은 글에 이어 단 댓글은 한 묶음으로
@@ -1225,15 +1225,15 @@ function renderArc(){
   if (!PAGES[vw]) return;
   if (vw === 'talk') return renderTalk();
   const subs = subsOf(vw);
-  if (sub && !subs.some(c => c.id === sub)) sub = '';
+  if (booted && sub && !subs.some(c => c.id === sub)) sub = '';
   const q = $('#arcQ').value.trim().toLowerCase(), toks = parseQ(q);
-  const base = DATA.items.filter(it => it.type === vw && (!sub || (vw === 'fancam' ? it.song === sub : (it.tags || []).includes(sub))) && hit(it, toks));
+  const base = DATA.items.filter(it => it.type === vw && (!sub || (vw === 'fancam' ? grpOf(it) === sub : (it.tags || []).includes(sub))) && hit(it, toks));
   let list = base.filter(inDate);
   renderFilters(base);
   if (vw === 'fancam') {                                           // 직캠은 날짜순
     const dir = sort === 'old' ? 1 : -1;
     list = list.slice().sort((a, b) => { const x = dnum(a), y = dnum(b); return !x !== !y ? (x ? -1 : 1) : dir * x.localeCompare(y); });
-    if (isGrouped(list)) { const order = [...new Set(list.map(it => it.song || ''))].sort((a, b) => !a - !b); list = order.flatMap(s => list.filter(it => (it.song || '') === s)); }
+    if (isGrouped(list)) { const order = [...songsOf(), '']; list = order.flatMap(s => list.filter(it => grpOf(it) === s)); }
   } else if (sort === 'old') list = list.slice().reverse();
   arcShown = list;
   const key = [vw, sub, q, sort, F.from, F.to].join('|'); if (key !== arcKey) { arcKey = key; arcP = 1; }
@@ -1715,8 +1715,7 @@ function setKind(k){
   $('#pPane').hidden = k !== 'photo'; $('#vPane').hidden = k !== 'video';
   $('#fPane').hidden = k !== 'fancam'; $('#tPane').hidden = k !== 'talk';
   $('#upTitle').closest('.fld').hidden = k === 'talk'; $('#upTag').closest('.fld').hidden = k === 'talk' || k === 'fancam';
-  const uniq = key => [...new Set(DATA.items.map(it => it[key]).filter(Boolean))].map(v => `<option value="${esc(v)}">`).join('');
-  $('#fcSongs').innerHTML = uniq('song'); $('#fcStages').innerHTML = uniq('stage');
+  fcHints();
   $('#upTitle').placeholder = k === 'fancam' ? '비우면 곡 + 방송 이름으로 자동' : k === 'talk' ? '' : `비우면 ${nextTitle(k)} 처럼 자동`;
   warnReel();
 }
@@ -1812,14 +1811,34 @@ function warnReel(){
 }
 function resetForm(){
   pSel = []; reel = null; renderPicks();
-  for (const id of ['#upLink', '#rFile', '#upTitle', '#upUrl', '#fcLink', '#fcStage', '#fcBulk', '#tkText', '#tkCtx', '#tkTime', '#tkBulk']) $(id).value = '';
+  for (const id of ['#upLink', '#rFile', '#upTitle', '#upUrl', '#fcLink', '#fcStage', '#fcGrp', '#fcBulk', '#tkText', '#tkCtx', '#tkTime', '#tkBulk']) $(id).value = '';
   previewTalks();
   upSrc.set([]); upTags.set([]);
   $('#ytPrev').innerHTML = ''; $('#rPrev').innerHTML = ''; $('#rPrev').classList.add('pv', 'one'); setKind(upKind);
 }
 const parseTags = t => [...new Set(t.split(/[\s,#]+/).map(x => x.trim()).filter(Boolean))].slice(0, 20);
 
+function fcHints(){
+  const opt = a => [...new Set(a.filter(Boolean))].map(v => `<option value="${esc(v)}">`).join(''), fc = DATA.items.filter(it => it.type === 'fancam');
+  $('#fcSongs').innerHTML = opt(fc.map(it => it.song)); $('#fcStages').innerHTML = opt(fc.map(it => it.stage)); $('#fcGrps').innerHTML = opt(['cover', ...songsOf()]);
+}
 /* 직캠·댓글 올리기 (파일 없이 목록에만 저장) */
+// 메모처럼 '곡 이름 / 방송 / 링크 / 방송 / 링크…'로 적은 글도 한 줄 형식으로 바꿔 읽어요. 곡은 빈 줄로 나눠요
+function fcLines(raw){
+  const ls = raw.split('\n').map((l, i) => ({l: l.trim(), no: i + 1})), link = x => x && ytId(x.l);
+  const plain = ls.filter(x => x.l); if (plain.every(x => link(x))&&plain.some(x => /[,\t]/.test(x.l))) return plain;
+  let song = '', stage = ''; const out = [], known = new Set(songsOf());
+  ls.forEach((x, i) => {
+    if (!x.l) { stage = ''; return; }
+    if (!link(x)) { if (ls[i + 1] && ls[i + 1].l && !link(ls[i + 1])) { song = x.l; known.add(song); } else stage = x.l; return; }
+    if (/[,\t]/.test(x.l)) { out.push(x); return; }
+    let s = song, g = stage.replace(/\s*(\d{6})$/, ''), d = (stage.match(/(\d{6})$/) || [])[1] || ''; const m = g.match(/^(.+?)\s+-\s+(.+)$/);
+    if (m) { g = m[1]; const body = m[2].replace(/^INTRO\s*\+\s*/i, ''); s = [...known].find(k => body.toLowerCase().startsWith(k.toLowerCase())) || body; }
+    else { const e = g.match(/^(.*(?:페스티벌|가요대제전|가요대전|가요대축제|어워즈|시상식))\s+(.+)$/); if (e) { g = e[1]; s = e[2]; } }
+    out.push({l: [x.l, s, g, d].map(v => v.replace(/\t/g, ' ')).join('\t'), no: x.no});
+  });
+  return out;
+}
 const talkTitle = s => { const x = s.replace(/\s+/g, ' ').trim(); return cut(x, 31); };
 function fancamItem(link, song, stage, date, extra = {}){
   return {type: 'fancam', kind: 'youtube', link, poster: `https://i.ytimg.com/vi/${ytId(link)}/hqdefault.jpg`, title: [song, stage].filter(Boolean).join(' '), song, stage, date, hashtags: [], tags: [], ...extra};
@@ -1959,11 +1978,13 @@ function readPlain(){                                              // 잘못된 
     if (have.has(id)) throw new Error(at + '이미 올린 직캠이에요.');
     have.add(id); return fancamItem(link, song, stage, d, extra);
   };
-  if (!bulk) { const x = add($('#fcLink').value.trim(), $('#fcSong').value.trim(), $('#fcStage').value.trim(), date, common); x.title = $('#upTitle').value.trim() || x.title; return [x]; }
-  return bulk.split('\n').map((l, i) => ({l: l.trim(), no: i + 1})).filter(x => x.l).map(({l, no}) => {
+  if (!bulk) { const x = add($('#fcLink').value.trim(), $('#fcSong').value.trim(), $('#fcStage').value.trim(), date, common); x.title = $('#upTitle').value.trim() || x.title; x.grp = $('#fcGrp').value.trim(); return [x]; }
+  const lines = fcLines(bulk), dup = l => { const id = ytId(l); return id && have.has(id); }, rest = lines.filter(x => !dup(x.l));
+  if (lines.length && !rest.length) throw new Error('모두 이미 올린 직캠이에요.');
+  return rest.map(({l, no}) => {
     const c = l.split(l.includes('\t') ? '\t' : ',').map(s => s.trim()), n = (c[3] || '').replace(/\D/g, ''), d8 = n.length === 6 ? '20' + n : n;
     if (c[3] && (d8.length !== 8 || !okMD(+d8.slice(4, 6), +d8.slice(6)))) throw new Error(`${no}번째 줄: 날짜는 260102처럼 적어주세요.`);
-    return add(c[0], c[1] || '', c[2] || '', d8 ? dlabel(d8) : '', common, no);
+    return add(c[0], c[1] || '', c[2] || '', d8 ? dlabel(d8) : '', {...common, grp: c[4] || ''}, no);
   });
 }
 async function upPlain(){
@@ -2342,7 +2363,7 @@ function openEdit(i){
   $('#edD').value = (it.date || '').replace(/\./g, '-');
   $('#edU').value = it.url || '';
   $('#edFan').hidden = it.type !== 'fancam'; $('#edTalk').hidden = it.type !== 'talk'; $('#edT').closest('.fld').hidden = it.type === 'talk';
-  $('#edSong').value = it.song || ''; $('#edStage').value = it.stage || '';
+  $('#edSong').value = it.song || ''; $('#edStage').value = it.stage || ''; $('#edGrp').value = it.grp || ''; $('#edGrpF').hidden = it.type !== 'fancam'; $('#edC').closest('.fld').hidden = it.type === 'fancam' || it.type === 'talk'; if (it.type === 'fancam') fcHints();
   $('#edText').value = it.text || ''; $('#edCtx').value = it.ctx || ''; $('#edTime').value = it.time || '';
   edSrc.set(it.source ? [it.source] : []);
   edTags.set(it.hashtags || []);
@@ -2378,7 +2399,7 @@ $('#edF').addEventListener('submit', async e => {
   it.title = $('#edT').value.trim() || it.title;
   if (it.type === 'talk') { if (it.text !== $('#edText').value.trim()) delete it.tr; it.text = $('#edText').value.trim(); it.ctx = $('#edCtx').value.trim(); it.time = $('#edTime').value; it.title = talkTitle(it.text); }
   if (it.type === 'fancam') {
-    const auto = [it.song, it.stage].filter(Boolean).join(' '); it.song = $('#edSong').value.trim(); it.stage = $('#edStage').value.trim();
+    const auto = [it.song, it.stage].filter(Boolean).join(' '); it.song = $('#edSong').value.trim(); it.stage = $('#edStage').value.trim(); it.grp = $('#edGrp').value.trim();
     if (it.title === auto) it.title = [it.song, it.stage].filter(Boolean).join(' ');
   }
   it.source = edSrc.sel[0] || '';
