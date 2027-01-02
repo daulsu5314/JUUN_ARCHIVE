@@ -212,7 +212,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .fcam:hover img{transform:scale(1.04)}
 .fcam b{display:block;font-size:16px;line-height:1.35;margin-top:10px}
 .fcam small{display:block;font-size:14px;color:var(--mute)}
-/* TALK: 왼쪽에서 이야깃거리를 고르고, 오른쪽에서 댓글을 쭉 읽어요 */
+/* TALK: 왼쪽에서 달을 고르고, 오른쪽에서 댓글을 쭉 읽어요 */
 [data-pg=talk] #arc .awrap,body:not([data-pg=talk]) .tkv{display:none}
 .tkv,.adm .agrid.talk{--tkg:light-dark(#686579,#a9adc4);--tkb:light-dark(#fff,#232c50)}
 .adm .agrid.talk{background:light-dark(#f4f2fc,#151c38);border-radius:12px;padding:0 16px}.adm .agrid.talk:empty{display:none}
@@ -225,9 +225,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .tkt{padding:20px 0 14px}
 .tkt input{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid color-mix(in srgb,var(--ink) 32%,transparent);border-radius:99px;padding:10px 18px;min-height:46px}
 .tkt input::placeholder{color:var(--tkg)}
-.tkl button{display:flex;justify-content:space-between;align-items:baseline;gap:10px;width:100%;min-height:46px;padding:11px 18px;border-radius:12px;text-align:left;white-space:nowrap;font-size:16px;color:light-dark(#4c4a60,#c9ccdb)}
+.tkl button{display:flex;justify-content:space-between;align-items:baseline;gap:10px;width:100%;min-height:42px;padding:9px 18px;border-radius:12px;text-align:left;white-space:nowrap;font-size:16px;color:light-dark(#4c4a60,#c9ccdb)}
 .tkl button:hover{background:light-dark(#f4f2fc,#1f2745)}
 .tkl button[aria-pressed=true]{background:light-dark(#e3dcfa,#2a2350);color:var(--ink);font-weight:800}
+.tkl p{margin:0;padding:18px 18px 6px;font:800 15px/1 "Inter Tight",Pretendard,sans-serif;color:var(--sub)}
 .tkl small{font-size:13px;font-weight:400;color:var(--sub);font-variant-numeric:tabular-nums}
 .tkr{background:light-dark(#f4f2fc,#151c38);padding:18px 30px 60px}
 .tkr>*{max-width:720px;margin-left:auto;margin-right:auto}
@@ -237,6 +238,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .agrid.talk{display:block}
 .tlog{padding:22px 0 0}
 .tg{padding:0 0 54px}
+.tlog .td{display:flex;align-items:center;gap:16px;margin:6px 0 34px;font-size:14px;font-weight:700;color:var(--sub);white-space:nowrap}
+.tlog .td::before,.tlog .td::after{content:"";flex:1;height:1px;background:light-dark(#dcd5f2,#2f3960)}
 .tg p{margin:0;white-space:pre-line;word-break:keep-all;overflow-wrap:anywhere}
 .tg .tc{width:fit-content;max-width:min(78%,520px);margin:0 0 14px auto;padding:10px 15px;border-radius:12px;background:var(--tkb);font-size:15px;line-height:1.5;color:light-dark(#4c4c57,#c9ccdb)}
 .tj{display:grid;grid-template-columns:42px minmax(0,1fr);gap:10px}
@@ -253,6 +256,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
  .tkh{padding:0}.tks h2{font-size:32px}.tkt{padding:14px 0 10px}
  .tkl{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin:0 calc(-1*var(--pad));padding:0 calc(var(--pad) - 8px)}
  .tkl button{flex:none;width:auto;min-height:44px;gap:6px;padding:9px 13px;white-space:nowrap}
+ .tkl p{flex:none;align-self:center;padding:0 2px 0 10px;font-size:13px}
+ .tlog .td{margin-bottom:24px}
  .tkr{padding:8px var(--pad) 40px;min-height:60vh}
  .tg{padding-bottom:42px}.tg .tc{font-size:14.5px;max-width:82%}.tj{grid-template-columns:36px minmax(0,1fr);gap:8px}.tj>span{width:36px;height:36px}.tj .tb{font-size:16.5px;max-width:94%}
 }
@@ -371,7 +376,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     <div class="tks"><div class="tksi">
       <div class="tkh"><h2>TALK</h2><span id="tkN"></span></div>
       <div class="tkt"><input type="search" id="tkQ" placeholder="주은이가 한 말 찾기" aria-label="댓글 찾기 (내용이나 날짜)" autocomplete="off"></div>
-      <nav class="tkl" id="tkl" aria-label="이야깃거리"></nav>
+      <nav class="tkl" id="tkl" aria-label="월별로 보기"></nav>
     </div></div>
     <section class="tkr" aria-label="주은이 댓글">
       <div class="tko" id="tkO"></div>
@@ -1146,24 +1151,7 @@ function fancamHTML(part, start, all){                             // 곡마다 
       <b>${esc(group || sub ? it.stage || it.title : it.title)}</b><small>${esc(it.date || '날짜 미등록')}</small></button>`).join('');
 }
 const isGrouped = l => { const n = new Set(l.map(it => it.song || '')).size; return vw === 'fancam' && !sub && n > 1 && l.length >= n * 2; };
-/* ── TALK: 이야깃거리로 골라 읽기 ──
-   이름과 찾을 낱말이에요. 줄을 더하거나 낱말을 바꾸면 그대로 바뀌어요 */
-const TOPICS = [
-  ['길게 쓴 댓글', null],
-  ['멤버들', /이안|에이나|유나|노숭|숭이|지우|카르멘|르멘|스텔라|텔라|유하|예온|멤버/],
-  ['먹는 얘기', /(^|[^까])먹|맛있|떡볶이|불닭|라면|아이스크림|치킨|메추|간식|배고|케이크/],
-  ['사랑해, 뽀뽀', /사랑해|뽀뽀|쪽쪽|💋|결혼|사귀|좋아해/],
-  ['무대와 춤', /무대|춤|안무|직캠|연습|챌린지|콘서트|팬미팅/],
-  ['머리와 옷', /머리|금발|단발|염색|헤어|옷|코디|치마|셔츠/],
-  ['응원과 고민', /힘들|응원|화이팅|파이팅|힘내|지쳐|고민|우울/],
-  ['학교와 시험', /학교|시험|공부|수능|개학|방학|숙제|출근|회사/],
-  ['노래 추천', /노추|노래|음악|플리/],
-  ['프사와 닉네임', /프사|프로필|닉네임|닉넴/],
-  ['주은오빠', /오빠/],
-  ['하늘이와 강아지', /하늘이|강아지|댕댕/],
-  ['생일', /생일|생축/]
-];
-const onTopic = (c, n) => TOPICS[n][1] ? c.some(it => TOPICS[n][1].test(it.text + ' ' + (it.ctx || ''))) : c.some(it => it.text.length >= 40);
+/* ── TALK: 달을 골라 읽기 ── */
 const onlyEmoji = s => s.length <= 16 && /^[\p{Extended_Pictographic}\u{1F3FB}-\u{1F3FF}\uFE0F\u200D\s]+$/u.test(s);
 function groupTalks(list){                                         // 같은 글에 이어 단 댓글은 한 묶음으로
   const out = [];
@@ -1175,13 +1163,14 @@ function markT(s, words){                                          // 찾은 낱
   const re = new RegExp('(' + words.map(w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')', 'gi');
   return s.split(re).map((x, i) => i % 2 ? `<mark>${esc(x)}</mark>` : esc(x)).join('');
 }
-const groupHTML = (c, words) => {
+const dayName = d => { const [y, m, n] = (d || '').split('.'); return n ? `${y}년 ${+m}월 ${+n}일 ${'일월화수목금토'[new Date(+y, +m - 1, +n).getDay()]}요일` : '날짜 미등록'; };
+const groupHTML = (c, words, timeOnly) => {
   const f = c[0], tags = [...new Set(c.flatMap(it => it.hashtags || []))], link = c.map(it => okUrl(it.url || '')).find(Boolean);
-  return `<article class="tg">${f.ctx ? `<p class="tc">${markT(f.ctx, words)}</p>` : ''}<div class="tj"><span aria-hidden="true"></span><div>${c.map(it => `<p class="tb${onlyEmoji(it.text) ? ' em' : ''}">${markT(it.text, words)}</p>`).join('')}<div class="tm">${f.date ? `<button type="button" data-on="${esc(f.date)}" title="이날 댓글 모두 보기">${esc(f.date)}${f.time ? ' ' + esc(f.time) : ''}</button>` : ''}${c.some(it => it.tr) ? '<span>위버스 번역</span>' : ''}${tags.map(h => `<button type="button" data-tt="${esc(h)}">#${esc(h)}</button>`).join('')}${link ? `<a href="${esc(link)}" target="_blank" rel="noopener">위버스에서 보기</a>` : ''}</div></div></div></article>`;
+  return `<article class="tg">${f.ctx ? `<p class="tc">${markT(f.ctx, words)}</p>` : ''}<div class="tj"><span aria-hidden="true"></span><div>${c.map(it => `<p class="tb${onlyEmoji(it.text) ? ' em' : ''}">${markT(it.text, words)}</p>`).join('')}<div class="tm">${timeOnly ? (f.time ? `<span>${esc(f.time)}</span>` : '') : f.date ? `<button type="button" data-on="${esc(f.date)}" title="이날 댓글 모두 보기">${esc(f.date)}${f.time ? ' ' + esc(f.time) : ''}</button>` : ''}${c.some(it => it.tr) ? '<span>위버스 번역</span>' : ''}${tags.map(h => `<button type="button" data-tt="${esc(h)}">#${esc(h)}</button>`).join('')}${link ? `<a href="${esc(link)}" target="_blank" rel="noopener">위버스에서 보기</a>` : ''}</div></div></div></article>`;
 };
 const talkHTML = list => list.length ? `<div class="tlog">${groupTalks(list).map(c => groupHTML(c)).join('')}</div>` : '';
 const TK_MAX = 40;
-let tkTopic = -1, tkOrder = 'new', tkShow = TK_MAX, tkKey = '', tkList = [];
+let tkMonth = '', tkOrder = 'new', tkShow = TK_MAX, tkKey = '', tkList = [];
 function renderTalk(){
   const own1 = DATA.profile.ava, ava = own1 ? view(own1) : DATA.profile.photo ? view(DATA.profile.photo) : '';   // TALK 프사: 따로 정한 게 없으면 프로필 사진
   document.body.style.setProperty('--avp', own1 ? '50% 50%' : '62% 11%'); document.body.style.setProperty('--avs', own1 ? 'cover' : '200%');
@@ -1189,7 +1178,7 @@ function renderTalk(){
   document.body.style.setProperty('--ab', ($('.abar').offsetHeight || 77) + 'px');
   document.querySelectorAll('.atabs a[data-t]').forEach(a => { a.href = '#' + a.dataset.t; a.setAttribute('aria-current', a.dataset.t === 'talk' ? 'page' : 'false'); });
   const box = $('#tkc'), msg = s => { box.innerHTML = `<div class="empty">${s}</div>`; };
-  if (sub) { $('#tkQ').value = sub; sub = ''; tkTopic = -1; history.replaceState(null, '', '#talk'); }       // #talk-2026.12.29 처럼 들어오면 그날 댓글
+  if (sub) { $('#tkQ').value = sub; sub = ''; tkMonth = ''; history.replaceState(null, '', '#talk'); }       // #talk-2026.12.29 처럼 들어오면 그날 댓글
   if (!booted || !talkReady()) {                                   // 댓글은 TALK를 열었을 때 불러와요
     if (booted && !talkFail && !talkJob) loadTalks().catch(() => {}).then(() => render());
     $('#tkO').innerHTML = $('#tkl').innerHTML = ''; $('#tkN').textContent = DATA.talk ? `${DATA.talk.n.toLocaleString()}개` : ''; tkKey = '';
@@ -1198,11 +1187,13 @@ function renderTalk(){
   const all = talksIn(), q = $('#tkQ').value.trim(), toks = parseQ(q), count = l => l.reduce((n, c) => n + c.length, 0);
   let list = groupTalks(all.map((it, i) => [it, i]).sort((a, b) => (a[0].date || '').localeCompare(b[0].date || '') || (a[0].time || '').localeCompare(b[0].time || '') || a[1] - b[1]).map(x => x[0]));
   if (q) list = list.filter(c => c.some(it => hit(it, toks)));
-  const sums = TOPICS.map((_, n) => count(list.filter(c => onTopic(c, n))));
-  $('#tkl').innerHTML = [['전체', -1, count(list)], ...TOPICS.map((x, n) => [x[0], n, sums[n]])].filter(x => x[1] < 0 || x[2] || x[1] === tkTopic)
-    .map(([name, n, c]) => `<button type="button" data-topic="${n}" aria-pressed="${n === tkTopic}">${esc(name)} <small>${c.toLocaleString()}</small></button>`).join('');
-  if (tkTopic >= 0) list = list.filter(c => onTopic(c, tkTopic));
-  const key = [q, tkTopic, tkOrder, all.length].join('|');
+  const mOf = c => (c[0].date || '').slice(0, 7), sums = {}; list.forEach(c => { const m = mOf(c); sums[m] = (sums[m] || 0) + c.length; });
+  const months = Object.keys(sums).sort().reverse(), row = (m, name, n) => `<button type="button" data-month="${esc(m)}" aria-pressed="${m === tkMonth}">${name} <small>${n.toLocaleString()}</small></button>`;
+  if (tkMonth && !sums[tkMonth]) tkMonth = '';                     // 찾는 말이 그 달에 없으면 전체에서
+  let yr = '';
+  $('#tkl').innerHTML = row('', '전체', count(list)) + months.filter(Boolean).map(m => { const y = m.slice(0, 4), h = y !== yr ? `<p>${yr = y}년</p>` : ''; return h + row(m, +m.slice(5) + '월', sums[m]); }).join('');
+  if (tkMonth) list = list.filter(c => mOf(c) === tkMonth);
+  const key = [q, tkMonth, tkOrder, all.length].join('|');
   if (key !== tkKey) {
     tkKey = key; tkShow = TK_MAX;
     if (tkOrder === 'new') list.reverse();
@@ -1213,7 +1204,7 @@ function renderTalk(){
   $('#tkO').innerHTML = [['new', '최신순'], ['old', '과거순'], ['mix', '섞어보기']].map(([k, n]) => `<button type="button" data-order="${k}" aria-pressed="${k === tkOrder}">${n}</button>`).join('');
   if (!tkList.length) return msg(all.length ? '그런 말은 아직 없어요. 다른 말로 찾아보세요.' : '아직 올라온 댓글이 없어요.');
   const words = toks.filter(k => k.t && !k.d).map(k => k.t);
-  box.innerHTML = `<div class="tlog">${tkList.slice(0, tkShow).map(c => groupHTML(c, words)).join('')}</div>` + (tkList.length > tkShow ? '<div class="more"><button type="button" data-moretalk>더 보기</button></div>' : '');
+  box.innerHTML = `<div class="tlog">${tkList.slice(0, tkShow).map((c, i, l) => (tkOrder !== 'mix' && (!i || l[i - 1][0].date !== c[0].date) ? `<h3 class="td">${dayName(c[0].date)}</h3>` : '') + groupHTML(c, words, tkOrder !== 'mix')).join('')}</div>` + (tkList.length > tkShow ? '<div class="more"><button type="button" data-moretalk>더 보기</button></div>' : '');
 }
 const talkTop = () => { const y = $(innerWidth <= 900 ? '.tkr' : '.tkv').offsetTop - $('.abar').offsetHeight; if (scrollY > y) scrollTo(0, y); };
 $('.tkv').addEventListener('click', e => {
@@ -1221,12 +1212,12 @@ $('.tkv').addEventListener('click', e => {
   const d = b.dataset;
   if ('moretalk' in d) { tkShow += TK_MAX; return renderTalk(); }
   if ('retalk' in d) { talkFail = false; return renderTalk(); }
-  if (d.topic) tkTopic = +d.topic;
+  if ('month' in d) tkMonth = d.month;
   else if (d.order) { tkOrder = d.order; tkKey = ''; }
-  else if (d.on || d.tt) { $('#tkQ').value = d.on || '#' + d.tt; tkTopic = -1; if (d.on && tkOrder === 'mix') tkOrder = 'old'; }
+  else if (d.on || d.tt) { $('#tkQ').value = d.on || '#' + d.tt; tkMonth = ''; if (d.on && tkOrder === 'mix') tkOrder = 'old'; }
   else return;
   renderTalk(); talkTop();
-  if (d.topic && innerWidth <= 900) $('#tkl').querySelector('[aria-pressed=true]').scrollIntoView({inline: 'center', block: 'nearest'});
+  if ('month' in d && innerWidth <= 900) $('#tkl').querySelector('[aria-pressed=true]').scrollIntoView({inline: 'center', block: 'nearest'});
 });
 $('#tkQ').addEventListener('input', renderTalk);
 addEventListener('resize', () => { if (vw === 'talk') document.body.style.setProperty('--ab', $('.abar').offsetHeight + 'px'); });
@@ -1270,7 +1261,7 @@ function renderArc(){
 function route(){
   let [h, s2 = ''] = location.hash.slice(1).split(/-(.+)/); try { s2 = decodeURIComponent(s2); } catch(_) {}
   const next = h === 'profile' ? 'profile' : PAGES[h] ? h : 'home';
-  if (next !== vw) { $('#arcQ').value = $('#tkQ').value = ''; tkTopic = -1; clearF(); F.panel = ''; F.y = 0; }
+  if (next !== vw) { $('#arcQ').value = $('#tkQ').value = ''; tkMonth = ''; clearF(); F.panel = ''; F.y = 0; }
   if (pendingQ) { $('#arcQ').value = pendingQ; pendingQ = ''; }
   const moved = next !== vw || s2 !== sub;
   vw = next; sub = s2;
