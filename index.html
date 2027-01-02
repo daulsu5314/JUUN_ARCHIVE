@@ -904,7 +904,9 @@ let DATA = JSON.parse(JSON.stringify(SAMPLE)); DATA.profile = normProf(null);
 // FANCAM 분류(grp)는 곡 이름과 따로 저장해요. 예전에 곡 이름을 cover로 바꿔 둔 커버 무대는 원래 곡 이름을 되살려요
 const grpOf = it => it.grp || it.song || '';
 const COVERS = {eKKHaddvO_o: '으르렁', LPtD4B2v_kE: 'Anymotion', olAXESh891o: '소원을 말해봐'};
-const fixCover = D => { (D.items || []).forEach(it => { const s = it.type === 'fancam' && COVERS[((it.link || '').match(/([\w-]{11})(?:[?&].*)?$/) || [])[1]]; if (!s || 'grp' in it) return; it.grp = 'cover'; it.title = (it.title || '').replace(/^cover(?=\s|$)/i, s); if (/^cover$/i.test(it.song || '')) it.song = s; }); return D; };
+// 날짜 없이 올라간 직캠 7개의 날짜 (비어 있을 때만 채워요)
+const FCDATE = {zXyEVShzOcQ: '2025.02.28', mIyP71IJKMw: '2025.06.22', MwSH9ewOWhg: '2025.07.27', MW1W4tlUW4o: '2025.10.27', 'Pm-2W5Yb0ts': '2026.02.24', nJ_waF43RrY: '2026.10.15', 'Rja-3sH2b68': '2026.10.16'};
+const fixCover = D => { (D.items || []).forEach(it => { if (it.type === 'fancam' && !it.date) it.date = FCDATE[((it.link || '').match(/([\w-]{11})(?:[?&].*)?$/) || [])[1]] || ''; const s = it.type === 'fancam' && COVERS[((it.link || '').match(/([\w-]{11})(?:[?&].*)?$/) || [])[1]]; if (!s || 'grp' in it) return; it.grp = 'cover'; it.title = (it.title || '').replace(/^cover(?=\s|$)/i, s); if (/^cover$/i.test(it.song || '')) it.song = s; }); return D; };
 const fromJson = j => fixCover(fromRaw(j));
 const fromRaw = j => ({admin: j.admin || SAMPLE.admin, media: /^https?:\/\//.test(j.media || '') ? j.media.replace(/\/+$/, '') : '', cats: Array.isArray(j.cats) ? j.cats : SAMPLE.cats, tagList: Array.isArray(j.tagList) ? j.tagList : SAMPLE.tagList.slice(), srcList: Array.isArray(j.srcList) ? j.srcList : SAMPLE.srcList.slice(), profile: normProf(j.profile), items: j.items, talk: j.talk && j.media && String(j.talk.src).startsWith(j.media.replace(/\/+$/, '') + '/') ? j.talk : null});
 let f = 'all', tag = '', shown = [], cur = 0, lbList = [], arcShown = [], sort = 'new', vw = 'home';
@@ -1144,13 +1146,11 @@ const ytImg = it => { const id = ytId(it.link); return id ? `src="https://i.ytim
 /* 큰 썸네일이 없는 영상은 작은 썸네일로 */
 const lowImg = e => { const g = e.target; if (g.dataset && g.dataset.low && (e.type === 'error' || g.naturalWidth <= 120)) { g.src = g.dataset.low; delete g.dataset.low; } };
 ['load', 'error'].forEach(n => document.addEventListener(n, lowImg, true));
-function fancamHTML(part, start, all){                             // 곡마다 평균 2개가 넘게 쌓이면 곡별로 묶어요
-  const group = isGrouped(all), cnt = {}; all.forEach(it => cnt[grpOf(it)] = (cnt[grpOf(it)] || 0) + 1);
-  return part.map((it, i) => `${group && (!i || grpOf(part[i - 1]) !== grpOf(it)) ? `<div class="fsong"><h3>${esc(grpOf(it) || '그 외')}</h3>${grpOf(it) ? `<a href="#fancam-${esc(encodeURIComponent(grpOf(it)))}">직캠 ${cnt[grpOf(it)]}개</a>` : ''}</div>` : ''}
+function fancamHTML(part, start){                                  // ALL은 전체 날짜순, 곡·분류를 고르면 그 안에서 날짜순
+  return part.map((it, i) => `
     <button class="fcam" data-i="${start + i}" aria-label="${esc(it.title)} 직캠 보기"><span class="ft"><img ${ytImg(it)} alt="" loading="lazy"><span class="play">${arrow}</span></span>
-      <b>${esc(group || sub ? (it.grp && it.grp !== it.song ? [it.song, it.stage].filter(Boolean).join(' · ') : it.stage) || it.title : it.title)}</b><small>${esc(it.date || '날짜 미등록')}</small></button>`).join('');
+      <b>${esc(sub ? (it.grp && it.grp !== it.song ? [it.song, it.stage].filter(Boolean).join(' · ') : it.stage) || it.title : it.title)}</b><small>${esc(it.date || '날짜 미등록')}</small></button>`).join('');
 }
-const isGrouped = l => { const n = new Set(l.map(grpOf)).size; return vw === 'fancam' && !sub && n > 1 && l.length >= n * 2; };
 /* ── TALK: 달을 골라 읽기 ── */
 const onlyEmoji = s => s.length <= 16 && /^[\p{Extended_Pictographic}\u{1F3FB}-\u{1F3FF}\uFE0F\u200D\s]+$/u.test(s);
 function groupTalks(list){                                         // 같은 글에 이어 단 댓글은 한 묶음으로
@@ -1233,7 +1233,6 @@ function renderArc(){
   if (vw === 'fancam') {                                           // 직캠은 날짜순
     const dir = sort === 'old' ? 1 : -1;
     list = list.slice().sort((a, b) => { const x = dnum(a), y = dnum(b); return !x !== !y ? (x ? -1 : 1) : dir * x.localeCompare(y); });
-    if (isGrouped(list)) { const order = [...songsOf(), '']; list = order.flatMap(s => list.filter(it => grpOf(it) === s)); }
   } else if (sort === 'old') list = list.slice().reverse();
   arcShown = list;
   const key = [vw, sub, q, sort, F.from, F.to].join('|'); if (key !== arcKey) { arcKey = key; arcP = 1; }
@@ -1250,7 +1249,7 @@ function renderArc(){
   document.querySelectorAll('.sort button').forEach(b => b.setAttribute('aria-pressed', b.dataset.sort === sort));
   $('#arcPager').innerHTML = pagerHTML(arcP, pages);
   $('#agrid').className = 'agrid ' + vw;
-  $('#agrid').innerHTML = list.length && vw === 'fancam' ? fancamHTML(list.slice(start, start + APER), start, list) : list.length ? list.slice(start, start + APER).map((it, i) => `
+  $('#agrid').innerHTML = list.length && vw === 'fancam' ? fancamHTML(list.slice(start, start + APER), start) : list.length ? list.slice(start, start + APER).map((it, i) => `
     <button class="tile" data-i="${start + i}" aria-label="${esc(it.title)} 크게 보기">
       <img src="${esc(thumbOf(it))}" alt="" loading="lazy">
       ${it.type === 'video' ? `<span class="play">${arrow}</span>` : ''}${badgeOf(it)}
