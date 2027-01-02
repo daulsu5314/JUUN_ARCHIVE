@@ -659,6 +659,15 @@ details.set summary{cursor:pointer;font-weight:700;padding:10px 0}
             <label class="fld">어떤 글에 단 댓글인지 (선택)<input id="tkCtx" maxlength="120" placeholder="닉네임 없이 짧게 요약"></label>
             <label class="fld">시간 (선택)<input type="time" id="tkTime"></label>
           </div>
+          <details class="set"><summary>여러 개 한 번에 올리기</summary>
+            <p class="hint" style="margin:0 0 8px"><b>위버스에서 복사한 글</b>은 그대로 붙여넣거나 txt 파일로 골라요. 주은이 댓글만 골라내고 팬 닉네임은 빼요.</p>
+            <label class="fld" style="margin-bottom:12px">txt·json 파일 (여러 개 가능)<input type="file" id="tkFile" accept=".txt,.json,text/plain,application/json" multiple></label>
+            <p class="hint" style="margin:0 0 8px">직접 적을 때는 날짜를 먼저 적고 그 아래에 댓글을 적어요. 댓글끼리는 <b>빈 줄</b>로 나누고, 날짜가 같으면 다시 안 적어도 돼요. 어떤 글에 단 댓글인지는 <b>&gt;</b> 로 시작하는 줄에 적어요. 여기에 적으면 위 칸은 무시돼요.</p>
+            <label class="fld"><textarea id="tkBulk" aria-label="댓글 여러 개" style="min-height:220px" placeholder="260102 21:30&#10;&gt; 오늘 무대 어땠냐는 글&#10;첫 번째 댓글&#10;&#10;21:34&#10;같은 날 두 번째 댓글&#10;&#10;260105&#10;다른 날 댓글"></textarea></label>
+            <label style="display:flex;align-items:center;gap:8px;min-height:44px;font-size:14px"><input type="checkbox" id="tkCtxOn" checked style="width:20px;height:20px;accent-color:var(--ink)">어떤 글에 단 댓글인지도 같이 넣기 (닉네임 없이 120자까지)</label>
+            <p class="hint" id="tkSum" style="margin:12px 0 0" aria-live="polite"></p>
+            <div class="agrid talk" id="tkPrev"></div>
+          </details>
         </div>
 
         <div class="row" style="margin-top:16px">
@@ -844,7 +853,7 @@ function normProf(p){
     bio: String(p.bio || ''), links: Array.isArray(p.links) ? p.links.map(l => ({k: String(l.k || ''), u: String(l.u || '')})) : []};
 }
 let DATA = JSON.parse(JSON.stringify(SAMPLE)); DATA.profile = normProf(null);
-const fromJson = j => ({admin: j.admin || SAMPLE.admin, media: /^https?:\/\//.test(j.media || '') ? j.media.replace(/\/+$/, '') : '', cats: Array.isArray(j.cats) ? j.cats : SAMPLE.cats, tagList: Array.isArray(j.tagList) ? j.tagList : SAMPLE.tagList.slice(), srcList: Array.isArray(j.srcList) ? j.srcList : SAMPLE.srcList.slice(), profile: normProf(j.profile), items: j.items});
+const fromJson = j => ({admin: j.admin || SAMPLE.admin, media: /^https?:\/\//.test(j.media || '') ? j.media.replace(/\/+$/, '') : '', cats: Array.isArray(j.cats) ? j.cats : SAMPLE.cats, tagList: Array.isArray(j.tagList) ? j.tagList : SAMPLE.tagList.slice(), srcList: Array.isArray(j.srcList) ? j.srcList : SAMPLE.srcList.slice(), profile: normProf(j.profile), items: j.items, talk: j.talk && j.media && String(j.talk.src).startsWith(j.media.replace(/\/+$/, '') + '/') ? j.talk : null});
 let f = 'all', tag = '', shown = [], cur = 0, lbList = [], arcShown = [], sort = 'new', vw = 'home';
 try { const s = JSON.parse(store.get('juun-filter') || '{}'); f = s.f || 'all'; } catch(e) {}
 
@@ -860,6 +869,45 @@ const badgeOf = it => it.type === 'photo' ? (imgs(it).length > 1 ? `<span class=
   : it.type === 'fancam' || it.type === 'talk' ? `<span class="badge">${it.type.toUpperCase()}</span>`
   : `<span class="badge">${kindOf(it) === 'youtube' ? 'YouTube' : 'REELS'}</span>`;
 const ytId = u => ((u || '').match(/(?:youtu\.be\/|v=|shorts\/|embed\/|live\/)([\w-]{11})/) || [])[1];
+
+/* ── 댓글은 수가 많아서 따로 저장하고, TALK를 열 때(또는 관리자에서) 불러와요 ──
+   DATA.talk = {src: 댓글 파일 주소, n: 개수, pick: 메인에 보일 댓글 몇 개} · 없으면 댓글이 목록(items)에 그대로 있어요 */
+let booted = false, talkGot = '', talkJob = null, talkFail = false, talkSaved = '';
+const talksIn = () => DATA.items.filter(it => it.type === 'talk');
+const talkReady = () => !DATA.talk || talkGot === DATA.talk.src;
+async function getTalks(src){ const r = await fetch(src); if (!r.ok) throw 0; const j = await r.json(); if (!Array.isArray(j.items)) throw 0; return j.items; }
+function loadTalks(){
+  if (talkReady()) return Promise.resolve();
+  return talkJob = talkJob || (async () => {
+    talkFail = false;
+    try {
+      let list;
+      try { list = await getTalks(DATA.talk.src); }
+      catch(_) {                                                   // 그 사이 댓글 파일이 새로 바뀌었으면 최신 주소로 한 번 더
+        const j = fromJson(await (await fetch(DATA.media + '/data.json', {cache: 'no-store'})).json());
+        if (!j.talk || j.talk.src === DATA.talk.src) throw 0;
+        list = await getTalks(j.talk.src); DATA.talk = j.talk;
+      }
+      DATA.items.push(...list); talkGot = DATA.talk.src; talkSaved = JSON.stringify(list);
+    } catch(_) { talkFail = true; throw new Error('댓글을 불러오지 못했어요. 잠시 뒤 다시 해주세요.'); }
+    finally { talkJob = null; }
+  })();
+}
+async function packTalks(){                                        // 저장할 때: 바뀐 댓글만 새 파일로 올리고 주소를 돌려줘요
+  if (!DATA.media) return null;
+  if (!talkReady()) { if (!talksIn().length) return {talk: DATA.talk}; await loadTalks(); }
+  const list = talksIn(), text = JSON.stringify(list);
+  if (!list.length) return {talk: null};
+  if (DATA.talk && text === talkSaved) return {talk: DATA.talk};
+  const src = `${DATA.media}/img/talk-${stamp()}${Math.random().toString(36).slice(2, 6)}.json`, name = src.slice(DATA.media.length + 1);
+  try {
+    await r2(name, {method: 'PUT', body: new Blob([JSON.stringify({items: list})]), headers: {'Content-Type': 'application/json'}});
+    if (JSON.stringify(await getTalks(src)) !== text) throw 0;     // 방문자도 읽을 수 있는지 확인한 뒤에만 써요
+  } catch(_) { await r2(name, {method: 'DELETE'}).catch(() => {}); return null; }      // 안 되면 전처럼 목록에 같이 저장
+  const good = list.filter(it => !it.tr && it.text.length >= 8 && it.text.length <= 120), pool = (good.length ? good : list).slice(), pick = [];
+  while (pool.length && pick.length < 40) { const {text, date} = pool.splice(Math.floor(Math.random() * pool.length), 1)[0]; pick.push({text, date}); }
+  return {talk: {src, n: list.length, pick}, name, text};
+}
 
 function render(){
   const items = DATA.items;
@@ -893,8 +941,8 @@ function render(){
 /* 메인: 주은이 댓글 하나를 랜덤으로 */
 let talkPick = null;
 function renderHomeTalk(){
-  const all = DATA.items.filter(it => it.type === 'talk'), el = $('#homeTalk');
-  if (!all.includes(talkPick)) talkPick = all[Math.floor(Math.random() * all.length)] || null;
+  const all = DATA.talk ? DATA.talk.pick || [] : talksIn(), el = $('#homeTalk');
+  if (!talkPick || !all.some(it => it.text === talkPick.text)) talkPick = all[Math.floor(Math.random() * all.length)] || null;
   el.hidden = !talkPick;
   el.innerHTML = talkPick ? `<a class="hq" href="#talk"><q>${esc(talkPick.text)}</q><span>${esc(talkPick.date || '')}</span><span style="text-decoration:underline;margin-top:6px">댓글 더 보기</span></a>` : '';
 }
@@ -988,7 +1036,7 @@ function parseQ(q){
 }
 function hit(it, toks){                                           // 적은 조건을 모두 만족하는지
   const key = dnum(it), tags = (it.hashtags || []).map(h => h.toLowerCase());
-  const text = [it.title, it.text, it.ctx, it.song, it.stage, it.note, it.source, catOf(it), ...tags].join(' ').toLowerCase();
+  const text = [it.title, it.text, it.ctx, it.song, it.stage, it.note, it.source, it.tr ? '위버스 번역' : '', catOf(it), ...tags].join(' ').toLowerCase();
   return toks.every(k => {
     if (k.tag) return tags.some(h => k.exact ? h === k.tag : h.includes(k.tag));
     if (k.d) return k.d.some(x => x.md ? key.slice(4).startsWith(x.md) : key >= x.lo && key <= x.hi) || text.includes(k.t);
@@ -1047,11 +1095,19 @@ function fancamHTML(part, start, all){                             // 곡마다 
 const isGrouped = l => { const n = new Set(l.map(it => it.song || '')).size; return vw === 'fancam' && !sub && n > 1 && l.length >= n * 2; };
 function talkHTML(part){
   return part.map((it, i) => `${!i || part[i - 1].date !== it.date ? `<time class="tday">${esc(it.date || '날짜 미등록')}</time>` : ''}
-    <article class="tk">${it.ctx ? `<p class="tc">${esc(it.ctx)}</p>` : ''}<p class="tb">${esc(it.text)}</p>
-      <div class="tm">${it.time ? `<span>${esc(it.time)}</span>` : ''}${(it.hashtags || []).map(h => `<button type="button" data-tt="${esc(h)}">#${esc(h)}</button>`).join('')}${okUrl(it.url || '') ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">위버스에서 보기</a>` : ''}</div></article>`).join('');
+    <article class="tk">${it.ctx && !(i && part[i - 1].ctx === it.ctx && part[i - 1].date === it.date) ? `<p class="tc">${esc(it.ctx)}</p>` : ''}<p class="tb">${esc(it.text)}</p>
+      <div class="tm">${it.time ? `<span>${esc(it.time)}</span>` : ''}${it.tr ? '<span>위버스 번역</span>' : ''}${(it.hashtags || []).map(h => `<button type="button" data-tt="${esc(h)}">#${esc(h)}</button>`).join('')}${okUrl(it.url || '') ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">위버스에서 보기</a>` : ''}</div></article>`).join('');
 }
 function renderArc(){
   if (!PAGES[vw]) return;
+  if (vw === 'talk' && (!booted || !talkReady())) {                // 댓글은 TALK를 열었을 때 불러와요
+    if (booted && !talkFail && !talkJob) loadTalks().catch(() => {}).then(() => render());
+    $('#arcS').textContent = `댓글${DATA.talk ? ` · ${DATA.talk.n}개` : ''}`; $('#subs').innerHTML = $('#arcPager').innerHTML = '';
+    document.querySelectorAll('.atabs a[data-t]').forEach(a => { a.href = '#' + a.dataset.t; a.setAttribute('aria-current', a.dataset.t === vw ? 'page' : 'false'); });
+    $('#agrid').className = 'agrid talk';
+    $('#agrid').innerHTML = `<div class="empty">${talkFail ? '댓글을 불러오지 못했어요.<div class="more" style="margin-top:16px"><button type="button" data-retalk>다시 불러오기</button></div>' : '댓글을 불러오는 중…'}</div>`;
+    return;
+  }
   const subs = subsOf(vw);
   if (sub && !subs.some(c => c.id === sub)) sub = '';
   const q = $('#arcQ').value.trim().toLowerCase(), toks = parseQ(q);
@@ -1147,7 +1203,7 @@ $('#fpanel').addEventListener('click', e => {
   renderArc();
 });
 document.querySelectorAll('.sort button').forEach(b => b.addEventListener('click', () => { sort = b.dataset.sort; renderArc(); }));
-$('#agrid').addEventListener('click', e => { const g = e.target.closest('[data-tt]'); if (g) { $('#arcQ').value = '#' + g.dataset.tt; renderArc(); return window.scrollTo(0, 0); }
+$('#agrid').addEventListener('click', e => { if (e.target.closest('[data-retalk]')) { talkFail = false; return renderArc(); } const g = e.target.closest('[data-tt]'); if (g) { $('#arcQ').value = '#' + g.dataset.tt; renderArc(); return window.scrollTo(0, 0); }
   const c = e.target.closest('.tile, .fcam'); if (c) open(+c.dataset.i, arcShown); });
 
 /* ───────── PROFILE ───────── */
@@ -1236,6 +1292,7 @@ function enter(){
   r2Show();
   pfLoad();
   renderList(); renderCats(); loadUsage(); setKind(upKind); setQ(qMode);
+  if (!talkReady()) loadTalks().then(() => { render(); previewTalks(); }, err => say('#listMsg', err.message, 'err'));
 }
 function today(){ const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; }
 
@@ -1472,9 +1529,15 @@ const b64text = t => b64(new Blob([t]));
 let loaded = false;
 async function saveData(msg){
   if (!loaded) { discard(); throw new Error('최신 목록을 못 불러와서 저장을 막았어요. 새로고침한 뒤 다시 해주세요.'); }
-  const out = {admin: DATA.admin, ...(DATA.media ? {media: DATA.media} : {}), cats: DATA.cats, tagList: DATA.tagList, srcList: DATA.srcList, profile: DATA.profile, items: DATA.items};
-  await put('data.json', await b64text(JSON.stringify(out, null, 2) + '\n'));
-  try { await flush(msg); } catch(e) { discard(); throw e; }      // 실패하면 모아둔 것도 버려서 다음 저장에 섞이지 않게
+  let pack; try { pack = await packTalks(); } catch(e) { discard(); throw e; }
+  const talk = pack ? pack.talk : null, old = DATA.talk;
+  const out = {admin: DATA.admin, ...(DATA.media ? {media: DATA.media} : {}), cats: DATA.cats, tagList: DATA.tagList, srcList: DATA.srcList, profile: DATA.profile, ...(talk ? {talk} : {}), items: talk ? DATA.items.filter(it => it.type !== 'talk') : DATA.items};
+  await put('data.json', await b64text(JSON.stringify(out, null, DATA.media ? 0 : 2) + '\n'));
+  if (old && old.src !== (talk && talk.src)) await remove(old.src);
+  try { await flush(msg); } catch(e) {                            // 실패하면 모아둔 것도 버려서 다음 저장에 섞이지 않게
+    discard(); if (pack && pack.name) await r2(pack.name, {method: 'DELETE'}).catch(() => {}); throw e;
+  }
+  DATA.talk = talk; if (pack && pack.name) { talkGot = talk.src; talkSaved = pack.text; }
 }
 
 /* 파일 준비: 사진은 줄이고, 영상은 첫 장면을 썸네일로 */
@@ -1632,19 +1695,141 @@ function warnReel(){
 }
 function resetForm(){
   pSel = []; reel = null; renderPicks();
-  for (const id of ['#upLink', '#rFile', '#upTitle', '#upUrl', '#fcLink', '#fcStage', '#fcBulk', '#tkText', '#tkCtx', '#tkTime']) $(id).value = '';
+  for (const id of ['#upLink', '#rFile', '#upTitle', '#upUrl', '#fcLink', '#fcStage', '#fcBulk', '#tkText', '#tkCtx', '#tkTime', '#tkBulk']) $(id).value = '';
+  previewTalks();
   upSrc.set([]); upTags.set([]);
   $('#ytPrev').innerHTML = ''; $('#rPrev').innerHTML = ''; $('#rPrev').classList.add('pv', 'one'); setKind(upKind);
 }
 const parseTags = t => [...new Set(t.split(/[\s,#]+/).map(x => x.trim()).filter(Boolean))].slice(0, 20);
 
 /* 직캠·댓글 올리기 (파일 없이 목록에만 저장) */
-const talkTitle = s => { const x = s.replace(/\s+/g, ' ').trim(); return x.length > 30 ? x.slice(0, 30) + '…' : x; };
+const talkTitle = s => { const x = s.replace(/\s+/g, ' ').trim(); return cut(x, 31); };
 function fancamItem(link, song, stage, date, extra = {}){
   return {type: 'fancam', kind: 'youtube', link, poster: `https://i.ytimg.com/vi/${ytId(link)}/hqdefault.jpg`, title: [song, stage].filter(Boolean).join(' '), song, stage, date, hashtags: [], tags: [], ...extra};
 }
+/* 댓글 여러 개: 날짜 줄이나 빈 줄이 나오면 다음 댓글로 나눠요 */
+function stampOf(s){                                               // '260102 21:30', '2026. 1. 2. 오후 9:30', '01. 02. 21:30', '21:30'
+  const m = s.trim().match(/^(?:(\d{8}|\d{6})|(?:(\d{4}|\d{2})\s*[.\-\/년]\s*)?(\d{1,2})\s*[.\-\/월]\s*(\d{1,2})(?!\d)\s*[.일]?)?\s*(?:\([일월화수목금토]\))?,?\s*(?:(오전|오후|AM|PM)?\s*(\d{1,2}):(\d{2})\s*(AM|PM)?)?$/i);
+  if (!m || !s.trim()) return null;
+  const [, n, yy, mm, dd, a1, hh, mi, a2] = m, out = {date: '', time: ''};
+  if (!n && !mm && !hh) return null;
+  if (mm && !yy && !hh) return null;                               // '1.2' 같은 댓글을 날짜로 읽지 않게
+  if (hh) {
+    const ap = (a1 || a2 || '').toUpperCase(); let h = +hh;
+    if (/오후|PM/.test(ap) && h < 12) h += 12; if (/오전|AM/.test(ap) && h === 12) h = 0;
+    if (h > 23 || +mi > 59) return null;
+    out.time = `${p2(h)}:${mi}`;
+  }
+  if (n || mm) {
+    const d8 = n ? (n.length === 6 ? '20' + n : n) : '', M = n ? +d8.slice(4, 6) : +mm, D = n ? +d8.slice(6) : +dd, now = new Date();
+    let Y = n ? +d8.slice(0, 4) : yy ? (yy.length === 2 ? 2000 + +yy : +yy) : now.getFullYear();
+    if (!n && !yy && new Date(Y, M - 1, D) > now) Y--;              // 연도가 없으면 가장 가까운 지난 날짜
+    const d = new Date(Y, M - 1, D);
+    if (d.getMonth() !== M - 1 || d.getDate() !== D) return null;
+    out.date = `${Y}.${p2(M)}.${p2(D)}`;
+  }
+  return out;
+}
+function parseTalks(raw, date){
+  const out = [], lines = raw.replace(/\r/g, '').split('\n'); let c = null, dated = false;
+  const fresh = time => ({date, time, ctx: '', url: '', lines: [], dated});
+  const end = () => { if (c && c.lines.length) { out.push({date: c.date, time: c.time, ctx: c.ctx, url: c.url, text: c.lines.join('\n'), dated: c.dated}); c = null; } };
+  lines.forEach((line, i) => {
+    const s = line.trim(), next = (lines[i + 1] || '').trim();
+    if (!s) return end();
+    const st = stampOf(s);
+    if (st && (st.date || (!(c && c.lines.length) && next))) {      // 시간만 있는 줄은 댓글 맨 앞에 있을 때만
+      end(); if (st.date) { date = st.date; dated = true; } c = fresh(st.time); return;
+    }
+    if (/^(주은|JUUN)$/i.test(s) && stampOf(next)) return end();     // 위버스에서 복사할 때 딸려 온 이름 줄
+    c = c || fresh('');
+    if (s[0] === '>') { if (c.lines.length) { end(); c = fresh(''); } c.ctx = s.slice(1).trim().slice(0, 120); return; }
+    if (/^https:\/\/(www\.)?weverse\.io\/\S+$/.test(s)) { c.url = okUrl(s); return; }
+    c.lines.push(s);
+  });
+  end();
+  return out;
+}
+/* 위버스에서 복사한 글: [닉네임 / 팬 글 / 빈 줄 / 주은이 이름 / 2026. 01. 02. 21:30 / 댓글] 이 반복돼요 */
+const WV = /^(\d{4})\. ?(\d{1,2})\. ?(\d{1,2})\. ?(\d{1,2}:\d{2})$/;
+function parseWeverse(raw){                                        // 위버스 모양이 아니면 null
+  const L = raw.replace(/\r/g, '').split('\n').map(s => s.trim()), at = [];
+  L.forEach((s, i) => { if (i && WV.test(s) && L[i - 1] && !(L[i - 2] || '')) at.push(i); });
+  if (!at.length) return null;
+  const blocks = a => a.join('\n').split(/\n{2,}/).map(b => b.split('\n').filter(Boolean)).filter(b => b.length);
+  const out = [], names = new Set(); let before = blocks(L.slice(0, at[0] - 1)).pop() || [];
+  at.forEach((i, n) => {
+    const [, y, m, d, time] = L[i].match(WV), rest = blocks(L.slice(i + 1, n + 1 < at.length ? at[n + 1] - 1 : L.length));
+    const body = rest.shift() || [], next = rest.pop() || [], tr = /^원문 보기/.test(next[0] || '');   // 댓글 바로 뒤의 '원문 보기' = 그 댓글이 번역문
+    while (/^(원문|번역) 보기/.test(next[0] || '')) next.shift();
+    names.add(L[i - 1]);
+    const ctx = before.slice(1).join(' ').replace(/#to_?ju+n/gi, '').replace(/\s+/g, ' ').trim();     // 첫 줄은 팬 닉네임
+    if (body.length) out.push({date: `${y}.${p2(m)}.${p2(d)}`, time: time.padStart(5, '0'), ctx, url: '', text: body.join('\n'), dated: true, ...(tr && /[가-힣]/.test(body.join('')) ? {tr: 1} : {})});
+    before = next;
+  });
+  out.names = [...names]; return out;
+}
+/* 정리된 댓글 파일: 한 줄에 ["2026-01-02","18:18","댓글","팬 글"] (번역문이면 끝에 1) */
+function parseRows(raw){                                           // {rows, rest: 나머지 글}
+  const rows = [], rest = [];
+  const add = a => {
+    const [d, time = '', text, ctx = '', tr] = Array.isArray(a) ? a : [], m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(d || '');
+    if (!m || !okMD(+m[2], +m[3]) || typeof text !== 'string' || !text.trim()) return false;
+    rows.push({date: `${m[1]}.${m[2]}.${m[3]}`, time: /^\d\d:\d\d$/.test(time) ? time : '', ctx: String(ctx || '').replace(/#to_?ju+n/gi, '').replace(/\s+/g, ' ').trim(), url: '', text: text.trim(), dated: true, ...(tr ? {tr: 1} : {})});
+    return true;
+  };
+  if (!/"\d{4}-\d\d-\d\d"/.test(raw)) return {rows, rest: raw};
+  try { const j = JSON.parse(raw); if (Array.isArray(j)) { j.forEach(add); return {rows: inOrder(rows), rest: ''}; } } catch(_) {}
+  raw.split('\n').forEach(line => {
+    const s = line.trim(); if (s === '[' || s === ']') return;
+    if (/^\["\d{4}-/.test(s)) { try { if (add(JSON.parse(s.replace(/,$/, '')))) return; } catch(_) {} }
+    rest.push(line);
+  });
+  return {rows: inOrder(rows), rest: rest.join('\n')};
+}
+const inOrder = l => {                                             // 최신순 파일이면 뒤집어서 같은 분에 쓴 댓글도 쓴 순서대로
+  const k = x => x.date + x.time; if (l.length && k(l[0]) > k(l[l.length - 1])) l.reverse();
+  return l.sort((a, b) => k(a) < k(b) ? -1 : k(a) > k(b) ? 1 : 0);
+};
+const cut = (s, n) => [...s].length > n ? [...s].slice(0, n - 1).join('').trimEnd() + '…' : s;
+const talkKey = it => (it.date || '') + '|' + (it.time || '') + '|' + (it.text || '').trim();
+function readTalks(){                                              // 이미 있는 댓글은 빼고 돌려줘요
+  const have = {}, used = {}, seen = new Set(), {rows, rest: raw} = parseRows($('#tkBulk').value), wv = parseWeverse(raw);
+  DATA.items.forEach(it => { if (it.type === 'talk') { const k = talkKey(it); have[k] = (have[k] || 0) + 1; } });
+  const all = [...rows, ...(wv || (raw.trim() ? parseTalks(raw, ($('#upDate').value || '').replace(/-/g, '.')) : []))];
+  const list = all.filter(t => {
+    const k = talkKey(t), full = k + '|' + t.ctx;
+    if (seen.has(full)) return false; seen.add(full);
+    used[k] = (used[k] || 0) + 1; return used[k] > (have[k] || 0);
+  }).map(t => ({...t, ctx: $('#tkCtxOn').checked ? cut(t.ctx, 120) : ''}));
+  return {list, dup: all.length - list.length, names: wv ? wv.names : []};
+}
+function previewTalks(){
+  const {list, dup, names} = readTalks(), loose = list.filter(t => !t.dated).length, tr = list.filter(t => t.tr).length, N = 30;
+  $('#tkSum').textContent = list.length || dup ? `댓글 ${list.length}개를 찾았어요.${names.length ? ` 쓴 사람: ${names.join(', ')}.` : ''}${dup ? ` 겹치는 ${dup}개는 빼고 올려요.` : ''}${tr ? ` ${tr}개는 위버스 번역문이라 "위버스 번역" 표시가 붙어요.` : ''}${loose ? ` 날짜를 안 적은 ${loose}개에는 아래 날짜 칸의 날짜가 들어가요.` : ''}${list.length > N ? ` 아래는 처음 ${N}개예요.` : ''}` : '';
+  $('#tkPrev').innerHTML = talkHTML(list.slice(0, N));
+}
+$('#tkCtxOn').addEventListener('change', previewTalks);
+$('#tkFile').addEventListener('change', async e => {
+  const files = [...e.target.files]; if (!files.length) return;
+  const texts = await Promise.all(files.map(x => x.text())), old = $('#tkBulk').value.trim();
+  $('#tkBulk').value = [old, ...texts.map(x => x.replace(/^\uFEFF/, '').trim())].filter(Boolean).join('\n\n');
+  e.target.value = ''; previewTalks();
+});
+$('#tkBulk').addEventListener('input', previewTalks);
+$('#upDate').addEventListener('input', previewTalks);
 function readPlain(){                                              // 잘못된 칸이 있으면 안내 문구를 던져요
   const date = ($('#upDate').value || '').replace(/-/g, '.'), common = {url: okUrl($('#upUrl').value.trim()), source: upSrc.sel[0] || '', hashtags: [...upTags.sel]};
+  if (upKind === 'talk' && $('#tkBulk').value.trim()) {
+    const {list, dup} = readTalks();
+    if (!list.length) throw new Error(dup ? '모두 이미 올린 댓글이에요.' : '댓글 내용을 적어주세요.');
+    const long = list.find(t => t.text.length > 1000); if (long) throw new Error(`1000자가 넘는 댓글이 있어요: ${talkTitle(long.text)}`);
+    return list.map(({dated, ...t}) => {                           // 수가 많아서 빈 칸은 저장하지 않아요
+      const x = {type: 'talk', title: talkTitle(t.text), ...t, url: t.url || common.url, source: common.source, hashtags: [...common.hashtags]};
+      ['time', 'ctx', 'url', 'source'].forEach(k => { if (!x[k]) delete x[k]; }); if (!x.hashtags.length) delete x.hashtags;
+      return x;
+    });
+  }
   if (upKind === 'talk') {
     const text = $('#tkText').value.trim(); if (!text) throw new Error('댓글 내용을 적어주세요.');
     return [{type: 'talk', title: talkTitle(text), text, ctx: $('#tkCtx').value.trim(), time: $('#tkTime').value, date, tags: [], ...common}];
@@ -1665,8 +1850,9 @@ function readPlain(){                                              // 잘못된 
   });
 }
 async function upPlain(){
+  if (upKind === 'talk' && !talkReady()) { say('#upMsg', '올라가 있는 댓글을 확인하는 중…'); try { await loadTalks(); } catch(err) { return say('#upMsg', err.message, 'err'); } }
   let list; try { list = readPlain(); } catch(err) { return say('#upMsg', err.message, 'err'); }
-  const btn = $('#upBtn'), before = DATA.items.slice(), what = list.length > 1 ? `직캠 ${list.length}개` : `'${list[0].title}'`;
+  const btn = $('#upBtn'), before = DATA.items.slice(), what = list.length > 1 ? `${upKind === 'talk' ? '댓글' : '직캠'} ${list.length}개` : `'${list[0].title}'`;
   btn.disabled = true; say('#upMsg', '저장 중…');
   DATA.items.unshift(...list);
   try { await saveData(`${what} 추가`); say('#upMsg', `${what} 올렸어요. ${soon()}`, 'ok'); resetForm(); }
@@ -2040,7 +2226,7 @@ $('#edF').addEventListener('submit', async e => {
   if (it.type === 'talk' && !$('#edText').value.trim()) return say('#edMsg', '댓글 내용을 적어주세요.', 'err');
   if (it.type === 'fancam' && !$('#edSong').value.trim()) return say('#edMsg', '곡 이름을 적어주세요.', 'err');
   it.title = $('#edT').value.trim() || it.title;
-  if (it.type === 'talk') { it.text = $('#edText').value.trim(); it.ctx = $('#edCtx').value.trim(); it.time = $('#edTime').value; it.title = talkTitle(it.text); }
+  if (it.type === 'talk') { if (it.text !== $('#edText').value.trim()) delete it.tr; it.text = $('#edText').value.trim(); it.ctx = $('#edCtx').value.trim(); it.time = $('#edTime').value; it.title = talkTitle(it.text); }
   if (it.type === 'fancam') {
     const auto = [it.song, it.stage].filter(Boolean).join(' '); it.song = $('#edSong').value.trim(); it.stage = $('#edStage').value.trim();
     if (it.title === auto) it.title = [it.song, it.stage].filter(Boolean).join(' ');
@@ -2216,7 +2402,7 @@ render();
 loadData()
   .then(j => { if (j) { DATA = fromJson(j); upSrc.render(); upTags.render(); render(); renderProf(); pfLoad(); } })
   .catch(() => {})
-  .finally(() => { let s = null; try { s = sessionStorage.getItem('juun-admin'); } catch(_) {} if (s) { $('#adm').classList.add('on'); enter(); } });
+  .finally(() => { booted = true; if (vw === 'talk') renderArc(); let s = null; try { s = sessionStorage.getItem('juun-admin'); } catch(_) {} if (s) { $('#adm').classList.add('on'); enter(); } });
 }
 </script>
 </body>
